@@ -1,0 +1,34 @@
+[
+  {
+    "scene_id": "57_scene",
+    "question": [
+      "Can I currently reach the window in front of me?"
+    ],
+    "situation": {
+      "pos": [
+        4.35,
+        -1.18,
+        0
+      ],
+      "rot": {
+        "yaw": 66.29,
+        "pitch": -7.48
+      }
+    },
+    "agent_profile": {
+      "height": 0.79,
+      "reach": 1.23
+    },
+    "answer": "<grounding>The target is \"window\", with bbox center (4.91, 0.09, 0.22).</grounding> <reasoning>The closest reachable point is at (4.75, -0.74). The horizontal offset from the agent is (dx, dy) = (0.4, 0.44), so the Euclidean distance from the agent center to the target is 0.59 m. The agent reach distance is 1.23 m, so the agent can reach the window. </reasoning> <answer>Yes, and the distance is 0.59 m.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 0.59,
+      "target_xy": [
+        4.75,
+        -0.74
+      ],
+      "object_id": 1923,
+      "object_class": "window"
+    }
+  }
+]

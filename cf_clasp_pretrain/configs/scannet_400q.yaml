@@ -1,0 +1,61 @@
+seed: 1
+output_dir: outputs/pretrain
+
+cf:
+  # CompetitorFormer repository root (provide your local clone)
+  repo_root: ${COMPETITORFORMER_ROOT}
+  config: ${COMPETITORFORMER_ROOT}/configs/scannet/competitorformer_scannet.yaml
+  checkpoint: ${COMPETITORFORMER_CHECKPOINT}
+  num_queries: 400
+  num_heads: 8
+  biformer_embed_dim: 1024
+  biformer_dropout: 0.1
+
+data:
+  semantic_label_space: scannet200_198_thing_classes
+  # Preprocessed ScanNet scenes consumed by CompetitorFormer / this trainer
+  scene_root: ${SCANNET_ALIGNED_ROOT}
+  train_prefix: train
+  val_prefix: val
+  # Language annotations from the Grounded-3D-LLM / CLASP release
+  lang_root: ${CLASP_LANGDATA_ROOT}
+  lang_sources:
+    - scanrefer_format.json
+    - m3dref_format.json
+    - groundedscenecaption_format.json
+  exclude_scene_ids:
+    - scene0154_00
+    - scene0636_00
+  lang_query: 20
+  positive_ratio: 0.9
+  num_concat_texts: 2
+
+bert:
+  path: ${BERT_PATH}
+  max_length: 256
+
+clasp:
+  temperature: 0.1
+
+matcher:
+  cost_class: 2.0
+  cost_mask: 5.0
+  cost_dice: 2.0
+
+train:
+  epochs: 1201
+  # 1 scene/rank × 2 GPUs × accumulation 10 = global batch 20
+  # (same effective batch as official CLASP: 5 scenes × 4 GPUs)
+  accumulate_grad_batches: 10
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  num_workers: 4
+  log_every: 20
+  save_every_epochs: 50
+  validate_every_epochs: 1200
+  max_validation_scenes: 64
+  max_steps_per_epoch: null
+  grad_clip: 0.1
+
+smoke:
+  max_steps: 2

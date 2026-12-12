@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "66_scene",
+    "question": "What is the relative position of closet to my forward view direction?",
+    "situation": {
+      "pos": [
+        1,
+        -0.07,
+        0.02
+      ],
+      "rot": {
+        "yaw": 175.2,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (2.5, 0.04, 1.05).</grounding> <reasoning>The closest reachable point is at (2.03, 0.0). The horizontal offset from the agent is (dx, dy) = (1.03, 0.07), so the Euclidean distance from the agent center to the target center is 1.03 m.</reasoning> <answer>1.03 m</answer>",
+    "reason": {
+      "distance": 1.03,
+      "target_xy": [
+        2.03,
+        0
+      ],
+      "object_id": 2220,
+      "object_class": "closet"
+    }
+  }
+]

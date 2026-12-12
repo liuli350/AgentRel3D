@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "3_scene",
+    "question": "What is the relative position of clock to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.6,
+        -0.85,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 161.57,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"clock\", with bbox center (1.92, -1.13, 0.92).</grounding> <reasoning>The closest reachable point is at (1.76, -1.05). The horizontal offset from the agent is (dx, dy) = (1.16, -0.2), so the Euclidean distance from the agent center to the target center is 1.18 m.</reasoning> <answer>1.18 m</answer>",
+    "reason": {
+      "distance": 1.18,
+      "target_xy": [
+        1.76,
+        -1.05
+      ],
+      "object_id": 93,
+      "object_class": "clock"
+    }
+  }
+]

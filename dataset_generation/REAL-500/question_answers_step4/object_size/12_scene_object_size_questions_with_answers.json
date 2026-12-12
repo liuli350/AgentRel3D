@@ -1,0 +1,24 @@
+[
+  {
+    "scene_id": "12_scene",
+    "question": "What is the height of the air_conditioning?",
+    "situation": {
+      "pos": [
+        2.02,
+        0.39,
+        0.01
+      ],
+      "rot": {
+        "yaw": 9.34,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"air_conditioning\", with bbox center (3.46, 0.62, 2.2).</grounding> <reasoning>The air_conditioning is located at (3.46, 0.62, 2.2), with a height of 0.2.</reasoning> <answer>0.2 m</answer>",
+    "reason": {
+      "height": 0.2,
+      "question_type": "height",
+      "object_id": 377,
+      "object_class": "air_conditioning"
+    }
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "63_scene",
+    "question": "What is the relative angle of pc to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.44,
+        0.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -79.97,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"pc\", with bbox center (1.08, -0.27, 0.74).</grounding> <reasoning>The closest reachable point is at (0.88, -0.06). The horizontal offset from the agent is (dx, dy) = (0.44, -0.45). The world-frame bearing computed by atan2(dy, dx) is -45.98 degrees. Subtracting the agent yaw of -79.97 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is 33.99 degrees.</reasoning> <answer>33.99 degrees</answer>",
+    "reason": {
+      "angle": 33.99,
+      "target_xy": [
+        0.88,
+        -0.06
+      ],
+      "object_id": 2154,
+      "object_class": "pc"
+    }
+  }
+]

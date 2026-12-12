@@ -1,0 +1,70 @@
+[
+  {
+    "scene_id": "4_scene",
+    "question": "What are the length and width of the pillow?",
+    "situation": {
+      "pos": [
+        1.52,
+        -0.31,
+        -0.01
+      ],
+      "rot": {
+        "yaw": -40.74,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"pillow\", with bbox center (2.58, -1.22, 0.61).</grounding> <reasoning>The pillow is located at (2.58, -1.22, 0.61), with a length and width of 0.37 and 1.23.</reasoning> <answer>0.37 m × 1.23 m</answer>",
+    "reason": {
+      "length": 0.37,
+      "width": 1.23,
+      "question_type": "length_width",
+      "object_id": 111,
+      "object_class": "pillow"
+    }
+  },
+  {
+    "scene_id": "4_scene",
+    "question": "What are the length and width of the bed?",
+    "situation": {
+      "pos": [
+        0.52,
+        -1.91,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 26.53,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"bed\", with bbox center (1.84, -1.25, 0.26).</grounding> <reasoning>The bed is located at (1.84, -1.25, 0.26), with a length and width of 2.07 and 1.57.</reasoning> <answer>2.07 m × 1.57 m</answer>",
+    "reason": {
+      "length": 2.07,
+      "width": 1.57,
+      "question_type": "length_width",
+      "object_id": 110,
+      "object_class": "bed"
+    }
+  },
+  {
+    "scene_id": "4_scene",
+    "question": "What is the height of the basin?",
+    "situation": {
+      "pos": [
+        0.52,
+        -1.11,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 63.05,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"basin\", with bbox center (1.18, 0.2, 0.65).</grounding> <reasoning>The basin is located at (1.18, 0.2, 0.65), with a height of 0.2.</reasoning> <answer>0.2 m</answer>",
+    "reason": {
+      "height": 0.2,
+      "question_type": "height",
+      "object_id": 122,
+      "object_class": "basin"
+    }
+  }
+]

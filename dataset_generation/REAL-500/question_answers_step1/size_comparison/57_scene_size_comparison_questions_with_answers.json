@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "57_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        1.75,
+        -1.58,
+        0
+      ],
+      "rot": {
+        "yaw": 58.54,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (0.86, -1.85, 0.15).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the table at (0.86, -1.85, 0.15), with dimensions 1.45 × 0.73 and base area of 1.06 square meters.</reasoning> <answer>The table, with dimensions 1.45 × 0.73 meters and a base area of 1.06 square meters.</answer>",
+    "reason": {
+      "length": 1.45,
+      "width": 0.73,
+      "base_area": 1.06,
+      "question_type": "largest_base_area",
+      "object_id": 1917,
+      "object_class": "table",
+      "objects_count": 2
+    }
+  }
+]

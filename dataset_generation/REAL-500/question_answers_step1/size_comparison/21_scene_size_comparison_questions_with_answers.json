@@ -1,0 +1,123 @@
+[
+  {
+    "scene_id": "21_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        3.61,
+        0.26,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 208.62,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"cabinet\", with bbox center (3.5, 0.92, 0.45).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the cabinet at (3.5, 0.92, 0.45), with dimensions 3.11 × 0.77 and base area of 2.39 square meters.</reasoning> <answer>The cabinet, with dimensions 3.11 × 0.77 meters and a base area of 2.39 square meters.</answer>",
+    "reason": {
+      "length": 3.11,
+      "width": 0.77,
+      "base_area": 2.39,
+      "question_type": "largest_base_area",
+      "object_id": 768,
+      "object_class": "cabinet",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "21_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.61,
+        -0.94,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 46.21,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (0.71, -1.66, 0.29).</grounding> <reasoning>Within 1 meter, there are 5 objects. The tallest object is the couch at (0.71, -1.66, 0.29), with a height of 1.0 m.</reasoning> <answer>The couch, with a height of 1.0 m.</answer>",
+    "reason": {
+      "height": 1,
+      "question_type": "highest",
+      "object_id": 786,
+      "object_class": "couch",
+      "objects_count": 5
+    }
+  },
+  {
+    "scene_id": "21_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        4.21,
+        0.06,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 294.79,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (4.12, -0.56, 0.31).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the chair at (4.12, -0.56, 0.31), with dimensions 0.6 × 0.25 and base area of 0.15 square meters.</reasoning> <answer>The chair, with dimensions 0.6 × 0.25 meters and a base area of 0.15 square meters.</answer>",
+    "reason": {
+      "length": 0.6,
+      "width": 0.25,
+      "base_area": 0.15,
+      "question_type": "largest_base_area",
+      "object_id": 756,
+      "object_class": "chair",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "21_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        1.21,
+        0.46,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 285.28,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"plant\", with bbox center (0.78, 0.89, 0.23).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the plant at (0.78, 0.89, 0.23), with a height of 1.13 m.</reasoning> <answer>The plant, with a height of 1.13 m.</answer>",
+    "reason": {
+      "height": 1.13,
+      "question_type": "highest",
+      "object_id": 746,
+      "object_class": "plant",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "21_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        0.61,
+        -0.94,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 52.13,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (0.71, -1.66, 0.29).</grounding> <reasoning>Within 1 meter, there are 5 objects. The object with the largest base area is the couch at (0.71, -1.66, 0.29), with dimensions 1.88 × 1.03 and base area of 1.94 square meters.</reasoning> <answer>The couch, with dimensions 1.88 × 1.03 meters and a base area of 1.94 square meters.</answer>",
+    "reason": {
+      "length": 1.88,
+      "width": 1.03,
+      "base_area": 1.94,
+      "question_type": "largest_base_area",
+      "object_id": 786,
+      "object_class": "couch",
+      "objects_count": 5
+    }
+  }
+]

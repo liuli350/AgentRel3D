@@ -1,0 +1,35 @@
+[
+  {
+    "scene_id": "3_scene",
+    "question": "Can I currently reach the tray in front of me within 3.92 seconds?",
+    "situation": {
+      "pos": [
+        0.6,
+        -1.65,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 60.8,
+        "pitch": 8.11
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.44,
+      "diameter": 0.41,
+      "height": 1.17
+    },
+    "answer": "<grounding>The target is \"tray\", with bbox center (1.55, 0.04, 0.85).</grounding> <reasoning>The closest reachable point is at (1.4, 0.18). The horizontal offset from the agent is (dx, dy) = (0.8, 1.83), so the Euclidean distance from the agent center to the target is 2.0 m. At a speed of 0.44 m/s, the required travel time is 4.55 s, compared with the limit of 3.92 s. so the agent can't reach the tray within the time limit, and the distance is 2.0 m. </reasoning> <answer>No, and the required travel time is 4.55 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 2,
+      "target_xy": [
+        1.4,
+        0.18
+      ],
+      "time_limit": 3.92,
+      "required_time": 4.55,
+      "object_id": 90,
+      "object_class": "tray"
+    }
+  }
+]

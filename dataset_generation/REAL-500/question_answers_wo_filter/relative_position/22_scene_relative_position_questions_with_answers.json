@@ -1,0 +1,127 @@
+[
+  {
+    "scene_id": "22_scene",
+    "question": "What is the relative position of candle to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.17,
+        1.01,
+        -0.03
+      ],
+      "rot": {
+        "yaw": 161.57,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"candle\", with bbox center (2.44, 1.37, 0.8).</grounding> <reasoning>The closest reachable point is at (2.37, 1.29). The horizontal offset from the agent is (dx, dy) = (1.2, 0.28), so the Euclidean distance from the agent center to the target center is 1.23 m.</reasoning> <answer>1.23 m</answer>",
+    "reason": {
+      "distance": 1.23,
+      "target_xy": [
+        2.37,
+        1.29
+      ],
+      "object_id": 823,
+      "object_class": "candle"
+    }
+  },
+  {
+    "scene_id": "22_scene",
+    "question": "What is the relative position of numeric_pattern to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.97,
+        0.81,
+        -0.03
+      ],
+      "rot": {
+        "yaw": 172.79,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"numeric_pattern\", with bbox center (2.28, 0.12, 0.47).</grounding> <reasoning>The closest reachable point is at (2.04, 0.35). The horizontal offset from the agent is (dx, dy) = (1.07, -0.46), so the Euclidean distance from the agent center to the target center is 1.16 m.</reasoning> <answer>1.16 m</answer>",
+    "reason": {
+      "distance": 1.16,
+      "target_xy": [
+        2.04,
+        0.35
+      ],
+      "object_id": 843,
+      "object_class": "numeric_pattern"
+    }
+  },
+  {
+    "scene_id": "22_scene",
+    "question": "What is the relative position of ironing_board to my forward view direction?",
+    "situation": {
+      "pos": [
+        -0.63,
+        -0.99,
+        -0.03
+      ],
+      "rot": {
+        "yaw": -119.7,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"ironing_board\", with bbox center (0.61, -0.26, 0.1).</grounding> <reasoning>The closest reachable point is at (0.51, -0.41). The horizontal offset from the agent is (dx, dy) = (1.14, 0.58), so the Euclidean distance from the agent center to the target center is 1.28 m.</reasoning> <answer>1.28 m</answer>",
+    "reason": {
+      "distance": 1.28,
+      "target_xy": [
+        0.51,
+        -0.41
+      ],
+      "object_id": 847,
+      "object_class": "ironing_board"
+    }
+  },
+  {
+    "scene_id": "22_scene",
+    "question": "What is the relative position of box to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.77,
+        0.41,
+        -0.03
+      ],
+      "rot": {
+        "yaw": -136.87,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"box\", with bbox center (1.17, 1.41, 0.81).</grounding> <reasoning>The closest reachable point is at (1.05, 1.35). The horizontal offset from the agent is (dx, dy) = (0.28, 0.94), so the Euclidean distance from the agent center to the target center is 0.98 m.</reasoning> <answer>0.98 m</answer>",
+    "reason": {
+      "distance": 0.98,
+      "target_xy": [
+        1.05,
+        1.35
+      ],
+      "object_id": 809,
+      "object_class": "box"
+    }
+  },
+  {
+    "scene_id": "22_scene",
+    "question": "What is the relative position of door to my forward view direction?",
+    "situation": {
+      "pos": [
+        -0.63,
+        -0.79,
+        -0.03
+      ],
+      "rot": {
+        "yaw": -24.26,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (0.58, -0.1, 0.96).</grounding> <reasoning>The closest reachable point is at (0.22, -0.28). The horizontal offset from the agent is (dx, dy) = (0.85, 0.51), so the Euclidean distance from the agent center to the target center is 0.99 m.</reasoning> <answer>0.99 m</answer>",
+    "reason": {
+      "distance": 0.99,
+      "target_xy": [
+        0.22,
+        -0.28
+      ],
+      "object_id": 848,
+      "object_class": "door"
+    }
+  }
+]

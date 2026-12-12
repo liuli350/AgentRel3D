@@ -1,0 +1,25 @@
+[
+  {
+    "scene_id": "25_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.85,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 88.3,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the closet at (0.57, 1.36, 0.13), with a height of 2.12 m.</reasoning> <answer>The closet, with a height of 2.12 m.</answer>",
+    "reason": {
+      "height": 2.12,
+      "question_type": "highest",
+      "object_id": 946,
+      "object_class": "closet",
+      "objects_count": 2
+    }
+  }
+]

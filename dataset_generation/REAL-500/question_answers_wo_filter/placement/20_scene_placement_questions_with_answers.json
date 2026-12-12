@@ -1,0 +1,287 @@
+[
+  {
+    "scene_id": "20_scene",
+    "question": "Would I be able to place an object with a diameter of 0.12 meters on the nearest washing_machine?",
+    "situation": {
+      "pos": [
+        2.48,
+        -1.07,
+        0.03
+      ],
+      "rot": {
+        "yaw": 79.95,
+        "pitch": -1.31
+      }
+    },
+    "answer": "<grounding>The target is \"washing_machine\", with bbox center (2.72, 0.31, 0.36).</grounding> <reasoning>The object requires a diameter of 0.12 m for placement. Analyzing the top surface of the washing_machine, the optimal placement point is at (2.72, 0.01, 0.75), the largest available free space has a diameter of 0.12 m, which is sufficient for the required diameter of 0.12 m. </reasoning> <answer>Yes, the placement point closest to the object's center is (2.72, 0.01, 0.75), and the maximum allowable diameter for placement is 0.12 m.</answer>",
+    "reason": {
+      "can_place": true,
+      "required_diameter": 0.12,
+      "max_diameter": 0.12015899999999999,
+      "placement_point": [
+        2.7207485,
+        0.014267499999999995,
+        0.7541989779243177
+      ],
+      "target_bbox": {
+        "object_id": 688,
+        "class": "washing_machine",
+        "bbox_center": [
+          2.7207487285308587,
+          0.31466493480798974,
+          0.3624510000000001
+        ],
+        "bbox_length": [
+          0.6455587646692154,
+          0.7209548259806442,
+          0.7834959558486352
+        ],
+        "rotation_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene_id": "20_scene",
+    "question": "Would I be able to place an object with a diameter of 0.21 meters on the nearest stool?",
+    "situation": {
+      "pos": [
+        0.08,
+        -0.27,
+        0.03
+      ],
+      "rot": {
+        "yaw": 53.08,
+        "pitch": -2.0
+      }
+    },
+    "answer": "<grounding>The target is \"stool\", with bbox center (0.63, 0.47, 0.19).</grounding> <reasoning>The object requires a diameter of 0.21 m for placement. Analyzing the top surface of the stool, the optimal placement point is at (0.63, 0.39, 0.43), the largest available free space has a diameter of 0.22 m, which is sufficient for the required diameter of 0.21 m. </reasoning> <answer>Yes, the placement point closest to the object's center is (0.63, 0.39, 0.43), and the maximum allowable diameter for placement is 0.22 m.</answer>",
+    "reason": {
+      "can_place": true,
+      "required_diameter": 0.21,
+      "max_diameter": 0.2155686,
+      "placement_point": [
+        0.6276915000000001,
+        0.3941033,
+        0.4295935314120014
+      ],
+      "target_bbox": {
+        "object_id": 684,
+        "class": "stool",
+        "bbox_center": [
+          0.6276915371956391,
+          0.4659599161719552,
+          0.1855
+        ],
+        "bbox_length": [
+          0.4182905056600244,
+          0.3592811658807139,
+          0.4881870628240028
+        ],
+        "rotation_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene_id": "20_scene",
+    "question": "Would I be able to place an object with a diameter of 0.18 meters on the nearest stool?",
+    "situation": {
+      "pos": [
+        0.08,
+        -0.27,
+        0.03
+      ],
+      "rot": {
+        "yaw": 53.08,
+        "pitch": -2.0
+      }
+    },
+    "answer": "<grounding>The target is \"stool\", with bbox center (0.63, 0.47, 0.19).</grounding> <reasoning>The object requires a diameter of 0.18 m for placement. Analyzing the top surface of the stool, the optimal placement point is at (0.63, 0.39, 0.43), the largest available free space has a diameter of 0.22 m, which is sufficient for the required diameter of 0.18 m. </reasoning> <answer>Yes, the placement point closest to the object's center is (0.63, 0.39, 0.43), and the maximum allowable diameter for placement is 0.22 m.</answer>",
+    "reason": {
+      "can_place": true,
+      "required_diameter": 0.18,
+      "max_diameter": 0.2155686,
+      "placement_point": [
+        0.6276915000000001,
+        0.3941033,
+        0.4295935314120014
+      ],
+      "target_bbox": {
+        "object_id": 684,
+        "class": "stool",
+        "bbox_center": [
+          0.6276915371956391,
+          0.4659599161719552,
+          0.1855
+        ],
+        "bbox_length": [
+          0.4182905056600244,
+          0.3592811658807139,
+          0.4881870628240028
+        ],
+        "rotation_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene_id": "20_scene",
+    "question": "Would I be able to place an object with a diameter of 0.47 meters on the nearest washing_machine?",
+    "situation": {
+      "pos": [
+        2.48,
+        -1.07,
+        0.03
+      ],
+      "rot": {
+        "yaw": 79.95,
+        "pitch": -1.31
+      }
+    },
+    "answer": "<grounding>The target is \"washing_machine\", with bbox center (2.72, 0.31, 0.36).</grounding> <reasoning>The object requires a diameter of 0.47 m for placement. Analyzing the top surface of the washing_machine, the optimal placement point is at (2.72, 0.01, 0.75), the largest available free space has a diameter of 0.12 m, which is insufficient for the required diameter of 0.47 m.</reasoning> <answer>No, the placement point closest to the object's center is (2.72, 0.01, 0.75), and the maximum allowable diameter for placement is 0.12 m.</answer>",
+    "reason": {
+      "can_place": false,
+      "required_diameter": 0.47,
+      "max_diameter": 0.12015899999999999,
+      "placement_point": [
+        2.7207485,
+        0.014267499999999995,
+        0.7541989779243177
+      ],
+      "target_bbox": {
+        "object_id": 688,
+        "class": "washing_machine",
+        "bbox_center": [
+          2.7207487285308587,
+          0.31466493480798974,
+          0.3624510000000001
+        ],
+        "bbox_length": [
+          0.6455587646692154,
+          0.7209548259806442,
+          0.7834959558486352
+        ],
+        "rotation_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene_id": "20_scene",
+    "question": "Would I be able to place an object with a diameter of 0.19 meters on the nearest counter?",
+    "situation": {
+      "pos": [
+        1.68,
+        -1.47,
+        0.03
+      ],
+      "rot": {
+        "yaw": -26.91,
+        "pitch": -1.44
+      }
+    },
+    "answer": "<grounding>The target is \"counter\", with bbox center (2.81, -2.05, 0.8).</grounding> <reasoning>The object requires a diameter of 0.19 m for placement. Analyzing the top surface of the counter, the optimal placement point is at (1.91, -1.8, 0.83), the largest available free space has a diameter of 0.22 m, which is sufficient for the required diameter of 0.19 m. </reasoning> <answer>Yes, the placement point closest to the object's center is (1.91, -1.8, 0.83), and the maximum allowable diameter for placement is 0.22 m.</answer>",
+    "reason": {
+      "can_place": true,
+      "required_diameter": 0.19,
+      "max_diameter": 0.22322308333333307,
+      "placement_point": [
+        1.9117230666666667,
+        -1.8043285416666666,
+        0.8268991377299492
+      ],
+      "target_bbox": {
+        "object_id": 723,
+        "class": "counter",
+        "bbox_center": [
+          2.8105694374787293,
+          -2.0451747339773925,
+          0.799893
+        ],
+        "bbox_length": [
+          3.8521996915302004,
+          0.7049149494466406,
+          0.054012275459898396
+        ],
+        "rotation_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  }
+]

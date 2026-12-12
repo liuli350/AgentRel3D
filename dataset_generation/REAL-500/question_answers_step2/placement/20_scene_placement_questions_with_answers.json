@@ -1,0 +1,59 @@
+[
+  {
+    "scene_id": "20_scene",
+    "question": "Would I be able to place an object with a diameter of 0.19 meters on the nearest counter?",
+    "situation": {
+      "pos": [
+        1.68,
+        -1.47,
+        0.03
+      ],
+      "rot": {
+        "yaw": -26.91,
+        "pitch": -1.44
+      }
+    },
+    "answer": "<grounding>The target is \"counter\", with bbox center (2.81, -2.05, 0.8).</grounding> <reasoning>The object requires a diameter of 0.19 m for placement. Analyzing the top surface of the counter, the optimal placement point is at (1.91, -1.8, 0.83), the largest available free space has a diameter of 0.22 m, which is sufficient for the required diameter of 0.19 m. </reasoning> <answer>Yes, the placement point closest to the object's center is (1.91, -1.8, 0.83), and the maximum allowable diameter for placement is 0.22 m.</answer>",
+    "reason": {
+      "can_place": true,
+      "required_diameter": 0.19,
+      "max_diameter": 0.22322308333333307,
+      "placement_point": [
+        1.9117230666666667,
+        -1.8043285416666666,
+        0.8268991377299492
+      ],
+      "target_bbox": {
+        "object_id": 723,
+        "class": "counter",
+        "bbox_center": [
+          2.8105694374787293,
+          -2.0451747339773925,
+          0.799893
+        ],
+        "bbox_length": [
+          3.8521996915302004,
+          0.7049149494466406,
+          0.054012275459898396
+        ],
+        "rotation_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  }
+]

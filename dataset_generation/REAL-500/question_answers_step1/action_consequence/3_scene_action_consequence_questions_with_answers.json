@@ -1,0 +1,46 @@
+[
+  {
+    "scene_id": "3_scene",
+    "question": "If I currently move 1.65m forward in my view direction, will a collision occur? Please provide the nearest object that would collide.",
+    "situation": {
+      "pos": [
+        1,
+        0.95,
+        -0.01
+      ],
+      "rot": {
+        "yaw": -169.06,
+        "pitch": 0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.41,
+      "height": 1.52
+    },
+    "answer": "<grounding> No collision target is found </grounding> <reasoning> Based on the agent position (1.0, 0.95, -0.01), rotation yaw = -169.06 degrees, forward movement of 1.65 m, and the agent diameter 0.41 m, the swept rectangle area has corners at [(0.96, 1.15), (1.04, 0.75), (-0.58, 0.44), (-0.66, 0.84)]. This swept volume along the path does not intersect any object. </reasoning> <answer> The agent will not collide with anything during this forward movement. </answer>",
+    "reason": {
+      "collision_distance": null,
+      "object_id": null,
+      "object_class": null,
+      "swept_rectangle": [
+        [
+          0.96,
+          1.15
+        ],
+        [
+          1.04,
+          0.75
+        ],
+        [
+          -0.58,
+          0.44
+        ],
+        [
+          -0.66,
+          0.84
+        ]
+      ],
+      "move_distance": 1.65
+    }
+  }
+]

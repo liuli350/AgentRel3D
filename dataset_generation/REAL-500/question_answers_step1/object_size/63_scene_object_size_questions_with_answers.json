@@ -1,0 +1,25 @@
+[
+  {
+    "scene_id": "63_scene",
+    "question": "What are the length and width of the pillow?",
+    "situation": {
+      "pos": [
+        0.84,
+        1.19,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 126.59,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"pillow\", with bbox center (0.04, 2.27, 0.42).</grounding> <reasoning>The pillow is located at (0.04, 2.27, 0.42), with a length and width of 0.39 and 0.9.</reasoning> <answer>0.39 m × 0.9 m</answer>",
+    "reason": {
+      "length": 0.39,
+      "width": 0.9,
+      "question_type": "length_width",
+      "object_id": 2147,
+      "object_class": "pillow"
+    }
+  }
+]

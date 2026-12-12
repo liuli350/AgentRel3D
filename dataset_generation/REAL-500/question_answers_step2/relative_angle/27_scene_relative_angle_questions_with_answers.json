@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "27_scene",
+    "question": "What is the relative angle of game_controller to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.85,
+        0.26,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -102.49,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"game_controller\", with bbox center (1.75, 1.04, 0.56).</grounding> <reasoning>The closest reachable point is at (1.83, 1.0). The horizontal offset from the agent is (dx, dy) = (-0.02, 0.74). The world-frame bearing computed by atan2(dy, dx) is 91.58 degrees. Subtracting the agent yaw of -102.49 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is -165.93 degrees.</reasoning> <answer>-165.93 degrees</answer>",
+    "reason": {
+      "angle": -165.93,
+      "target_xy": [
+        1.83,
+        1
+      ],
+      "object_id": 995,
+      "object_class": "game_controller"
+    }
+  }
+]

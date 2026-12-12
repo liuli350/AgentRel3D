@@ -1,0 +1,80 @@
+[
+  {
+    "scene_id": "21_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        1.61,
+        0.86,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 111.29,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (1.45, 1.24, 0.86).</grounding> <reasoning>The agent orientation is yaw 111.29 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"door\", located at (1.45, 1.24, 0.86).</reasoning> <answer>door</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.45,
+        1.24,
+        0.86
+      ],
+      "object_id": 749,
+      "object_class": "door",
+      "nearby_objects_count": 2
+    }
+  },
+  {
+    "scene_id": "21_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        1.41,
+        0.66,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 159.62,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"plant\", with bbox center (0.78, 0.89, 0.23).</grounding> <reasoning>The agent orientation is yaw 159.62 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"plant\", located at (0.78, 0.89, 0.23).</reasoning> <answer>plant</answer>",
+    "reason": {
+      "target_bbox_center": [
+        0.78,
+        0.89,
+        0.23
+      ],
+      "object_id": 746,
+      "object_class": "plant",
+      "nearby_objects_count": 2
+    }
+  },
+  {
+    "scene_id": "21_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        4.21,
+        0.26,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 136.73,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"cabinet\", with bbox center (3.5, 0.92, 0.45).</grounding> <reasoning>The agent orientation is yaw 136.73 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"cabinet\", located at (3.5, 0.92, 0.45).</reasoning> <answer>cabinet</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3.5,
+        0.92,
+        0.45
+      ],
+      "object_id": 768,
+      "object_class": "cabinet",
+      "nearby_objects_count": 3
+    }
+  }
+]

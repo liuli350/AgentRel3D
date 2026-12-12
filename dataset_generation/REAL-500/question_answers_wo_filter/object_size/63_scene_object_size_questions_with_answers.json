@@ -1,0 +1,225 @@
+[
+  {
+    "scene_id": "63_scene",
+    "question": "What is the height of the shelves?",
+    "situation": {
+      "pos": [
+        2.64,
+        0.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -31.25,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (3.33, -0.02, 0.06).</grounding> <reasoning>The shelves is located at (3.33, -0.02, 0.06), with a height of 2.09.</reasoning> <answer>2.09 m</answer>",
+    "reason": {
+      "height": 2.09,
+      "question_type": "height",
+      "object_id": 2152,
+      "object_class": "shelves"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "What is the height of the book?",
+    "situation": {
+      "pos": [
+        1.44,
+        1.19,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -60.5,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"book\", with bbox center (2.14, -0.05, 0.59).</grounding> <reasoning>The book is located at (2.14, -0.05, 0.59), with a height of 0.09.</reasoning> <answer>0.09 m</answer>",
+    "reason": {
+      "height": 0.09,
+      "question_type": "height",
+      "object_id": 2170,
+      "object_class": "book"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "What is the height of the closet?",
+    "situation": {
+      "pos": [
+        1.84,
+        1.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 60.0,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (2.55, 2.62, 0.1).</grounding> <reasoning>The closet is located at (2.55, 2.62, 0.1), with a height of 1.82.</reasoning> <answer>1.82 m</answer>",
+    "reason": {
+      "height": 1.82,
+      "question_type": "height",
+      "object_id": 2136,
+      "object_class": "closet"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "What is the height of the shoes?",
+    "situation": {
+      "pos": [
+        1.24,
+        1.19,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 19.4,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shoes\", with bbox center (2.63, 1.68, 0.01).</grounding> <reasoning>The shoes is located at (2.63, 1.68, 0.01), with a height of 0.26.</reasoning> <answer>0.26 m</answer>",
+    "reason": {
+      "height": 0.26,
+      "question_type": "height",
+      "object_id": 2135,
+      "object_class": "shoes"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "What are the length and width of the pc?",
+    "situation": {
+      "pos": [
+        0.44,
+        0.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -46.13,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"pc\", with bbox center (1.08, -0.27, 0.74).</grounding> <reasoning>The pc is located at (1.08, -0.27, 0.74), with a length and width of 0.45 and 0.42.</reasoning> <answer>0.45 m × 0.42 m</answer>",
+    "reason": {
+      "length": 0.45,
+      "width": 0.42,
+      "question_type": "length_width",
+      "object_id": 2154,
+      "object_class": "pc"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "What is the height of the pen_holder?",
+    "situation": {
+      "pos": [
+        1.24,
+        0.79,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -48.62,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"pen_holder\", with bbox center (2.17, -0.26, 0.65).</grounding> <reasoning>The pen_holder is located at (2.17, -0.26, 0.65), with a height of 0.23.</reasoning> <answer>0.23 m</answer>",
+    "reason": {
+      "height": 0.23,
+      "question_type": "height",
+      "object_id": 2165,
+      "object_class": "pen_holder"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "What is the height of the clutter?",
+    "situation": {
+      "pos": [
+        1.84,
+        1.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 61.58,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"clutter\", with bbox center (2.53, 2.67, 1.51).</grounding> <reasoning>The clutter is located at (2.53, 2.67, 1.51), with a height of 0.25.</reasoning> <answer>0.25 m</answer>",
+    "reason": {
+      "height": 0.25,
+      "question_type": "height",
+      "object_id": 2158,
+      "object_class": "clutter"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "What is the height of the pen_case?",
+    "situation": {
+      "pos": [
+        2.64,
+        0.59,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -114.05,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"pen_case\", with bbox center (2.36, -0.03, 0.53).</grounding> <reasoning>The pen_case is located at (2.36, -0.03, 0.53), with a height of 0.1.</reasoning> <answer>0.1 m</answer>",
+    "reason": {
+      "height": 0.1,
+      "question_type": "height",
+      "object_id": 2164,
+      "object_class": "pen_case"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "What are the length and width of the clothes_box?",
+    "situation": {
+      "pos": [
+        0.44,
+        0.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 137.45,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"clothes_box\", with bbox center (-0.0, 0.8, -0.03).</grounding> <reasoning>The clothes_box is located at (-0.0, 0.8, -0.03), with a length and width of 0.53 and 0.61.</reasoning> <answer>0.53 m × 0.61 m</answer>",
+    "reason": {
+      "length": 0.53,
+      "width": 0.61,
+      "question_type": "length_width",
+      "object_id": 2160,
+      "object_class": "clothes_box"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "What are the length and width of the pillow?",
+    "situation": {
+      "pos": [
+        0.84,
+        1.19,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 126.59,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"pillow\", with bbox center (0.04, 2.27, 0.42).</grounding> <reasoning>The pillow is located at (0.04, 2.27, 0.42), with a length and width of 0.39 and 0.9.</reasoning> <answer>0.39 m × 0.9 m</answer>",
+    "reason": {
+      "length": 0.39,
+      "width": 0.9,
+      "question_type": "length_width",
+      "object_id": 2147,
+      "object_class": "pillow"
+    }
+  }
+]

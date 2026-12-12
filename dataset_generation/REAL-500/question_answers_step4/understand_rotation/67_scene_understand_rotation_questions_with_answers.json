@@ -1,0 +1,80 @@
+[
+  {
+    "scene_id": "67_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.8,
+        -0.87,
+        0.02
+      ],
+      "rot": {
+        "yaw": 109.92,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (2.47, 0.05, 1.05).</grounding> <reasoning>The agent orientation is yaw 109.92 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"closet\", located at (2.47, 0.05, 1.05).</reasoning> <answer>closet</answer>",
+    "reason": {
+      "target_bbox_center": [
+        2.47,
+        0.05,
+        1.05
+      ],
+      "object_id": 2244,
+      "object_class": "closet",
+      "nearby_objects_count": 3
+    }
+  },
+  {
+    "scene_id": "67_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.2,
+        -0.47,
+        0.02
+      ],
+      "rot": {
+        "yaw": 62.91,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (2.47, 0.05, 1.05).</grounding> <reasoning>The agent orientation is yaw 62.91 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"closet\", located at (2.47, 0.05, 1.05).</reasoning> <answer>closet</answer>",
+    "reason": {
+      "target_bbox_center": [
+        2.47,
+        0.05,
+        1.05
+      ],
+      "object_id": 2244,
+      "object_class": "closet",
+      "nearby_objects_count": 2
+    }
+  },
+  {
+    "scene_id": "67_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.2,
+        -0.67,
+        0.02
+      ],
+      "rot": {
+        "yaw": -158.96,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (1.56, -0.91, 0.58).</grounding> <reasoning>The agent orientation is yaw -158.96 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"shelves\", located at (1.56, -0.91, 0.58).</reasoning> <answer>shelves</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.56,
+        -0.91,
+        0.58
+      ],
+      "object_id": 2245,
+      "object_class": "shelves",
+      "nearby_objects_count": 2
+    }
+  }
+]

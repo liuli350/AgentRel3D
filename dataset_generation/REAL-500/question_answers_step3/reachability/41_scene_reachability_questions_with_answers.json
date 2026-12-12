@@ -1,0 +1,66 @@
+[
+  {
+    "scene_id": "41_scene",
+    "question": [
+      "Can I currently reach the telephone in front of me?"
+    ],
+    "situation": {
+      "pos": [
+        1.55,
+        -1.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": -130.98,
+        "pitch": 14.79
+      }
+    },
+    "agent_profile": {
+      "height": 1.07,
+      "reach": 0.41
+    },
+    "answer": "<grounding>The target is \"telephone\", with bbox center (0.95, -1.87, 0.83).</grounding> <reasoning>The closest reachable point is at (1.02, -1.83). The horizontal offset from the agent is (dx, dy) = (-0.53, -0.65), so the Euclidean distance from the agent center to the target is 0.84 m. The agent reach distance is 0.41 m, so the agent can't reach the telephone. </reasoning> <answer>No, and the distance is 0.84 m.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 0.84,
+      "target_xy": [
+        1.02,
+        -1.83
+      ],
+      "object_id": 1439,
+      "object_class": "telephone"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": [
+      "Can I currently reach the plate in front of me?"
+    ],
+    "situation": {
+      "pos": [
+        1.35,
+        -0.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": 98.92,
+        "pitch": -7.94
+      }
+    },
+    "agent_profile": {
+      "height": 1.53,
+      "reach": 0.98
+    },
+    "answer": "<grounding>The target is \"plate\", with bbox center (1.18, 0.9, 0.66).</grounding> <reasoning>The closest reachable point is at (1.33, 0.77). The horizontal offset from the agent is (dx, dy) = (-0.02, 0.95), so the Euclidean distance from the agent center to the target is 0.95 m. The agent reach distance is 0.98 m, so the agent can reach the plate. </reasoning> <answer>Yes, and the distance is 0.95 m.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 0.95,
+      "target_xy": [
+        1.33,
+        0.77
+      ],
+      "object_id": 1453,
+      "object_class": "plate"
+    }
+  }
+]

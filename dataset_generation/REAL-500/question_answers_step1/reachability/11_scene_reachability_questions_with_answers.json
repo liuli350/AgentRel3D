@@ -1,0 +1,34 @@
+[
+  {
+    "scene_id": "11_scene",
+    "question": [
+      "Can I currently reach the trash_bin in front of me?"
+    ],
+    "situation": {
+      "pos": [
+        1.96,
+        -0.7,
+        0.01
+      ],
+      "rot": {
+        "yaw": 45.38,
+        "pitch": -4.68
+      }
+    },
+    "agent_profile": {
+      "height": 0.71,
+      "reach": 1
+    },
+    "answer": "<grounding>The target is \"trash_bin\", with bbox center (3.01, 0.37, 0.25).</grounding> <reasoning>The closest reachable point is at (2.89, 0.29). The horizontal offset from the agent is (dx, dy) = (0.93, 0.99), so the Euclidean distance from the agent center to the target is 1.36 m. The agent reach distance is 1.0 m, so the agent can't reach the trash_bin. </reasoning> <answer>No, and the distance is 1.36 m.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.36,
+      "target_xy": [
+        2.89,
+        0.29
+      ],
+      "object_id": 311,
+      "object_class": "trash_bin"
+    }
+  }
+]

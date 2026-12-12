@@ -1,0 +1,92 @@
+[
+  {
+    "scene_id": "8_scene",
+    "question": "What is the height of the bed?",
+    "situation": {
+      "pos": [
+        0.22,
+        -2.71,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 9.04,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"bed\", with bbox center (1.52, -2.5, 0.26).</grounding> <reasoning>The bed is located at (1.52, -2.5, 0.26), with a height of 0.51.</reasoning> <answer>0.51 m</answer>",
+    "reason": {
+      "height": 0.51,
+      "question_type": "height",
+      "object_id": 271,
+      "object_class": "bed"
+    }
+  },
+  {
+    "scene_id": "8_scene",
+    "question": "What is the height of the window?",
+    "situation": {
+      "pos": [
+        0.22,
+        -2.71,
+        -0.01
+      ],
+      "rot": {
+        "yaw": -60.09,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"window\", with bbox center (0.48, -3.15, 1.36).</grounding> <reasoning>The window is located at (0.48, -3.15, 1.36), with a height of 1.24.</reasoning> <answer>1.24 m</answer>",
+    "reason": {
+      "height": 1.24,
+      "question_type": "height",
+      "object_id": 274,
+      "object_class": "window"
+    }
+  },
+  {
+    "scene_id": "8_scene",
+    "question": "What are the length and width of the night_table?",
+    "situation": {
+      "pos": [
+        1.02,
+        -1.71,
+        -0.01
+      ],
+      "rot": {
+        "yaw": -1.56,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"night_table\", with bbox center (2.36, -1.74, 0.27).</grounding> <reasoning>The night_table is located at (2.36, -1.74, 0.27), with a length and width of 0.46 and 0.5.</reasoning> <answer>0.46 m × 0.5 m</answer>",
+    "reason": {
+      "length": 0.46,
+      "width": 0.5,
+      "question_type": "length_width",
+      "object_id": 261,
+      "object_class": "night_table"
+    }
+  },
+  {
+    "scene_id": "8_scene",
+    "question": "What are the length and width of the toy?",
+    "situation": {
+      "pos": [
+        1.02,
+        -1.51,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 3.44,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"toy\", with bbox center (2.44, -1.42, 0.81).</grounding> <reasoning>The toy is located at (2.44, -1.42, 0.81), with a length and width of 0.15 and 0.13.</reasoning> <answer>0.15 m × 0.13 m</answer>",
+    "reason": {
+      "length": 0.15,
+      "width": 0.13,
+      "question_type": "length_width",
+      "object_id": 254,
+      "object_class": "toy"
+    }
+  }
+]

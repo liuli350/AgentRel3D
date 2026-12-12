@@ -1,0 +1,46 @@
+[
+  {
+    "scene_id": "40_scene",
+    "question": "What is the height of the door?",
+    "situation": {
+      "pos": [
+        0.55,
+        -0.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": 108.3,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (0.25, 0.74, 0.17).</grounding> <reasoning>The door is located at (0.25, 0.74, 0.17), with a height of 1.98.</reasoning> <answer>1.98 m</answer>",
+    "reason": {
+      "height": 1.98,
+      "question_type": "height",
+      "object_id": 1427,
+      "object_class": "door"
+    }
+  },
+  {
+    "scene_id": "40_scene",
+    "question": "What is the height of the tv_set?",
+    "situation": {
+      "pos": [
+        2.35,
+        -1.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": -22.34,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"tv_set\", with bbox center (3.66, -1.72, 0.23).</grounding> <reasoning>The tv_set is located at (3.66, -1.72, 0.23), with a height of 0.44.</reasoning> <answer>0.44 m</answer>",
+    "reason": {
+      "height": 0.44,
+      "question_type": "height",
+      "object_id": 1409,
+      "object_class": "tv_set"
+    }
+  }
+]

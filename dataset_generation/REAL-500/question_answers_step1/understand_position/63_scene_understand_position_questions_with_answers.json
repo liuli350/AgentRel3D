@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "63_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        2.04,
+        1.19,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -141.17,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (1.88, 0.39, -0.36).</grounding> <reasoning>Given the agent position at (2.04, 1.19, -0.05), the closest object is \"chair\", which is located at (1.88, 0.39, -0.36).</reasoning> <answer>chair</answer>",
+    "reason": {
+      "object_location": [
+        1.88,
+        0.39,
+        -0.36
+      ],
+      "object_id": 2133,
+      "object_class": "chair"
+    }
+  }
+]

@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/data/
+outputs/
+*.log
+/annotations/scannet_clasp_cf_*.pt
+/annotations/chat-scenepp/
+/annotations/esqa/
+/annotations/checkpoints/
+
+# dataset generation caches / local scene dumps
+dataset_generation/**/__pycache__/
+dataset_generation/**/*.pyc
+
+
+# dataset generation caches / local scene dumps
+dataset_generation/**/__pycache__/
+dataset_generation/**/*.pyc
+
+
+# CF-CLASP pretrain local artifacts
+cf_clasp_pretrain/outputs/
+cf_clasp_pretrain/**/__pycache__/
+cf_clasp_pretrain/checkpoints/*.pth
+
+# Hugging Face release assets (download into repository root)
+/annotations/
+/datasets/
+/model_weights/
+/scene_encoder_weights/
+/.cache/huggingface/

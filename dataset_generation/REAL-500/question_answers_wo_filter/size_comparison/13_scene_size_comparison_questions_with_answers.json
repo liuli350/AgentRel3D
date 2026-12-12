@@ -1,0 +1,102 @@
+[
+  {
+    "scene_id": "13_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        2.61,
+        -0.88,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 208.62,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"cushion\", with bbox center (1.86, -1.03, 0.63).</grounding> <reasoning>Within 1 meter, there are 3 objects. The object with the largest base area is the cushion at (1.86, -1.03, 0.63), with dimensions 0.78 × 0.79 and base area of 0.62 square meters.</reasoning> <answer>The cushion, with dimensions 0.78 × 0.79 meters and a base area of 0.62 square meters.</answer>",
+    "reason": {
+      "length": 0.78,
+      "width": 0.79,
+      "base_area": 0.62,
+      "question_type": "largest_base_area",
+      "object_id": 471,
+      "object_class": "cushion",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "13_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        2.61,
+        -0.88,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 239.24,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"cushion\", with bbox center (1.86, -1.03, 0.63).</grounding> <reasoning>Within 1 meter, there are 3 objects. The object with the largest base area is the cushion at (1.86, -1.03, 0.63), with dimensions 0.78 × 0.79 and base area of 0.62 square meters.</reasoning> <answer>The cushion, with dimensions 0.78 × 0.79 meters and a base area of 0.62 square meters.</answer>",
+    "reason": {
+      "length": 0.78,
+      "width": 0.79,
+      "base_area": 0.62,
+      "question_type": "largest_base_area",
+      "object_id": 471,
+      "object_class": "cushion",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "13_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        2.61,
+        -0.88,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 99.76,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"cushion\", with bbox center (1.86, -1.03, 0.63).</grounding> <reasoning>Within 1 meter, there are 3 objects. The object with the largest base area is the cushion at (1.86, -1.03, 0.63), with dimensions 0.78 × 0.79 and base area of 0.62 square meters.</reasoning> <answer>The cushion, with dimensions 0.78 × 0.79 meters and a base area of 0.62 square meters.</answer>",
+    "reason": {
+      "length": 0.78,
+      "width": 0.79,
+      "base_area": 0.62,
+      "question_type": "largest_base_area",
+      "object_id": 471,
+      "object_class": "cushion",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "13_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        2.61,
+        -0.88,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 294.79,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"cushion\", with bbox center (1.86, -1.03, 0.63).</grounding> <reasoning>Within 1 meter, there are 3 objects. The object with the largest base area is the cushion at (1.86, -1.03, 0.63), with dimensions 0.78 × 0.79 and base area of 0.62 square meters.</reasoning> <answer>The cushion, with dimensions 0.78 × 0.79 meters and a base area of 0.62 square meters.</answer>",
+    "reason": {
+      "length": 0.78,
+      "width": 0.79,
+      "base_area": 0.62,
+      "question_type": "largest_base_area",
+      "object_id": 471,
+      "object_class": "cushion",
+      "objects_count": 3
+    }
+  }
+]

@@ -1,0 +1,652 @@
+[
+  {
+    "scene_id": "47_scene",
+    "question": "Can I currently pass through the gap between the shelves and curtain in front of me? Please provide the gap size.",
+    "situation": {
+      "pos": [
+        2.64,
+        0.59,
+        -0.1
+      ],
+      "rot": {
+        "yaw": 2.37,
+        "pitch": 0.0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.46,
+      "height": 1.49
+    },
+    "question_type": [
+      "action_ability",
+      "passability"
+    ],
+    "answer": "<grounding>The target objects are the \"shelves\" and the \"curtain\", with bbox centers (3.45, 0.16, 0.05) and (3.36, 1.29, 0.85).</grounding> <reasoning>The center of the gap between them is at (3.16, 0.62) on the 2D occupancy map, and the gap width is 0.15 m. The agent diameter is 0.46 m. Since the gap is narrower than the agent diameter, the agent cannot pass through it.</reasoning> <answer>No, and the gap size is 0.15 m.</answer>",
+    "reason": {
+      "gap": 0.15,
+      "object_ids": [
+        1629,
+        1627
+      ],
+      "object_classes": [
+        "shelves",
+        "curtain"
+      ],
+      "gap_center": [
+        3.16,
+        0.62
+      ],
+      "gap_side_points": [
+        [
+          3.16,
+          0.54
+        ],
+        [
+          3.16,
+          0.69
+        ]
+      ],
+      "approach_xy": [
+        2.83,
+        0.6
+      ],
+      "distance_to_gap_center": 0.52,
+      "grid_resolution": 0.1,
+      "floor_z": -0.1,
+      "agent_radius": 0.23,
+      "map_shape": [
+        73,
+        54
+      ],
+      "raw_blocked_cell_count": 1278,
+      "inflated_blocked_cell_count": 1873,
+      "gap_recomputed_from_object_bbox": true,
+      "same_class_clearance": 0.5
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "Can I currently pass through the gap between the wastebasket and night_stand in front of me? Please provide the gap size.",
+    "situation": {
+      "pos": [
+        1.44,
+        1.59,
+        -0.1
+      ],
+      "rot": {
+        "yaw": -139.17,
+        "pitch": 0.0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.46,
+      "height": 1.49
+    },
+    "question_type": [
+      "action_ability",
+      "passability"
+    ],
+    "answer": "<grounding>The target objects are the \"wastebasket\" and the \"night_stand\", with bbox centers (1.31, 0.32, -0.0) and (-0.06, 1.57, 0.12).</grounding> <reasoning>The center of the gap between them is at (0.65, 0.91) on the 2D occupancy map, and the gap width is 1.24 m. The agent diameter is 0.46 m. Since the gap is wider than the agent diameter, the agent can pass through it.</reasoning> <answer>Yes, and the gap size is 1.24 m.</answer>",
+    "reason": {
+      "gap": 1.24,
+      "object_ids": [
+        1646,
+        1620
+      ],
+      "object_classes": [
+        "wastebasket",
+        "night_stand"
+      ],
+      "gap_center": [
+        0.65,
+        0.91
+      ],
+      "gap_side_points": [
+        [
+          1.11,
+          0.5
+        ],
+        [
+          0.19,
+          1.32
+        ]
+      ],
+      "approach_xy": [
+        0.9,
+        1.13
+      ],
+      "distance_to_gap_center": 1.04,
+      "grid_resolution": 0.1,
+      "floor_z": -0.1,
+      "agent_radius": 0.23,
+      "map_shape": [
+        73,
+        54
+      ],
+      "raw_blocked_cell_count": 1278,
+      "inflated_blocked_cell_count": 1873,
+      "gap_recomputed_from_object_bbox": true,
+      "same_class_clearance": 0.5
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "Can I currently pass through the gap between the bed and wastebasket in front of me? Please provide the gap size.",
+    "situation": {
+      "pos": [
+        2.64,
+        1.39,
+        -0.1
+      ],
+      "rot": {
+        "yaw": -170.1,
+        "pitch": 0.0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.46,
+      "height": 1.49
+    },
+    "question_type": [
+      "action_ability",
+      "passability"
+    ],
+    "answer": "<grounding>The target objects are the \"bed\" and the \"wastebasket\", with bbox centers (1.13, 2.46, 0.28) and (1.31, 0.32, -0.0).</grounding> <reasoning>The center of the gap between them is at (1.5, 1.2) on the 2D occupancy map, and the gap width is 1.39 m. The agent diameter is 0.46 m. Since the gap is wider than the agent diameter, the agent can pass through it.</reasoning> <answer>Yes, and the gap size is 1.39 m.</answer>",
+    "reason": {
+      "gap": 1.39,
+      "object_ids": [
+        1623,
+        1646
+      ],
+      "object_classes": [
+        "bed",
+        "wastebasket"
+      ],
+      "gap_center": [
+        1.5,
+        1.2
+      ],
+      "gap_side_points": [
+        [
+          1.5,
+          1.89
+        ],
+        [
+          1.5,
+          0.5
+        ]
+      ],
+      "approach_xy": [
+        1.82,
+        1.25
+      ],
+      "distance_to_gap_center": 1.16,
+      "grid_resolution": 0.1,
+      "floor_z": -0.1,
+      "agent_radius": 0.23,
+      "map_shape": [
+        73,
+        54
+      ],
+      "raw_blocked_cell_count": 1278,
+      "inflated_blocked_cell_count": 1873,
+      "gap_recomputed_from_object_bbox": true,
+      "same_class_clearance": 0.5
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "Can I currently pass through the gap between the clothes_box and table in front of me? Please provide the gap size.",
+    "situation": {
+      "pos": [
+        0.64,
+        1.59,
+        -0.1
+      ],
+      "rot": {
+        "yaw": -94.64,
+        "pitch": 0.0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.46,
+      "height": 1.49
+    },
+    "question_type": [
+      "action_ability",
+      "passability"
+    ],
+    "answer": "<grounding>The target objects are the \"clothes_box\" and the \"table\", with bbox centers (0.07, 0.81, -0.03) and (1.84, -0.04, 0.49).</grounding> <reasoning>The center of the gap between them is at (0.55, 0.42) on the 2D occupancy map, and the gap width is 0.46 m. The agent diameter is 0.46 m. Since the gap is narrower than the agent diameter, the agent cannot pass through it.</reasoning> <answer>No, and the gap size is 0.46 m.</answer>",
+    "reason": {
+      "gap": 0.46,
+      "object_ids": [
+        1638,
+        1630
+      ],
+      "object_classes": [
+        "clothes_box",
+        "table"
+      ],
+      "gap_center": [
+        0.55,
+        0.42
+      ],
+      "gap_side_points": [
+        [
+          0.33,
+          0.5
+        ],
+        [
+          0.76,
+          0.35
+        ]
+      ],
+      "approach_xy": [
+        0.57,
+        0.75
+      ],
+      "distance_to_gap_center": 1.17,
+      "grid_resolution": 0.1,
+      "floor_z": -0.1,
+      "agent_radius": 0.23,
+      "map_shape": [
+        73,
+        54
+      ],
+      "raw_blocked_cell_count": 1278,
+      "inflated_blocked_cell_count": 1873,
+      "gap_recomputed_from_object_bbox": true,
+      "same_class_clearance": 0.5
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "Can I currently pass through the gap between the clothes_box and bed in front of me? Please provide the gap size.",
+    "situation": {
+      "pos": [
+        2.84,
+        1.39,
+        -0.1
+      ],
+      "rot": {
+        "yaw": 177.57,
+        "pitch": 0.0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.46,
+      "height": 1.49
+    },
+    "question_type": [
+      "action_ability",
+      "passability"
+    ],
+    "answer": "<grounding>The target objects are the \"clothes_box\" and the \"bed\", with bbox centers (0.07, 0.81, -0.03) and (1.13, 2.46, 0.28).</grounding> <reasoning>The center of the gap between them is at (0.33, 1.5) on the 2D occupancy map, and the gap width is 0.78 m. The agent diameter is 0.46 m. Since the gap is wider than the agent diameter, the agent can pass through it.</reasoning> <answer>Yes, and the gap size is 0.78 m.</answer>",
+    "reason": {
+      "gap": 0.78,
+      "object_ids": [
+        1638,
+        1623
+      ],
+      "object_classes": [
+        "clothes_box",
+        "bed"
+      ],
+      "gap_center": [
+        0.33,
+        1.5
+      ],
+      "gap_side_points": [
+        [
+          0.33,
+          1.11
+        ],
+        [
+          0.33,
+          1.89
+        ]
+      ],
+      "approach_xy": [
+        0.66,
+        1.49
+      ],
+      "distance_to_gap_center": 2.51,
+      "grid_resolution": 0.1,
+      "floor_z": -0.1,
+      "agent_radius": 0.23,
+      "map_shape": [
+        73,
+        54
+      ],
+      "raw_blocked_cell_count": 1278,
+      "inflated_blocked_cell_count": 1873,
+      "gap_recomputed_from_object_bbox": true,
+      "same_class_clearance": 0.5
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "Can I currently pass through the gap between the night_stand and clothes_box in front of me? Please provide the gap size.",
+    "situation": {
+      "pos": [
+        1.84,
+        1.39,
+        -0.1
+      ],
+      "rot": {
+        "yaw": -173.88,
+        "pitch": 0.0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.46,
+      "height": 1.49
+    },
+    "question_type": [
+      "action_ability",
+      "passability"
+    ],
+    "answer": "<grounding>The target objects are the \"night_stand\" and the \"clothes_box\", with bbox centers (-0.06, 1.57, 0.12) and (0.07, 0.81, -0.03).</grounding> <reasoning>The center of the gap between them is at (0.19, 1.22) on the 2D occupancy map, and the gap width is 0.21 m. The agent diameter is 0.46 m. Since the gap is narrower than the agent diameter, the agent cannot pass through it.</reasoning> <answer>No, and the gap size is 0.21 m.</answer>",
+    "reason": {
+      "gap": 0.21,
+      "object_ids": [
+        1620,
+        1638
+      ],
+      "object_classes": [
+        "night_stand",
+        "clothes_box"
+      ],
+      "gap_center": [
+        0.19,
+        1.22
+      ],
+      "gap_side_points": [
+        [
+          0.19,
+          1.32
+        ],
+        [
+          0.19,
+          1.11
+        ]
+      ],
+      "approach_xy": [
+        0.52,
+        1.25
+      ],
+      "distance_to_gap_center": 1.66,
+      "grid_resolution": 0.1,
+      "floor_z": -0.1,
+      "agent_radius": 0.23,
+      "map_shape": [
+        73,
+        54
+      ],
+      "raw_blocked_cell_count": 1278,
+      "inflated_blocked_cell_count": 1873,
+      "gap_recomputed_from_object_bbox": true,
+      "same_class_clearance": 0.5
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "Can I currently pass through the gap between the bed and shoes in front of me? Please provide the gap size.",
+    "situation": {
+      "pos": [
+        2.44,
+        1.19,
+        -0.1
+      ],
+      "rot": {
+        "yaw": 102.23,
+        "pitch": 0.0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.4,
+      "height": 1.75
+    },
+    "question_type": [
+      "action_ability",
+      "passability"
+    ],
+    "answer": "<grounding>The target objects are the \"bed\" and the \"shoes\", with bbox centers (1.13, 2.46, 0.28) and (2.87, 2.0, 0.01).</grounding> <reasoning>The center of the gap between them is at (2.29, 1.89) on the 2D occupancy map, and the gap width is 0.5 m. The agent diameter is 0.4 m. Since the gap is wider than the agent diameter, the agent can pass through it.</reasoning> <answer>Yes, and the gap size is 0.5 m.</answer>",
+    "reason": {
+      "gap": 0.5,
+      "object_ids": [
+        1623,
+        1613
+      ],
+      "object_classes": [
+        "bed",
+        "shoes"
+      ],
+      "gap_center": [
+        2.29,
+        1.89
+      ],
+      "gap_side_points": [
+        [
+          2.04,
+          1.89
+        ],
+        [
+          2.54,
+          1.89
+        ]
+      ],
+      "approach_xy": [
+        2.35,
+        1.6
+      ],
+      "distance_to_gap_center": 0.71,
+      "grid_resolution": 0.1,
+      "floor_z": -0.1,
+      "agent_radius": 0.2,
+      "map_shape": [
+        73,
+        54
+      ],
+      "raw_blocked_cell_count": 1278,
+      "inflated_blocked_cell_count": 1841,
+      "gap_recomputed_from_object_bbox": true,
+      "same_class_clearance": 0.5
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "Can I currently pass through the gap between the door and table in front of me? Please provide the gap size.",
+    "situation": {
+      "pos": [
+        0.44,
+        0.79,
+        -0.1
+      ],
+      "rot": {
+        "yaw": -70.4,
+        "pitch": 0.0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.38,
+      "height": 1.65
+    },
+    "question_type": [
+      "action_ability",
+      "passability"
+    ],
+    "answer": "<grounding>The target objects are the \"door\" and the \"table\", with bbox centers (-0.05, -0.24, 0.33) and (1.84, -0.04, 0.49).</grounding> <reasoning>The center of the gap between them is at (0.7, 0.06) on the 2D occupancy map, and the gap width is 0.12 m. The agent diameter is 0.38 m. Since the gap is narrower than the agent diameter, the agent cannot pass through it.</reasoning> <answer>No, and the gap size is 0.12 m.</answer>",
+    "reason": {
+      "gap": 0.12,
+      "object_ids": [
+        1640,
+        1630
+      ],
+      "object_classes": [
+        "door",
+        "table"
+      ],
+      "gap_center": [
+        0.7,
+        0.06
+      ],
+      "gap_side_points": [
+        [
+          0.64,
+          0.06
+        ],
+        [
+          0.76,
+          0.06
+        ]
+      ],
+      "approach_xy": [
+        0.61,
+        0.33
+      ],
+      "distance_to_gap_center": 0.78,
+      "grid_resolution": 0.1,
+      "floor_z": -0.1,
+      "agent_radius": 0.19,
+      "map_shape": [
+        73,
+        54
+      ],
+      "raw_blocked_cell_count": 1278,
+      "inflated_blocked_cell_count": 1616,
+      "gap_recomputed_from_object_bbox": true,
+      "same_class_clearance": 0.5
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "Can I currently pass through the gap between the table and curtain in front of me? Please provide the gap size.",
+    "situation": {
+      "pos": [
+        2.24,
+        1.79,
+        -0.1
+      ],
+      "rot": {
+        "yaw": -58.84,
+        "pitch": 0.0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.38,
+      "height": 1.65
+    },
+    "question_type": [
+      "action_ability",
+      "passability"
+    ],
+    "answer": "<grounding>The target objects are the \"table\" and the \"curtain\", with bbox centers (1.84, -0.04, 0.49) and (3.36, 1.29, 0.85).</grounding> <reasoning>The center of the gap between them is at (3.01, 0.52) on the 2D occupancy map, and the gap width is 0.4 m. The agent diameter is 0.38 m. Since the gap is wider than the agent diameter, the agent can pass through it.</reasoning> <answer>Yes, and the gap size is 0.4 m.</answer>",
+    "reason": {
+      "gap": 0.4,
+      "object_ids": [
+        1630,
+        1627
+      ],
+      "object_classes": [
+        "table",
+        "curtain"
+      ],
+      "gap_center": [
+        3.01,
+        0.52
+      ],
+      "gap_side_points": [
+        [
+          2.91,
+          0.35
+        ],
+        [
+          3.11,
+          0.69
+        ]
+      ],
+      "approach_xy": [
+        2.86,
+        0.77
+      ],
+      "distance_to_gap_center": 1.49,
+      "grid_resolution": 0.1,
+      "floor_z": -0.1,
+      "agent_radius": 0.19,
+      "map_shape": [
+        73,
+        54
+      ],
+      "raw_blocked_cell_count": 1278,
+      "inflated_blocked_cell_count": 1616,
+      "gap_recomputed_from_object_bbox": true,
+      "same_class_clearance": 0.5
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "Can I currently pass through the gap between the table and shelves in front of me? Please provide the gap size.",
+    "situation": {
+      "pos": [
+        2.24,
+        1.79,
+        -0.1
+      ],
+      "rot": {
+        "yaw": -61.21,
+        "pitch": 0.0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.38,
+      "height": 1.65
+    },
+    "question_type": [
+      "action_ability",
+      "passability"
+    ],
+    "answer": "<grounding>The target objects are the \"table\" and the \"shelves\", with bbox centers (1.84, -0.04, 0.49) and (3.45, 0.16, 0.05).</grounding> <reasoning>The center of the gap between them is at (3.04, 0.35) on the 2D occupancy map, and the gap width is 0.25 m. The agent diameter is 0.38 m. Since the gap is narrower than the agent diameter, the agent cannot pass through it.</reasoning> <answer>No, and the gap size is 0.25 m.</answer>",
+    "reason": {
+      "gap": 0.25,
+      "object_ids": [
+        1630,
+        1629
+      ],
+      "object_classes": [
+        "table",
+        "shelves"
+      ],
+      "gap_center": [
+        3.04,
+        0.35
+      ],
+      "gap_side_points": [
+        [
+          2.91,
+          0.35
+        ],
+        [
+          3.16,
+          0.35
+        ]
+      ],
+      "approach_xy": [
+        2.9,
+        0.6
+      ],
+      "distance_to_gap_center": 1.65,
+      "grid_resolution": 0.1,
+      "floor_z": -0.1,
+      "agent_radius": 0.19,
+      "map_shape": [
+        73,
+        54
+      ],
+      "raw_blocked_cell_count": 1278,
+      "inflated_blocked_cell_count": 1616,
+      "gap_recomputed_from_object_bbox": true,
+      "same_class_clearance": 0.5
+    }
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "scene_id": "23_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.49,
+        0.23,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 63.56,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"night_table\", with bbox center (0.61, -0.2, 0.28).</grounding> <reasoning>Within 1 meter, there are 4 objects. The tallest object is the night_table at (0.61, -0.2, 0.28), with a height of 0.55 m.</reasoning> <answer>The night_table, with a height of 0.55 m.</answer>",
+    "reason": {
+      "height": 0.55,
+      "question_type": "highest",
+      "object_id": 882,
+      "object_class": "night_table",
+      "objects_count": 4
+    }
+  }
+]

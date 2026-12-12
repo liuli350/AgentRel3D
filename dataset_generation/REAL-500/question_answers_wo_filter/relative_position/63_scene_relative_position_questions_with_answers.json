@@ -1,0 +1,127 @@
+[
+  {
+    "scene_id": "63_scene",
+    "question": "What is the relative position of clothes_box to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.44,
+        0.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 102.35,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"clothes_box\", with bbox center (-0.0, 0.8, -0.03).</grounding> <reasoning>The closest reachable point is at (0.26, 0.56). The horizontal offset from the agent is (dx, dy) = (-0.18, 0.17), so the Euclidean distance from the agent center to the target center is 0.25 m.</reasoning> <answer>0.25 m</answer>",
+    "reason": {
+      "distance": 0.25,
+      "target_xy": [
+        0.26,
+        0.56
+      ],
+      "object_id": 2160,
+      "object_class": "clothes_box"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "What is the relative position of pillow to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.84,
+        1.19,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -24.26,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"pillow\", with bbox center (0.04, 2.27, 0.42).</grounding> <reasoning>The closest reachable point is at (0.23, 1.86). The horizontal offset from the agent is (dx, dy) = (-0.61, 0.67), so the Euclidean distance from the agent center to the target center is 0.91 m.</reasoning> <answer>0.91 m</answer>",
+    "reason": {
+      "distance": 0.91,
+      "target_xy": [
+        0.23,
+        1.86
+      ],
+      "object_id": 2147,
+      "object_class": "pillow"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "What is the relative position of pen_case to my forward view direction?",
+    "situation": {
+      "pos": [
+        2.64,
+        0.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 122.78,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"pen_case\", with bbox center (2.36, -0.03, 0.53).</grounding> <reasoning>The closest reachable point is at (2.48, 0.1). The horizontal offset from the agent is (dx, dy) = (-0.16, -0.29), so the Euclidean distance from the agent center to the target center is 0.33 m.</reasoning> <answer>0.33 m</answer>",
+    "reason": {
+      "distance": 0.33,
+      "target_xy": [
+        2.48,
+        0.1
+      ],
+      "object_id": 2164,
+      "object_class": "pen_case"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "What is the relative position of speaker to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.04,
+        0.59,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -153.82,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"speaker\", with bbox center (1.99, -0.28, 0.67).</grounding> <reasoning>The closest reachable point is at (1.9, -0.33). The horizontal offset from the agent is (dx, dy) = (0.86, -0.92), so the Euclidean distance from the agent center to the target center is 1.26 m.</reasoning> <answer>1.26 m</answer>",
+    "reason": {
+      "distance": 1.26,
+      "target_xy": [
+        1.9,
+        -0.33
+      ],
+      "object_id": 2162,
+      "object_class": "speaker"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "What is the relative position of computer_screen to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.44,
+        0.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -135.0,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"computer_screen\", with bbox center (1.57, -0.31, 0.83).</grounding> <reasoning>The closest reachable point is at (1.3, -0.32). The horizontal offset from the agent is (dx, dy) = (0.86, -0.71), so the Euclidean distance from the agent center to the target center is 1.12 m.</reasoning> <answer>1.12 m</answer>",
+    "reason": {
+      "distance": 1.12,
+      "target_xy": [
+        1.3,
+        -0.32
+      ],
+      "object_id": 2159,
+      "object_class": "computer_screen"
+    }
+  }
+]

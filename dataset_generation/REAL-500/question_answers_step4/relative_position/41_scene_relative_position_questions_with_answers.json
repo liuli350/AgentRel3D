@@ -1,0 +1,77 @@
+[
+  {
+    "scene_id": "41_scene",
+    "question": "What is the relative position of can to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.75,
+        0.42,
+        0.05
+      ],
+      "rot": {
+        "yaw": 161.57,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"can\", with bbox center (2.97, 0.68, 0.61).</grounding> <reasoning>The closest reachable point is at (2.86, 0.69). The horizontal offset from the agent is (dx, dy) = (1.11, 0.27), so the Euclidean distance from the agent center to the target center is 1.14 m.</reasoning> <answer>1.14 m</answer>",
+    "reason": {
+      "distance": 1.14,
+      "target_xy": [
+        2.86,
+        0.69
+      ],
+      "object_id": 1449,
+      "object_class": "can"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "What is the relative position of tv_set to my forward view direction?",
+    "situation": {
+      "pos": [
+        2.55,
+        -1.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": 172.79,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"tv_set\", with bbox center (3.66, -1.72, 0.23).</grounding> <reasoning>The closest reachable point is at (3.17, -1.33). The horizontal offset from the agent is (dx, dy) = (0.62, -0.15), so the Euclidean distance from the agent center to the target center is 0.64 m.</reasoning> <answer>0.64 m</answer>",
+    "reason": {
+      "distance": 0.64,
+      "target_xy": [
+        3.17,
+        -1.33
+      ],
+      "object_id": 1441,
+      "object_class": "tv_set"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "What is the relative position of tv to my forward view direction?",
+    "situation": {
+      "pos": [
+        2.35,
+        -1.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": -136.87,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"tv\", with bbox center (3.62, -1.62, 0.67).</grounding> <reasoning>The closest reachable point is at (3.18, -1.46). The horizontal offset from the agent is (dx, dy) = (0.83, -0.28), so the Euclidean distance from the agent center to the target center is 0.88 m.</reasoning> <answer>0.88 m</answer>",
+    "reason": {
+      "distance": 0.88,
+      "target_xy": [
+        3.18,
+        -1.46
+      ],
+      "object_id": 1442,
+      "object_class": "tv"
+    }
+  }
+]

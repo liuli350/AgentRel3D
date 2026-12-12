@@ -1,0 +1,28 @@
+[
+  {
+    "scene_id": "50_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2,
+        -0.87,
+        0.05
+      ],
+      "rot": {
+        "yaw": -38.25,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (2.78, -1.48, 0.51).</grounding> <reasoning>The agent orientation is yaw -38.25 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"chair\", located at (2.78, -1.48, 0.51).</reasoning> <answer>chair</answer>",
+    "reason": {
+      "target_bbox_center": [
+        2.78,
+        -1.48,
+        0.51
+      ],
+      "object_id": 1732,
+      "object_class": "chair",
+      "nearby_objects_count": 3
+    }
+  }
+]

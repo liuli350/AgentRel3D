@@ -1,0 +1,77 @@
+[
+  {
+    "scene_id": "4_scene",
+    "question": "What is the relative position of basin to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.52,
+        -1.11,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 126.71,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"basin\", with bbox center (1.18, 0.2, 0.65).</grounding> <reasoning>The closest reachable point is at (0.95, 0.0). The horizontal offset from the agent is (dx, dy) = (0.43, 1.11), so the Euclidean distance from the agent center to the target center is 1.19 m.</reasoning> <answer>1.19 m</answer>",
+    "reason": {
+      "distance": 1.19,
+      "target_xy": [
+        0.95,
+        0
+      ],
+      "object_id": 122,
+      "object_class": "basin"
+    }
+  },
+  {
+    "scene_id": "4_scene",
+    "question": "What is the relative position of shelves to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.12,
+        -0.31,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 101.24,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (2.23, 0.6, 1.31).</grounding> <reasoning>The closest reachable point is at (1.91, 0.44). The horizontal offset from the agent is (dx, dy) = (0.79, 0.75), so the Euclidean distance from the agent center to the target center is 1.09 m.</reasoning> <answer>1.09 m</answer>",
+    "reason": {
+      "distance": 1.09,
+      "target_xy": [
+        1.91,
+        0.44
+      ],
+      "object_id": 124,
+      "object_class": "shelves"
+    }
+  },
+  {
+    "scene_id": "4_scene",
+    "question": "What is the relative position of curtain to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.52,
+        -1.91,
+        -0.01
+      ],
+      "rot": {
+        "yaw": -119.7,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"curtain\", with bbox center (1.25, -2.5, 1.72).</grounding> <reasoning>The closest reachable point is at (0.61, -2.34). The horizontal offset from the agent is (dx, dy) = (0.09, -0.43), so the Euclidean distance from the agent center to the target center is 0.44 m.</reasoning> <answer>0.44 m</answer>",
+    "reason": {
+      "distance": 0.44,
+      "target_xy": [
+        0.61,
+        -2.34
+      ],
+      "object_id": 119,
+      "object_class": "curtain"
+    }
+  }
+]

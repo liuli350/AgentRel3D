@@ -1,0 +1,25 @@
+[
+  {
+    "scene_id": "62_scene",
+    "question": "What are the length and width of the pc?",
+    "situation": {
+      "pos": [
+        0.24,
+        0.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -38.72,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"pc\", with bbox center (1.01, -0.22, 0.77).</grounding> <reasoning>The pc is located at (1.01, -0.22, 0.77), with a length and width of 0.45 and 0.42.</reasoning> <answer>0.45 m × 0.42 m</answer>",
+    "reason": {
+      "length": 0.45,
+      "width": 0.42,
+      "question_type": "length_width",
+      "object_id": 2113,
+      "object_class": "pc"
+    }
+  }
+]

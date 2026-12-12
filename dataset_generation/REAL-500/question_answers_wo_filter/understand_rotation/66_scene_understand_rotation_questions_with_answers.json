@@ -1,0 +1,262 @@
+[
+  {
+    "scene_id": "66_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        1.4,
+        -0.07,
+        0.02
+      ],
+      "rot": {
+        "yaw": 155.03,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (0.52, 0.34, 0.96).</grounding> <reasoning>The agent orientation is yaw 155.03 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"door\", located at (0.52, 0.34, 0.96).</reasoning> <answer>door</answer>",
+    "reason": {
+      "target_bbox_center": [
+        0.52,
+        0.34,
+        0.96
+      ],
+      "object_id": 2223,
+      "object_class": "door",
+      "nearby_objects_count": 2
+    }
+  },
+  {
+    "scene_id": "66_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.0,
+        -0.47,
+        0.02
+      ],
+      "rot": {
+        "yaw": -134.59,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (1.56, -0.91, 0.58).</grounding> <reasoning>The agent orientation is yaw -134.59 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"shelves\", located at (1.56, -0.91, 0.58).</reasoning> <answer>shelves</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.56,
+        -0.91,
+        0.58
+      ],
+      "object_id": 2221,
+      "object_class": "shelves",
+      "nearby_objects_count": 2
+    }
+  },
+  {
+    "scene_id": "66_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        4.8,
+        -1.07,
+        0.02
+      ],
+      "rot": {
+        "yaw": 163.21,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"window\", with bbox center (3.98, -0.82, 1.43).</grounding> <reasoning>The agent orientation is yaw 163.21 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"window\", located at (3.98, -0.82, 1.43).</reasoning> <answer>window</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3.98,
+        -0.82,
+        1.43
+      ],
+      "object_id": 2224,
+      "object_class": "window",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "66_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        0.8,
+        -1.67,
+        0.02
+      ],
+      "rot": {
+        "yaw": 9.93,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (1.65, -1.52, 0.72).</grounding> <reasoning>The agent orientation is yaw 9.93 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"shelves\", located at (1.65, -1.52, 0.72).</reasoning> <answer>shelves</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.65,
+        -1.52,
+        0.72
+      ],
+      "object_id": 2222,
+      "object_class": "shelves",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "66_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        1.8,
+        0.13,
+        0.02
+      ],
+      "rot": {
+        "yaw": -7.68,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (2.5, 0.04, 1.05).</grounding> <reasoning>The agent orientation is yaw -7.68 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"closet\", located at (2.5, 0.04, 1.05).</reasoning> <answer>closet</answer>",
+    "reason": {
+      "target_bbox_center": [
+        2.5,
+        0.04,
+        1.05
+      ],
+      "object_id": 2220,
+      "object_class": "closet",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "66_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        4.6,
+        -0.07,
+        0.02
+      ],
+      "rot": {
+        "yaw": -129.83,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"window\", with bbox center (3.98, -0.82, 1.43).</grounding> <reasoning>The agent orientation is yaw -129.83 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"window\", located at (3.98, -0.82, 1.43).</reasoning> <answer>window</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3.98,
+        -0.82,
+        1.43
+      ],
+      "object_id": 2224,
+      "object_class": "window",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "66_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.4,
+        -0.67,
+        0.02
+      ],
+      "rot": {
+        "yaw": 82.52,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (2.5, 0.04, 1.05).</grounding> <reasoning>The agent orientation is yaw 82.52 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"closet\", located at (2.5, 0.04, 1.05).</reasoning> <answer>closet</answer>",
+    "reason": {
+      "target_bbox_center": [
+        2.5,
+        0.04,
+        1.05
+      ],
+      "object_id": 2220,
+      "object_class": "closet",
+      "nearby_objects_count": 3
+    }
+  },
+  {
+    "scene_id": "66_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        0.6,
+        -1.07,
+        0.02
+      ],
+      "rot": {
+        "yaw": 9.11,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (1.56, -0.91, 0.58).</grounding> <reasoning>The agent orientation is yaw 9.11 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"shelves\", located at (1.56, -0.91, 0.58).</reasoning> <answer>shelves</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.56,
+        -0.91,
+        0.58
+      ],
+      "object_id": 2221,
+      "object_class": "shelves",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "66_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.6,
+        -0.67,
+        0.02
+      ],
+      "rot": {
+        "yaw": 98.63,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (2.5, 0.04, 1.05).</grounding> <reasoning>The agent orientation is yaw 98.63 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"closet\", located at (2.5, 0.04, 1.05).</reasoning> <answer>closet</answer>",
+    "reason": {
+      "target_bbox_center": [
+        2.5,
+        0.04,
+        1.05
+      ],
+      "object_id": 2220,
+      "object_class": "closet",
+      "nearby_objects_count": 3
+    }
+  },
+  {
+    "scene_id": "66_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.4,
+        -0.67,
+        0.02
+      ],
+      "rot": {
+        "yaw": -163.67,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (1.56, -0.91, 0.58).</grounding> <reasoning>The agent orientation is yaw -163.67 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"shelves\", located at (1.56, -0.91, 0.58).</reasoning> <answer>shelves</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.56,
+        -0.91,
+        0.58
+      ],
+      "object_id": 2221,
+      "object_class": "shelves",
+      "nearby_objects_count": 3
+    }
+  }
+]

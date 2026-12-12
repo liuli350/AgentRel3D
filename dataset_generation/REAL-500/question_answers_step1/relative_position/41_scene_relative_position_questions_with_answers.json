@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "41_scene",
+    "question": "What is the relative position of can to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.75,
+        0.42,
+        0.05
+      ],
+      "rot": {
+        "yaw": 161.57,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"can\", with bbox center (2.97, 0.68, 0.61).</grounding> <reasoning>The closest reachable point is at (2.86, 0.69). The horizontal offset from the agent is (dx, dy) = (1.11, 0.27), so the Euclidean distance from the agent center to the target center is 1.14 m.</reasoning> <answer>1.14 m</answer>",
+    "reason": {
+      "distance": 1.14,
+      "target_xy": [
+        2.86,
+        0.69
+      ],
+      "object_id": 1449,
+      "object_class": "can"
+    }
+  }
+]

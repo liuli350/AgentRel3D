@@ -1,0 +1,227 @@
+[
+  {
+    "scene_id": "12_scene",
+    "question": "What are the length and width of the laptop?",
+    "situation": {
+      "pos": [
+        2.22,
+        -1.21,
+        0.01
+      ],
+      "rot": {
+        "yaw": -7.69,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"laptop\", with bbox center (3.26, -1.35, 0.86).</grounding> <reasoning>The laptop is located at (3.26, -1.35, 0.86), with a length and width of 0.43 and 0.43.</reasoning> <answer>0.43 m × 0.43 m</answer>",
+    "reason": {
+      "length": 0.43,
+      "width": 0.43,
+      "question_type": "length_width",
+      "object_id": 378,
+      "object_class": "laptop"
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "What are the length and width of the box?",
+    "situation": {
+      "pos": [
+        1.62,
+        -0.01,
+        0.01
+      ],
+      "rot": {
+        "yaw": 137.66,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"box\", with bbox center (1.03, 0.53, 0.41).</grounding> <reasoning>The box is located at (1.03, 0.53, 0.41), with a length and width of 0.38 and 0.36.</reasoning> <answer>0.38 m × 0.36 m</answer>",
+    "reason": {
+      "length": 0.38,
+      "width": 0.36,
+      "question_type": "length_width",
+      "object_id": 422,
+      "object_class": "box"
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "What are the length and width of the telephone?",
+    "situation": {
+      "pos": [
+        2.22,
+        -2.01,
+        0.01
+      ],
+      "rot": {
+        "yaw": -76.53,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"telephone\", with bbox center (2.48, -3.08, 0.62).</grounding> <reasoning>The telephone is located at (2.48, -3.08, 0.62), with a length and width of 0.18 and 0.27.</reasoning> <answer>0.18 m × 0.27 m</answer>",
+    "reason": {
+      "length": 0.18,
+      "width": 0.27,
+      "question_type": "length_width",
+      "object_id": 389,
+      "object_class": "telephone"
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "What is the height of the tomato?",
+    "situation": {
+      "pos": [
+        1.42,
+        -1.81,
+        0.01
+      ],
+      "rot": {
+        "yaw": 6.8,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"tomato\", with bbox center (2.86, -1.64, 0.76).</grounding> <reasoning>The tomato is located at (2.86, -1.64, 0.76), with a height of 0.07.</reasoning> <answer>0.07 m</answer>",
+    "reason": {
+      "height": 0.07,
+      "question_type": "height",
+      "object_id": 379,
+      "object_class": "tomato"
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "What is the height of the air_conditioning?",
+    "situation": {
+      "pos": [
+        2.02,
+        0.39,
+        0.01
+      ],
+      "rot": {
+        "yaw": 9.34,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"air_conditioning\", with bbox center (3.46, 0.62, 2.2).</grounding> <reasoning>The air_conditioning is located at (3.46, 0.62, 2.2), with a height of 0.2.</reasoning> <answer>0.2 m</answer>",
+    "reason": {
+      "height": 0.2,
+      "question_type": "height",
+      "object_id": 377,
+      "object_class": "air_conditioning"
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "What are the length and width of the lamp?",
+    "situation": {
+      "pos": [
+        -0.38,
+        -2.21,
+        0.01
+      ],
+      "rot": {
+        "yaw": 94.95,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"lamp\", with bbox center (-0.47, -1.08, 0.55).</grounding> <reasoning>The lamp is located at (-0.47, -1.08, 0.55), with a length and width of 0.44 and 0.56.</reasoning> <answer>0.44 m × 0.56 m</answer>",
+    "reason": {
+      "length": 0.44,
+      "width": 0.56,
+      "question_type": "length_width",
+      "object_id": 413,
+      "object_class": "lamp"
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "What is the height of the laptop?",
+    "situation": {
+      "pos": [
+        2.22,
+        -1.21,
+        0.01
+      ],
+      "rot": {
+        "yaw": -7.69,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"laptop\", with bbox center (3.26, -1.35, 0.86).</grounding> <reasoning>The laptop is located at (3.26, -1.35, 0.86), with a height of 0.05.</reasoning> <answer>0.05 m</answer>",
+    "reason": {
+      "height": 0.05,
+      "question_type": "height",
+      "object_id": 378,
+      "object_class": "laptop"
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "What are the length and width of the box?",
+    "situation": {
+      "pos": [
+        1.62,
+        -0.01,
+        0.01
+      ],
+      "rot": {
+        "yaw": 137.66,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"box\", with bbox center (1.03, 0.53, 0.41).</grounding> <reasoning>The box is located at (1.03, 0.53, 0.41), with a length and width of 0.38 and 0.36.</reasoning> <answer>0.38 m × 0.36 m</answer>",
+    "reason": {
+      "length": 0.38,
+      "width": 0.36,
+      "question_type": "length_width",
+      "object_id": 422,
+      "object_class": "box"
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "What is the height of the telephone?",
+    "situation": {
+      "pos": [
+        2.22,
+        -2.01,
+        0.01
+      ],
+      "rot": {
+        "yaw": -76.53,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"telephone\", with bbox center (2.48, -3.08, 0.62).</grounding> <reasoning>The telephone is located at (2.48, -3.08, 0.62), with a height of 0.24.</reasoning> <answer>0.24 m</answer>",
+    "reason": {
+      "height": 0.24,
+      "question_type": "height",
+      "object_id": 389,
+      "object_class": "telephone"
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "What is the height of the tomato?",
+    "situation": {
+      "pos": [
+        1.42,
+        -1.81,
+        0.01
+      ],
+      "rot": {
+        "yaw": 6.8,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"tomato\", with bbox center (2.86, -1.64, 0.76).</grounding> <reasoning>The tomato is located at (2.86, -1.64, 0.76), with a height of 0.07.</reasoning> <answer>0.07 m</answer>",
+    "reason": {
+      "height": 0.07,
+      "question_type": "height",
+      "object_id": 379,
+      "object_class": "tomato"
+    }
+  }
+]

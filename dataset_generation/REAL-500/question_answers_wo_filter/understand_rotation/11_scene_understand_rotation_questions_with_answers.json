@@ -1,0 +1,80 @@
+[
+  {
+    "scene_id": "11_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        1.76,
+        -1.3,
+        0.01
+      ],
+      "rot": {
+        "yaw": -100.82,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"pot\", with bbox center (1.58, -2.21, 0.91).</grounding> <reasoning>The agent orientation is yaw -100.82 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"pot\", located at (1.58, -2.21, 0.91).</reasoning> <answer>pot</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.58,
+        -2.21,
+        0.91
+      ],
+      "object_id": 337,
+      "object_class": "pot",
+      "nearby_objects_count": 2
+    }
+  },
+  {
+    "scene_id": "11_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        1.76,
+        -1.3,
+        0.01
+      ],
+      "rot": {
+        "yaw": -100.82,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"pot\", with bbox center (1.58, -2.21, 0.91).</grounding> <reasoning>The agent orientation is yaw -100.82 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"pot\", located at (1.58, -2.21, 0.91).</reasoning> <answer>pot</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.58,
+        -2.21,
+        0.91
+      ],
+      "object_id": 337,
+      "object_class": "pot",
+      "nearby_objects_count": 2
+    }
+  },
+  {
+    "scene_id": "11_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        1.56,
+        -1.3,
+        0.01
+      ],
+      "rot": {
+        "yaw": 101.03,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"napkin_holder\", with bbox center (1.38, -0.37, 0.81).</grounding> <reasoning>The agent orientation is yaw 101.03 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"napkin_holder\", located at (1.38, -0.37, 0.81).</reasoning> <answer>napkin_holder</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.38,
+        -0.37,
+        0.81
+      ],
+      "object_id": 320,
+      "object_class": "napkin_holder",
+      "nearby_objects_count": 2
+    }
+  }
+]

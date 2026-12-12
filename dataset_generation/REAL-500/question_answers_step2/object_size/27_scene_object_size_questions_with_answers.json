@@ -1,0 +1,24 @@
+[
+  {
+    "scene_id": "27_scene",
+    "question": "What is the height of the picture?",
+    "situation": {
+      "pos": [
+        2.05,
+        -0.54,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -108.98,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"picture\", with bbox center (1.64, -1.74, 1.4).</grounding> <reasoning>The picture is located at (1.64, -1.74, 1.4), with a height of 0.39.</reasoning> <answer>0.39 m</answer>",
+    "reason": {
+      "height": 0.39,
+      "question_type": "height",
+      "object_id": 1025,
+      "object_class": "picture"
+    }
+  }
+]

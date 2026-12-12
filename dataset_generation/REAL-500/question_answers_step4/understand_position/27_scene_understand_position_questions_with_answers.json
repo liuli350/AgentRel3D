@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "27_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        1.45,
+        0.66,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 5.41,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"tv_set\", with bbox center (1.73, 1.1, 0.03).</grounding> <reasoning>Given the agent position at (1.45, 0.66, -0.08), the closest object is \"tv_set\", which is located at (1.73, 1.1, 0.03).</reasoning> <answer>tv_set</answer>",
+    "reason": {
+      "object_location": [
+        1.73,
+        1.1,
+        0.03
+      ],
+      "object_id": 998,
+      "object_class": "tv_set"
+    }
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "scene_id": "50_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        2.8,
+        -0.67,
+        0.05
+      ],
+      "rot": {
+        "yaw": 208.62,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"bed\", with bbox center (3.53, -0.48, 0.37).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the bed at (3.53, -0.48, 0.37), with dimensions 1.09 × 1.91 and base area of 2.08 square meters.</reasoning> <answer>The bed, with dimensions 1.09 × 1.91 meters and a base area of 2.08 square meters.</answer>",
+    "reason": {
+      "length": 1.09,
+      "width": 1.91,
+      "base_area": 2.08,
+      "question_type": "largest_base_area",
+      "object_id": 1734,
+      "object_class": "bed",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "50_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        2.2,
+        -1.67,
+        0.05
+      ],
+      "rot": {
+        "yaw": 88.3,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (2.78, -1.48, 0.51).</grounding> <reasoning>Within 1 meter, there are 6 objects. The tallest object is the chair at (2.78, -1.48, 0.51), with a height of 0.98 m.</reasoning> <answer>The chair, with a height of 0.98 m.</answer>",
+    "reason": {
+      "height": 0.98,
+      "question_type": "highest",
+      "object_id": 1732,
+      "object_class": "chair",
+      "objects_count": 6
+    }
+  },
+  {
+    "scene_id": "50_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        2.2,
+        -1.27,
+        0.05
+      ],
+      "rot": {
+        "yaw": 46.21,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (1.62, -0.88, 0.61).</grounding> <reasoning>Within 1 meter, there are 4 objects. The tallest object is the shelves at (1.62, -0.88, 0.61), with a height of 1.63 m.</reasoning> <answer>The shelves, with a height of 1.63 m.</answer>",
+    "reason": {
+      "height": 1.63,
+      "question_type": "highest",
+      "object_id": 1736,
+      "object_class": "shelves",
+      "objects_count": 4
+    }
+  },
+  {
+    "scene_id": "50_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        2.0,
+        -1.07,
+        0.05
+      ],
+      "rot": {
+        "yaw": 189.9,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (1.62, -0.88, 0.61).</grounding> <reasoning>Within 1 meter, there are 3 objects. The tallest object is the shelves at (1.62, -0.88, 0.61), with a height of 1.63 m.</reasoning> <answer>The shelves, with a height of 1.63 m.</answer>",
+    "reason": {
+      "height": 1.63,
+      "question_type": "highest",
+      "object_id": 1736,
+      "object_class": "shelves",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "50_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        2.0,
+        -0.87,
+        0.05
+      ],
+      "rot": {
+        "yaw": 21.35,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (1.62, -0.88, 0.61).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the shelves at (1.62, -0.88, 0.61), with a height of 1.63 m.</reasoning> <answer>The shelves, with a height of 1.63 m.</answer>",
+    "reason": {
+      "height": 1.63,
+      "question_type": "highest",
+      "object_id": 1736,
+      "object_class": "shelves",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "50_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        2.0,
+        -0.87,
+        0.05
+      ],
+      "rot": {
+        "yaw": 223.05,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (1.62, -0.88, 0.61).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the shelves at (1.62, -0.88, 0.61), with a height of 1.63 m.</reasoning> <answer>The shelves, with a height of 1.63 m.</answer>",
+    "reason": {
+      "height": 1.63,
+      "question_type": "highest",
+      "object_id": 1736,
+      "object_class": "shelves",
+      "objects_count": 2
+    }
+  }
+]

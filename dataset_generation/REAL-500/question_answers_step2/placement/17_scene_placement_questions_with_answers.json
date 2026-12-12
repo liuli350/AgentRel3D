@@ -1,0 +1,59 @@
+[
+  {
+    "scene_id": "17_scene",
+    "question": "Would I be able to place an object with a diameter of 0.45 meters on the nearest table?",
+    "situation": {
+      "pos": [
+        0.3,
+        -0.07,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 13.48,
+        "pitch": 1.8
+      }
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (1.69, 0.26, 0.62).</grounding> <reasoning>The object requires a diameter of 0.45 m for placement. Analyzing the top surface of the table, the optimal placement point is at (1.05, 0.11, 0.69), the largest available free space has a diameter of 0.35 m, which is insufficient for the required diameter of 0.45 m.</reasoning> <answer>No, the placement point closest to the object's center is (1.05, 0.11, 0.69), and the maximum allowable diameter for placement is 0.35 m.</answer>",
+    "reason": {
+      "can_place": false,
+      "required_diameter": 0.45,
+      "max_diameter": 0.34585600000000005,
+      "placement_point": [
+        1.0544567666666667,
+        0.11238100000000004,
+        0.688207
+      ],
+      "target_bbox": {
+        "object_id": 640,
+        "class": "table",
+        "bbox_center": [
+          1.6897263012168124,
+          0.26369328929676805,
+          0.620666
+        ],
+        "bbox_length": [
+          1.6219636737402838,
+          0.6484800201616681,
+          0.13508200000000004
+        ],
+        "rotation_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  }
+]

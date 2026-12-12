@@ -1,0 +1,127 @@
+[
+  {
+    "scene_id": "67_scene",
+    "question": "What is the relative position of bed to my forward view direction?",
+    "situation": {
+      "pos": [
+        2.0,
+        -0.67,
+        0.02
+      ],
+      "rot": {
+        "yaw": 126.71,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"bed\", with bbox center (3.49, -0.58, 0.27).</grounding> <reasoning>The closest reachable point is at (2.98, -0.66). The horizontal offset from the agent is (dx, dy) = (0.98, 0.01), so the Euclidean distance from the agent center to the target center is 0.98 m.</reasoning> <answer>0.98 m</answer>",
+    "reason": {
+      "distance": 0.98,
+      "target_xy": [
+        2.98,
+        -0.66
+      ],
+      "object_id": 2243,
+      "object_class": "bed"
+    }
+  },
+  {
+    "scene_id": "67_scene",
+    "question": "What is the relative position of wastebasket to my forward view direction?",
+    "situation": {
+      "pos": [
+        2.2,
+        -1.47,
+        0.02
+      ],
+      "rot": {
+        "yaw": 101.24,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"wastebasket\", with bbox center (2.07, -2.1, 0.14).</grounding> <reasoning>The closest reachable point is at (2.13, -2.06). The horizontal offset from the agent is (dx, dy) = (-0.07, -0.59), so the Euclidean distance from the agent center to the target center is 0.59 m.</reasoning> <answer>0.59 m</answer>",
+    "reason": {
+      "distance": 0.59,
+      "target_xy": [
+        2.13,
+        -2.06
+      ],
+      "object_id": 2256,
+      "object_class": "wastebasket"
+    }
+  },
+  {
+    "scene_id": "67_scene",
+    "question": "What is the relative position of lamp to my forward view direction?",
+    "situation": {
+      "pos": [
+        2.2,
+        -1.67,
+        0.02
+      ],
+      "rot": {
+        "yaw": -21.82,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"lamp\", with bbox center (2.97, -2.27, 0.9).</grounding> <reasoning>The closest reachable point is at (2.87, -2.14). The horizontal offset from the agent is (dx, dy) = (0.67, -0.47), so the Euclidean distance from the agent center to the target center is 0.82 m.</reasoning> <answer>0.82 m</answer>",
+    "reason": {
+      "distance": 0.82,
+      "target_xy": [
+        2.87,
+        -2.14
+      ],
+      "object_id": 2238,
+      "object_class": "lamp"
+    }
+  },
+  {
+    "scene_id": "67_scene",
+    "question": "What is the relative position of closet to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.0,
+        -0.07,
+        0.02
+      ],
+      "rot": {
+        "yaw": 175.2,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (2.47, 0.05, 1.05).</grounding> <reasoning>The closest reachable point is at (2.02, -0.09). The horizontal offset from the agent is (dx, dy) = (1.02, -0.02), so the Euclidean distance from the agent center to the target center is 1.02 m.</reasoning> <answer>1.02 m</answer>",
+    "reason": {
+      "distance": 1.02,
+      "target_xy": [
+        2.02,
+        -0.09
+      ],
+      "object_id": 2244,
+      "object_class": "closet"
+    }
+  },
+  {
+    "scene_id": "67_scene",
+    "question": "What is the relative position of door to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.4,
+        -1.07,
+        0.02
+      ],
+      "rot": {
+        "yaw": -119.7,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (0.53, 0.25, 0.96).</grounding> <reasoning>The closest reachable point is at (0.46, 0.18). The horizontal offset from the agent is (dx, dy) = (0.06, 1.25), so the Euclidean distance from the agent center to the target center is 1.25 m.</reasoning> <answer>1.25 m</answer>",
+    "reason": {
+      "distance": 1.25,
+      "target_xy": [
+        0.46,
+        0.18
+      ],
+      "object_id": 2247,
+      "object_class": "door"
+    }
+  }
+]

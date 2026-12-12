@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+outputs/
+*.pt
+
+# Ignore ad-hoc weight dumps, but keep the released checkpoint tree
+*.pth
+!checkpoints/
+!checkpoints/**

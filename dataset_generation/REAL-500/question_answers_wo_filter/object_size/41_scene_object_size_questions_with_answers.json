@@ -1,0 +1,226 @@
+[
+  {
+    "scene_id": "41_scene",
+    "question": "What are the length and width of the tv?",
+    "situation": {
+      "pos": [
+        2.35,
+        -0.98,
+        0.05
+      ],
+      "rot": {
+        "yaw": -26.72,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"tv\", with bbox center (3.62, -1.62, 0.67).</grounding> <reasoning>The tv is located at (3.62, -1.62, 0.67), with a length and width of 0.89 and 0.54.</reasoning> <answer>0.89 m × 0.54 m</answer>",
+    "reason": {
+      "length": 0.89,
+      "width": 0.54,
+      "question_type": "length_width",
+      "object_id": 1442,
+      "object_class": "tv"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "What is the height of the can?",
+    "situation": {
+      "pos": [
+        1.75,
+        -0.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": 35.17,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"can\", with bbox center (2.97, 0.68, 0.61).</grounding> <reasoning>The can is located at (2.97, 0.68, 0.61), with a height of 0.13.</reasoning> <answer>0.13 m</answer>",
+    "reason": {
+      "height": 0.13,
+      "question_type": "height",
+      "object_id": 1449,
+      "object_class": "can"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "What is the height of the door?",
+    "situation": {
+      "pos": [
+        0.55,
+        -0.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": 108.3,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (0.25, 0.74, 0.17).</grounding> <reasoning>The door is located at (0.25, 0.74, 0.17), with a height of 1.98.</reasoning> <answer>1.98 m</answer>",
+    "reason": {
+      "height": 1.98,
+      "question_type": "height",
+      "object_id": 1459,
+      "object_class": "door"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "What are the length and width of the telephone?",
+    "situation": {
+      "pos": [
+        1.55,
+        -1.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": -130.98,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"telephone\", with bbox center (0.95, -1.87, 0.83).</grounding> <reasoning>The telephone is located at (0.95, -1.87, 0.83), with a length and width of 0.25 and 0.15.</reasoning> <answer>0.25 m × 0.15 m</answer>",
+    "reason": {
+      "length": 0.25,
+      "width": 0.15,
+      "question_type": "length_width",
+      "object_id": 1439,
+      "object_class": "telephone"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "What is the height of the tv_set?",
+    "situation": {
+      "pos": [
+        2.55,
+        -1.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": -25.88,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"tv_set\", with bbox center (3.66, -1.72, 0.23).</grounding> <reasoning>The tv_set is located at (3.66, -1.72, 0.23), with a height of 0.44.</reasoning> <answer>0.44 m</answer>",
+    "reason": {
+      "height": 0.44,
+      "question_type": "height",
+      "object_id": 1441,
+      "object_class": "tv_set"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "What are the length and width of the picture?",
+    "situation": {
+      "pos": [
+        3.35,
+        2.42,
+        0.05
+      ],
+      "rot": {
+        "yaw": -33.86,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"picture\", with bbox center (3.89, 2.06, 1.68).</grounding> <reasoning>The picture is located at (3.89, 2.06, 1.68), with a length and width of 0.8 and 0.39.</reasoning> <answer>0.8 m × 0.39 m</answer>",
+    "reason": {
+      "length": 0.8,
+      "width": 0.39,
+      "question_type": "length_width",
+      "object_id": 1460,
+      "object_class": "picture"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "What is the height of the remote_control?",
+    "situation": {
+      "pos": [
+        1.35,
+        0.02,
+        0.05
+      ],
+      "rot": {
+        "yaw": 24.07,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"remote_control\", with bbox center (2.67, 0.61, 0.57).</grounding> <reasoning>The remote_control is located at (2.67, 0.61, 0.57), with a height of 0.09.</reasoning> <answer>0.09 m</answer>",
+    "reason": {
+      "height": 0.09,
+      "question_type": "height",
+      "object_id": 1450,
+      "object_class": "remote_control"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "What is the height of the window?",
+    "situation": {
+      "pos": [
+        3.55,
+        -0.38,
+        0.05
+      ],
+      "rot": {
+        "yaw": 19.0,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"window\", with bbox center (4.91, 0.09, 0.22).</grounding> <reasoning>The window is located at (4.91, 0.09, 0.22), with a height of 1.78.</reasoning> <answer>1.78 m</answer>",
+    "reason": {
+      "height": 1.78,
+      "question_type": "height",
+      "object_id": 1444,
+      "object_class": "window"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "What is the height of the cabinet?",
+    "situation": {
+      "pos": [
+        1.55,
+        -1.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": -23.89,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"cabinet\", with bbox center (2.7, -1.69, 0.22).</grounding> <reasoning>The cabinet is located at (2.7, -1.69, 0.22), with a height of 1.0.</reasoning> <answer>1.0 m</answer>",
+    "reason": {
+      "height": 1.0,
+      "question_type": "height",
+      "object_id": 1440,
+      "object_class": "cabinet"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "What are the length and width of the plate?",
+    "situation": {
+      "pos": [
+        1.55,
+        -0.38,
+        0.05
+      ],
+      "rot": {
+        "yaw": 106.1,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"plate\", with bbox center (1.18, 0.9, 0.66).</grounding> <reasoning>The plate is located at (1.18, 0.9, 0.66), with a length and width of 0.32 and 0.35.</reasoning> <answer>0.32 m × 0.35 m</answer>",
+    "reason": {
+      "length": 0.32,
+      "width": 0.35,
+      "question_type": "length_width",
+      "object_id": 1453,
+      "object_class": "plate"
+    }
+  }
+]

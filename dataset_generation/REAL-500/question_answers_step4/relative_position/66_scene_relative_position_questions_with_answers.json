@@ -1,0 +1,77 @@
+[
+  {
+    "scene_id": "66_scene",
+    "question": "What is the relative position of bed to my forward view direction?",
+    "situation": {
+      "pos": [
+        2,
+        -0.67,
+        0.02
+      ],
+      "rot": {
+        "yaw": 126.71,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"bed\", with bbox center (3.49, -0.58, 0.27).</grounding> <reasoning>The closest reachable point is at (2.98, -0.63). The horizontal offset from the agent is (dx, dy) = (0.98, 0.04), so the Euclidean distance from the agent center to the target center is 0.98 m.</reasoning> <answer>0.98 m</answer>",
+    "reason": {
+      "distance": 0.98,
+      "target_xy": [
+        2.98,
+        -0.63
+      ],
+      "object_id": 2219,
+      "object_class": "bed"
+    }
+  },
+  {
+    "scene_id": "66_scene",
+    "question": "What is the relative position of wastebasket to my forward view direction?",
+    "situation": {
+      "pos": [
+        2.6,
+        -0.87,
+        0.02
+      ],
+      "rot": {
+        "yaw": 101.24,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"wastebasket\", with bbox center (2.07, -2.1, 0.14).</grounding> <reasoning>The closest reachable point is at (2.13, -2.01). The horizontal offset from the agent is (dx, dy) = (-0.47, -1.14), so the Euclidean distance from the agent center to the target center is 1.23 m.</reasoning> <answer>1.23 m</answer>",
+    "reason": {
+      "distance": 1.23,
+      "target_xy": [
+        2.13,
+        -2.01
+      ],
+      "object_id": 2232,
+      "object_class": "wastebasket"
+    }
+  },
+  {
+    "scene_id": "66_scene",
+    "question": "What is the relative position of closet to my forward view direction?",
+    "situation": {
+      "pos": [
+        1,
+        -0.07,
+        0.02
+      ],
+      "rot": {
+        "yaw": 175.2,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (2.5, 0.04, 1.05).</grounding> <reasoning>The closest reachable point is at (2.03, 0.0). The horizontal offset from the agent is (dx, dy) = (1.03, 0.07), so the Euclidean distance from the agent center to the target center is 1.03 m.</reasoning> <answer>1.03 m</answer>",
+    "reason": {
+      "distance": 1.03,
+      "target_xy": [
+        2.03,
+        0
+      ],
+      "object_id": 2220,
+      "object_class": "closet"
+    }
+  }
+]

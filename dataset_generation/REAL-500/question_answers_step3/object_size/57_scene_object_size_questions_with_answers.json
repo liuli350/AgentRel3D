@@ -1,0 +1,24 @@
+[
+  {
+    "scene_id": "57_scene",
+    "question": "What is the height of the telephone?",
+    "situation": {
+      "pos": [
+        1.55,
+        -1.18,
+        0
+      ],
+      "rot": {
+        "yaw": -114.44,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"telephone\", with bbox center (1.22, -1.91, 0.83).</grounding> <reasoning>The telephone is located at (1.22, -1.91, 0.83), with a height of 0.15.</reasoning> <answer>0.15 m</answer>",
+    "reason": {
+      "height": 0.15,
+      "question_type": "height",
+      "object_id": 1918,
+      "object_class": "telephone"
+    }
+  }
+]

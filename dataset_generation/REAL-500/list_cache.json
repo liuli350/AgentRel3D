@@ -1,0 +1,288 @@
+{
+  "11_scene": [
+    {
+      "id": 314,
+      "cls": "fruit_shelves"
+    },
+    {
+      "id": 315,
+      "cls": "stool"
+    },
+    {
+      "id": 323,
+      "cls": "table"
+    },
+    {
+      "id": 329,
+      "cls": "hot_plate"
+    },
+    {
+      "id": 338,
+      "cls": "stove"
+    },
+    {
+      "id": 345,
+      "cls": "dish_washer"
+    },
+    {
+      "id": 347,
+      "cls": "oven"
+    },
+    {
+      "id": 351,
+      "cls": "microwave"
+    },
+    {
+      "id": 353,
+      "cls": "refrigerator"
+    }
+  ],
+  "12_scene": [
+    {
+      "id": 422,
+      "cls": "box"
+    }
+  ],
+  "13_scene": [
+    {
+      "id": 460,
+      "cls": "cabinet"
+    }
+  ],
+  "16_scene": [
+    {
+      "id": 554,
+      "cls": "table"
+    },
+    {
+      "id": 557,
+      "cls": "cabinet"
+    },
+    {
+      "id": 575,
+      "cls": "night_table"
+    },
+    {
+      "id": 583,
+      "cls": "closet"
+    }
+  ],
+  "17_scene": [
+    {
+      "id": 620,
+      "cls": "shelves"
+    },
+    {
+      "id": 640,
+      "cls": "table"
+    }
+  ],
+  "20_scene": [
+    {
+      "id": 684,
+      "cls": "stool"
+    },
+    {
+      "id": 688,
+      "cls": "washing_machine"
+    },
+    {
+      "id": 696,
+      "cls": "table"
+    },
+    {
+      "id": 699,
+      "cls": "cluttery_rack"
+    },
+    {
+      "id": 707,
+      "cls": "stove"
+    },
+    {
+      "id": 709,
+      "cls": "microwave"
+    },
+    {
+      "id": 719,
+      "cls": "refrigerator"
+    },
+    {
+      "id": 723,
+      "cls": "counter"
+    },
+    {
+      "id": 725,
+      "cls": "oven"
+    }
+  ],
+  "21_scene": [
+    {
+      "id": 768,
+      "cls": "cabinet"
+    }
+  ],
+  "22_scene": [
+    {
+      "id": 818,
+      "cls": "counter"
+    },
+    {
+      "id": 819,
+      "cls": "shelves"
+    },
+    {
+      "id": 847,
+      "cls": "ironing_board"
+    }
+  ],
+  "23_scene": [
+    {
+      "id": 860,
+      "cls": "shelves"
+    },
+    {
+      "id": 890,
+      "cls": "cabinet"
+    }
+  ],
+  "25_scene": [
+    {
+      "id": 946,
+      "cls": "closet"
+    }
+  ],
+  "27_scene": [
+    {
+      "id": 1000,
+      "cls": "shelf"
+    },
+    {
+      "id": 1019,
+      "cls": "shelves"
+    }
+  ],
+  "3_scene": [
+    {
+      "id": 90,
+      "cls": "tray"
+    }
+  ],
+  "40_scene": [
+    {
+      "id": 1408,
+      "cls": "cabinet"
+    }
+  ],
+  "41_scene": [
+    {
+      "id": 1440,
+      "cls": "cabinet"
+    }
+  ],
+  "47_scene": [
+    {
+      "id": 1614,
+      "cls": "closet"
+    },
+    {
+      "id": 1620,
+      "cls": "night_stand"
+    },
+    {
+      "id": 1629,
+      "cls": "shelves"
+    },
+    {
+      "id": 1630,
+      "cls": "table"
+    }
+  ],
+  "4_scene": [
+    {
+      "id": 121,
+      "cls": "closet"
+    },
+    {
+      "id": 124,
+      "cls": "shelves"
+    }
+  ],
+  "50_scene": [
+    {
+      "id": 1731,
+      "cls": "table"
+    }
+  ],
+  "56_scene": [
+    {
+      "id": 1890,
+      "cls": "cabinet"
+    }
+  ],
+  "57_scene": [
+    {
+      "id": 1919,
+      "cls": "cabinet"
+    }
+  ],
+  "62_scene": [
+    {
+      "id": 2095,
+      "cls": "closet"
+    },
+    {
+      "id": 2102,
+      "cls": "night_stand"
+    },
+    {
+      "id": 2111,
+      "cls": "shelves"
+    },
+    {
+      "id": 2112,
+      "cls": "table"
+    }
+  ],
+  "63_scene": [
+    {
+      "id": 2143,
+      "cls": "night_stand"
+    },
+    {
+      "id": 2152,
+      "cls": "shelves"
+    },
+    {
+      "id": 2153,
+      "cls": "table"
+    }
+  ],
+  "66_scene": [
+    {
+      "id": 2216,
+      "cls": "table"
+    }
+  ],
+  "67_scene": [
+    {
+      "id": 2240,
+      "cls": "table"
+    }
+  ],
+  "71_scene": [
+    {
+      "id": 2367,
+      "cls": "cabinet"
+    }
+  ],
+  "8_scene": [
+    {
+      "id": 255,
+      "cls": "table"
+    },
+    {
+      "id": 261,
+      "cls": "night_table"
+    }
+  ]
+}

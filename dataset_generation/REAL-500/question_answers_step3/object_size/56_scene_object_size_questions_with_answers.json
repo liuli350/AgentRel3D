@@ -1,0 +1,47 @@
+[
+  {
+    "scene_id": "56_scene",
+    "question": "What are the length and width of the window?",
+    "situation": {
+      "pos": [
+        4.35,
+        -1.18,
+        0.02
+      ],
+      "rot": {
+        "yaw": 66.29,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"window\", with bbox center (4.91, 0.09, 0.22).</grounding> <reasoning>The window is located at (4.91, 0.09, 0.22), with a length and width of 0.38 and 1.65.</reasoning> <answer>0.38 m × 1.65 m</answer>",
+    "reason": {
+      "length": 0.38,
+      "width": 1.65,
+      "question_type": "length_width",
+      "object_id": 1894,
+      "object_class": "window"
+    }
+  },
+  {
+    "scene_id": "56_scene",
+    "question": "What is the height of the doorframe?",
+    "situation": {
+      "pos": [
+        0.55,
+        0.42,
+        0.02
+      ],
+      "rot": {
+        "yaw": -131.84,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"doorframe\", with bbox center (0.14, -0.04, 0.28).</grounding> <reasoning>The doorframe is located at (0.14, -0.04, 0.28), with a height of 1.92.</reasoning> <answer>1.92 m</answer>",
+    "reason": {
+      "height": 1.92,
+      "question_type": "height",
+      "object_id": 1905,
+      "object_class": "doorframe"
+    }
+  }
+]

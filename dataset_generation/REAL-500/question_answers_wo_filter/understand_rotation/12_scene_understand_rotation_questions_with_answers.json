@@ -1,0 +1,184 @@
+[
+  {
+    "scene_id": "12_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.22,
+        -0.81,
+        0.01
+      ],
+      "rot": {
+        "yaw": -179.66,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"cushion\", with bbox center (1.35, -0.82, 0.54).</grounding> <reasoning>The agent orientation is yaw -179.66 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"cushion\", located at (1.35, -0.82, 0.54).</reasoning> <answer>cushion</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.35,
+        -0.82,
+        0.54
+      ],
+      "object_id": 369,
+      "object_class": "cushion",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        4.22,
+        -0.21,
+        0.01
+      ],
+      "rot": {
+        "yaw": -107.74,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (3.96, -1.03, 0.48).</grounding> <reasoning>The agent orientation is yaw -107.74 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"couch\", located at (3.96, -1.03, 0.48).</reasoning> <answer>couch</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3.96,
+        -1.03,
+        0.48
+      ],
+      "object_id": 382,
+      "object_class": "couch",
+      "nearby_objects_count": 3
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.22,
+        -0.01,
+        0.01
+      ],
+      "rot": {
+        "yaw": 12.15,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"cushion\", with bbox center (3.15, 0.19, 0.46).</grounding> <reasoning>The agent orientation is yaw 12.15 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"cushion\", located at (3.15, 0.19, 0.46).</reasoning> <answer>cushion</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3.15,
+        0.19,
+        0.46
+      ],
+      "object_id": 374,
+      "object_class": "cushion",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        4.22,
+        1.39,
+        0.01
+      ],
+      "rot": {
+        "yaw": -123.86,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"picture\", with bbox center (3.69, 0.6, 1.43).</grounding> <reasoning>The agent orientation is yaw -123.86 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"picture\", located at (3.69, 0.6, 1.43).</reasoning> <answer>picture</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3.69,
+        0.6,
+        1.43
+      ],
+      "object_id": 376,
+      "object_class": "picture",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.22,
+        -0.41,
+        0.01
+      ],
+      "rot": {
+        "yaw": -155.2,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"cushion\", with bbox center (1.35, -0.82, 0.54).</grounding> <reasoning>The agent orientation is yaw -155.2 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"cushion\", located at (1.35, -0.82, 0.54).</reasoning> <answer>cushion</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.35,
+        -0.82,
+        0.54
+      ],
+      "object_id": 369,
+      "object_class": "cushion",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        4.22,
+        1.39,
+        0.01
+      ],
+      "rot": {
+        "yaw": -123.86,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"picture\", with bbox center (3.69, 0.6, 1.43).</grounding> <reasoning>The agent orientation is yaw -123.86 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"picture\", located at (3.69, 0.6, 1.43).</reasoning> <answer>picture</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3.69,
+        0.6,
+        1.43
+      ],
+      "object_id": 376,
+      "object_class": "picture",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.22,
+        -0.81,
+        0.01
+      ],
+      "rot": {
+        "yaw": -179.66,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"cushion\", with bbox center (1.35, -0.82, 0.54).</grounding> <reasoning>The agent orientation is yaw -179.66 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"cushion\", located at (1.35, -0.82, 0.54).</reasoning> <answer>cushion</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.35,
+        -0.82,
+        0.54
+      ],
+      "object_id": 369,
+      "object_class": "cushion",
+      "nearby_objects_count": 1
+    }
+  }
+]

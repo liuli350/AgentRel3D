@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "3_scene",
+    "question": "What is the relative angle of tv to my forward view direction?",
+    "situation": {
+      "pos": [
+        3.8,
+        -0.65,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 22.05,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"tv\", with bbox center (5.11, -0.75, 1.03).</grounding> <reasoning>The closest reachable point is at (4.86, -0.98). The horizontal offset from the agent is (dx, dy) = (1.06, -0.33). The world-frame bearing computed by atan2(dy, dx) is -17.24 degrees. Subtracting the agent yaw of 22.05 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is -39.29 degrees.</reasoning> <answer>-39.29 degrees</answer>",
+    "reason": {
+      "angle": -39.29,
+      "target_xy": [
+        4.86,
+        -0.98
+      ],
+      "object_id": 100,
+      "object_class": "tv"
+    }
+  }
+]

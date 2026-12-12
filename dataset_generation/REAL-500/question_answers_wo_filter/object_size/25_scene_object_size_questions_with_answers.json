@@ -1,0 +1,228 @@
+[
+  {
+    "scene_id": "25_scene",
+    "question": "What are the length and width of the shoes?",
+    "situation": {
+      "pos": [
+        1.85,
+        0.08,
+        0.01
+      ],
+      "rot": {
+        "yaw": -0.76,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shoes\", with bbox center (3.34, 0.06, 0.07).</grounding> <reasoning>The shoes is located at (3.34, 0.06, 0.07), with a length and width of 0.23 and 0.24.</reasoning> <answer>0.23 m × 0.24 m</answer>",
+    "reason": {
+      "length": 0.23,
+      "width": 0.24,
+      "question_type": "length_width",
+      "object_id": 935,
+      "object_class": "shoes"
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What are the length and width of the closet?",
+    "situation": {
+      "pos": [
+        0.65,
+        0.28,
+        0.01
+      ],
+      "rot": {
+        "yaw": 94.16,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>The closet is located at (0.57, 1.36, 0.13), with a length and width of 0.8 and 1.33.</reasoning> <answer>0.8 m × 1.33 m</answer>",
+    "reason": {
+      "length": 0.8,
+      "width": 1.33,
+      "question_type": "length_width",
+      "object_id": 946,
+      "object_class": "closet"
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What are the length and width of the door?",
+    "situation": {
+      "pos": [
+        0.45,
+        0.28,
+        0.01
+      ],
+      "rot": {
+        "yaw": -49.92,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (0.8, -0.14, 0.31).</grounding> <reasoning>The door is located at (0.8, -0.14, 0.31), with a length and width of 0.6 and 0.19.</reasoning> <answer>0.6 m × 0.19 m</answer>",
+    "reason": {
+      "length": 0.6,
+      "width": 0.19,
+      "question_type": "length_width",
+      "object_id": 951,
+      "object_class": "door"
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What are the length and width of the cushion?",
+    "situation": {
+      "pos": [
+        1.05,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 62.79,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"cushion\", with bbox center (1.7, 1.76, 0.67).</grounding> <reasoning>The cushion is located at (1.7, 1.76, 0.67), with a length and width of 0.72 and 0.73.</reasoning> <answer>0.72 m × 0.73 m</answer>",
+    "reason": {
+      "length": 0.72,
+      "width": 0.73,
+      "question_type": "length_width",
+      "object_id": 943,
+      "object_class": "cushion"
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the height of the shoes?",
+    "situation": {
+      "pos": [
+        1.85,
+        0.08,
+        0.01
+      ],
+      "rot": {
+        "yaw": -0.76,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shoes\", with bbox center (3.34, 0.06, 0.07).</grounding> <reasoning>The shoes is located at (3.34, 0.06, 0.07), with a height of 0.15.</reasoning> <answer>0.15 m</answer>",
+    "reason": {
+      "height": 0.15,
+      "question_type": "height",
+      "object_id": 935,
+      "object_class": "shoes"
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the height of the closet?",
+    "situation": {
+      "pos": [
+        0.65,
+        0.28,
+        0.01
+      ],
+      "rot": {
+        "yaw": 94.16,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>The closet is located at (0.57, 1.36, 0.13), with a height of 2.12.</reasoning> <answer>2.12 m</answer>",
+    "reason": {
+      "height": 2.12,
+      "question_type": "height",
+      "object_id": 946,
+      "object_class": "closet"
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What are the length and width of the door?",
+    "situation": {
+      "pos": [
+        0.45,
+        0.28,
+        0.01
+      ],
+      "rot": {
+        "yaw": -49.92,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (0.8, -0.14, 0.31).</grounding> <reasoning>The door is located at (0.8, -0.14, 0.31), with a length and width of 0.6 and 0.19.</reasoning> <answer>0.6 m × 0.19 m</answer>",
+    "reason": {
+      "length": 0.6,
+      "width": 0.19,
+      "question_type": "length_width",
+      "object_id": 951,
+      "object_class": "door"
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the height of the cushion?",
+    "situation": {
+      "pos": [
+        1.05,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 62.79,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"cushion\", with bbox center (1.7, 1.76, 0.67).</grounding> <reasoning>The cushion is located at (1.7, 1.76, 0.67), with a height of 0.34.</reasoning> <answer>0.34 m</answer>",
+    "reason": {
+      "height": 0.34,
+      "question_type": "height",
+      "object_id": 943,
+      "object_class": "cushion"
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What are the length and width of the shoes?",
+    "situation": {
+      "pos": [
+        1.85,
+        0.08,
+        0.01
+      ],
+      "rot": {
+        "yaw": -0.76,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shoes\", with bbox center (3.34, 0.06, 0.07).</grounding> <reasoning>The shoes is located at (3.34, 0.06, 0.07), with a length and width of 0.23 and 0.24.</reasoning> <answer>0.23 m × 0.24 m</answer>",
+    "reason": {
+      "length": 0.23,
+      "width": 0.24,
+      "question_type": "length_width",
+      "object_id": 935,
+      "object_class": "shoes"
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the height of the closet?",
+    "situation": {
+      "pos": [
+        0.65,
+        0.28,
+        0.01
+      ],
+      "rot": {
+        "yaw": 94.16,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>The closet is located at (0.57, 1.36, 0.13), with a height of 2.12.</reasoning> <answer>2.12 m</answer>",
+    "reason": {
+      "height": 2.12,
+      "question_type": "height",
+      "object_id": 946,
+      "object_class": "closet"
+    }
+  }
+]

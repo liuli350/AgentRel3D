@@ -1,0 +1,77 @@
+[
+  {
+    "scene_id": "4_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        0.12,
+        0.09,
+        -0.01
+      ],
+      "rot": {
+        "yaw": -147.02,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (-0.45, -0.14, 0.81).</grounding> <reasoning>Given the agent position at (0.12, 0.09, -0.01), the closest object is \"door\", which is located at (-0.45, -0.14, 0.81).</reasoning> <answer>door</answer>",
+    "reason": {
+      "object_location": [
+        -0.45,
+        -0.14,
+        0.81
+      ],
+      "object_id": 129,
+      "object_class": "door"
+    }
+  },
+  {
+    "scene_id": "4_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        0.12,
+        -0.11,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 42.41,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (-0.45, -0.14, 0.81).</grounding> <reasoning>Given the agent position at (0.12, -0.11, -0.01), the closest object is \"door\", which is located at (-0.45, -0.14, 0.81).</reasoning> <answer>door</answer>",
+    "reason": {
+      "object_location": [
+        -0.45,
+        -0.14,
+        0.81
+      ],
+      "object_id": 129,
+      "object_class": "door"
+    }
+  },
+  {
+    "scene_id": "4_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        2.12,
+        -0.11,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 123.09,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"night_table\", with bbox center (2.6, -0.22, 0.27).</grounding> <reasoning>Given the agent position at (2.12, -0.11, -0.01), the closest object is \"night_table\", which is located at (2.6, -0.22, 0.27).</reasoning> <answer>night_table</answer>",
+    "reason": {
+      "object_location": [
+        2.6,
+        -0.22,
+        0.27
+      ],
+      "object_id": 112,
+      "object_class": "night_table"
+    }
+  }
+]

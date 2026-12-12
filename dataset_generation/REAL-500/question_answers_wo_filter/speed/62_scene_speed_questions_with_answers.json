@@ -1,0 +1,167 @@
+[
+  {
+    "scene_id": "62_scene",
+    "question": "Can I currently reach the door in front of me within 2.53 seconds?",
+    "situation": {
+      "pos": [
+        0.44,
+        1.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -112.8,
+        "pitch": -15.42
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.51,
+      "diameter": 0.54,
+      "height": 1.76
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (-0.25, -0.26, 0.34).</grounding> <reasoning>The closest reachable point is at (0.36, 0.04). The horizontal offset from the agent is (dx, dy) = (-0.08, -1.35), so the Euclidean distance from the agent center to the target is 1.35 m. At a speed of 0.51 m/s, the required travel time is 2.65 s, compared with the limit of 2.53 s. so the agent can't reach the door within the time limit, and the distance is 1.35 m. </reasoning> <answer>No, and the required travel time is 2.65 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.35,
+      "target_xy": [
+        0.36,
+        0.04
+      ],
+      "time_limit": 2.53,
+      "required_time": 2.65,
+      "object_id": 2122,
+      "object_class": "door"
+    }
+  },
+  {
+    "scene_id": "62_scene",
+    "question": "Can I currently reach the wastebasket in front of me within 2.57 seconds?",
+    "situation": {
+      "pos": [
+        0.44,
+        1.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -61.86,
+        "pitch": -10.31
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.66,
+      "diameter": 0.34,
+      "height": 0.66
+    },
+    "answer": "<grounding>The target is \"wastebasket\", with bbox center (1.16, 0.05, 0.0).</grounding> <reasoning>The closest reachable point is at (1.16, 0.14). The horizontal offset from the agent is (dx, dy) = (0.72, -1.25), so the Euclidean distance from the agent center to the target is 1.44 m. At a speed of 0.66 m/s, the required travel time is 2.18 s, compared with the limit of 2.57 s. so the agent can reach the wastebasket within the time limit, and the distance is 1.44 m. </reasoning> <answer>Yes, and the required travel time is 2.18 s.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 1.44,
+      "target_xy": [
+        1.16,
+        0.14
+      ],
+      "time_limit": 2.57,
+      "required_time": 2.18,
+      "object_id": 2128,
+      "object_class": "wastebasket"
+    }
+  },
+  {
+    "scene_id": "62_scene",
+    "question": "Can I currently reach the computer_screen in front of me within 1.25 seconds?",
+    "situation": {
+      "pos": [
+        1.04,
+        1.19,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -70.09,
+        "pitch": 2.93
+      }
+    },
+    "agent_profile": {
+      "velocity": 1.14,
+      "diameter": 0.58,
+      "height": 1.61
+    },
+    "answer": "<grounding>The target is \"computer_screen\", with bbox center (1.58, -0.28, 0.83).</grounding> <reasoning>The closest reachable point is at (1.25, -0.26). The horizontal offset from the agent is (dx, dy) = (0.21, -1.45), so the Euclidean distance from the agent center to the target is 1.47 m. At a speed of 1.14 m/s, the required travel time is 1.29 s, compared with the limit of 1.25 s. so the agent can't reach the computer_screen within the time limit, and the distance is 1.47 m. </reasoning> <answer>No, and the required travel time is 1.29 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.47,
+      "target_xy": [
+        1.25,
+        -0.26
+      ],
+      "time_limit": 1.25,
+      "required_time": 1.29,
+      "object_id": 2118,
+      "object_class": "computer_screen"
+    }
+  },
+  {
+    "scene_id": "62_scene",
+    "question": "Can I currently reach the shoes in front of me within 2.47 seconds?",
+    "situation": {
+      "pos": [
+        0.24,
+        0.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 28.36,
+        "pitch": -14.75
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.87,
+      "diameter": 0.45,
+      "height": 1.56
+    },
+    "answer": "<grounding>The target is \"shoes\", with bbox center (2.63, 1.68, 0.01).</grounding> <reasoning>The closest reachable point is at (2.44, 1.37). The horizontal offset from the agent is (dx, dy) = (2.2, 0.98), so the Euclidean distance from the agent center to the target is 2.41 m. At a speed of 0.87 m/s, the required travel time is 2.77 s, compared with the limit of 2.47 s. so the agent can't reach the shoes within the time limit, and the distance is 2.41 m. </reasoning> <answer>No, and the required travel time is 2.77 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 2.41,
+      "target_xy": [
+        2.44,
+        1.37
+      ],
+      "time_limit": 2.47,
+      "required_time": 2.77,
+      "object_id": 2094,
+      "object_class": "shoes"
+    }
+  },
+  {
+    "scene_id": "62_scene",
+    "question": "Can I currently reach the clothes_box in front of me within 2.19 seconds?",
+    "situation": {
+      "pos": [
+        1.84,
+        1.59,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -158.55,
+        "pitch": -19.39
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.86,
+      "diameter": 0.64,
+      "height": 1.42
+    },
+    "answer": "<grounding>The target is \"clothes_box\", with bbox center (0.01, 0.88, -0.03).</grounding> <reasoning>The closest reachable point is at (0.26, 1.03). The horizontal offset from the agent is (dx, dy) = (-1.58, -0.56), so the Euclidean distance from the agent center to the target is 1.68 m. At a speed of 0.86 m/s, the required travel time is 1.95 s, compared with the limit of 2.19 s. so the agent can reach the clothes_box within the time limit, and the distance is 1.68 m. </reasoning> <answer>Yes, and the required travel time is 1.95 s.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 1.68,
+      "target_xy": [
+        0.26,
+        1.03
+      ],
+      "time_limit": 2.19,
+      "required_time": 1.95,
+      "object_id": 2119,
+      "object_class": "clothes_box"
+    }
+  }
+]

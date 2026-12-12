@@ -1,0 +1,35 @@
+[
+  {
+    "scene_id": "57_scene",
+    "question": "Can I currently reach the remote_control in front of me within 1.9 seconds?",
+    "situation": {
+      "pos": [
+        1.95,
+        -1.38,
+        0
+      ],
+      "rot": {
+        "yaw": 47.75,
+        "pitch": 0.57
+      }
+    },
+    "agent_profile": {
+      "velocity": 1.09,
+      "diameter": 0.41,
+      "height": 1.09
+    },
+    "answer": "<grounding>The target is \"remote_control\", with bbox center (3.51, 0.34, 0.57).</grounding> <reasoning>The closest reachable point is at (3.46, 0.15). The horizontal offset from the agent is (dx, dy) = (1.51, 1.53), so the Euclidean distance from the agent center to the target is 2.15 m. At a speed of 1.09 m/s, the required travel time is 1.97 s, compared with the limit of 1.9 s. so the agent can't reach the remote_control within the time limit, and the distance is 2.15 m. </reasoning> <answer>No, and the required travel time is 1.97 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 2.15,
+      "target_xy": [
+        3.46,
+        0.15
+      ],
+      "time_limit": 1.9,
+      "required_time": 1.97,
+      "object_id": 1929,
+      "object_class": "remote_control"
+    }
+  }
+]

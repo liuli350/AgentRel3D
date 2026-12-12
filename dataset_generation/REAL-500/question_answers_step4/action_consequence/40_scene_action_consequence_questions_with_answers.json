@@ -1,0 +1,178 @@
+[
+  {
+    "scene_id": "40_scene",
+    "question": "If I currently move 1.87m forward in my view direction, will a collision occur? Please provide the nearest object that would collide.",
+    "situation": {
+      "pos": [
+        2.55,
+        -0.38,
+        0.05
+      ],
+      "rot": {
+        "yaw": 124.74,
+        "pitch": 0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.6,
+      "height": 1.23
+    },
+    "answer": "<grounding> The agent will collide with \"table\", with bbox center (1.18, 1.09, 0.21). </grounding> <reasoning> Based on the agent position (2.55, -0.38, 0.05), rotation yaw = 124.74 degrees, forward movement of 1.87 m, and the agent diameter 0.6 m, the swept rectangle area has corners at [(2.8, -0.21), (2.3, -0.55), (1.24, 0.99), (1.73, 1.33)]. This swept volume intersects the target after about 1.21 m of forward travel. </reasoning> <answer> The nearest collision object is the table, collision occurs at approximately 1.21 m forward. </answer>",
+    "reason": {
+      "collision_distance": 1.21,
+      "object_id": 1419,
+      "object_class": "table",
+      "swept_rectangle": [
+        [
+          2.8,
+          -0.21
+        ],
+        [
+          2.3,
+          -0.55
+        ],
+        [
+          1.24,
+          0.99
+        ],
+        [
+          1.73,
+          1.33
+        ]
+      ],
+      "move_distance": 1.87
+    }
+  },
+  {
+    "scene_id": "40_scene",
+    "question": "If I currently move 1.42m forward in my view direction, will a collision occur? Please provide the nearest object that would collide.",
+    "situation": {
+      "pos": [
+        2.75,
+        -0.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": -93.75,
+        "pitch": 0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.71,
+      "height": 1.44
+    },
+    "answer": "<grounding> The agent will collide with \"cabinet\", with bbox center (2.65, -1.69, 0.22). </grounding> <reasoning> Based on the agent position (2.75, -0.18, 0.05), rotation yaw = -93.75 degrees, forward movement of 1.42 m, and the agent diameter 0.71 m, the swept rectangle area has corners at [(2.4, -0.16), (3.1, -0.2), (3.01, -1.62), (2.3, -1.57)]. This swept volume intersects the target after about 1.21 m of forward travel. </reasoning> <answer> The nearest collision object is the cabinet, collision occurs at approximately 1.21 m forward. </answer>",
+    "reason": {
+      "collision_distance": 1.21,
+      "object_id": 1408,
+      "object_class": "cabinet",
+      "swept_rectangle": [
+        [
+          2.4,
+          -0.16
+        ],
+        [
+          3.1,
+          -0.2
+        ],
+        [
+          3.01,
+          -1.62
+        ],
+        [
+          2.3,
+          -1.57
+        ]
+      ],
+      "move_distance": 1.42
+    }
+  },
+  {
+    "scene_id": "40_scene",
+    "question": "If I currently move 1.14m forward in my view direction, will a collision occur? Please provide the nearest object that would collide.",
+    "situation": {
+      "pos": [
+        2.55,
+        -0.58,
+        0.05
+      ],
+      "rot": {
+        "yaw": -57.45,
+        "pitch": 0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.54,
+      "height": 1.29
+    },
+    "answer": "<grounding> The agent will collide with \"cabinet\", with bbox center (2.65, -1.69, 0.22). </grounding> <reasoning> Based on the agent position (2.55, -0.58, 0.05), rotation yaw = -57.45 degrees, forward movement of 1.14 m, and the agent diameter 0.54 m, the swept rectangle area has corners at [(2.32, -0.73), (2.78, -0.43), (3.39, -1.4), (2.94, -1.69)]. This swept volume intersects the target after about 0.81 m of forward travel. </reasoning> <answer> The nearest collision object is the cabinet, collision occurs at approximately 0.81 m forward. </answer>",
+    "reason": {
+      "collision_distance": 0.81,
+      "object_id": 1408,
+      "object_class": "cabinet",
+      "swept_rectangle": [
+        [
+          2.32,
+          -0.73
+        ],
+        [
+          2.78,
+          -0.43
+        ],
+        [
+          3.39,
+          -1.4
+        ],
+        [
+          2.94,
+          -1.69
+        ]
+      ],
+      "move_distance": 1.14
+    }
+  },
+  {
+    "scene_id": "40_scene",
+    "question": "If I currently move 1.65m forward in my view direction, will a collision occur? Please provide the nearest object that would collide.",
+    "situation": {
+      "pos": [
+        1.95,
+        -1.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": -169.06,
+        "pitch": 0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.41,
+      "height": 1.52
+    },
+    "answer": "<grounding> The agent will collide with \"couch\", with bbox center (0.79, -1.0, 0.29). </grounding> <reasoning> Based on the agent position (1.95, -1.18, 0.05), rotation yaw = -169.06 degrees, forward movement of 1.65 m, and the agent diameter 0.41 m, the swept rectangle area has corners at [(1.91, -0.98), (1.99, -1.38), (0.37, -1.69), (0.29, -1.29)]. This swept volume intersects the target after about 0.57 m of forward travel. </reasoning> <answer> The nearest collision object is the couch, collision occurs at approximately 0.57 m forward. </answer>",
+    "reason": {
+      "collision_distance": 0.57,
+      "object_id": 1404,
+      "object_class": "couch",
+      "swept_rectangle": [
+        [
+          1.91,
+          -0.98
+        ],
+        [
+          1.99,
+          -1.38
+        ],
+        [
+          0.37,
+          -1.69
+        ],
+        [
+          0.29,
+          -1.29
+        ]
+      ],
+      "move_distance": 1.65
+    }
+  }
+]

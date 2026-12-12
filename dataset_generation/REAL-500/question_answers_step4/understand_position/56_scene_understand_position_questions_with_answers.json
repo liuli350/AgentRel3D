@@ -1,0 +1,77 @@
+[
+  {
+    "scene_id": "56_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        2.15,
+        -0.18,
+        0.02
+      ],
+      "rot": {
+        "yaw": 5.41,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (2.97, 0.44, 0.24).</grounding> <reasoning>Given the agent position at (2.15, -0.18, 0.02), the closest object is \"table\", which is located at (2.97, 0.44, 0.24).</reasoning> <answer>table</answer>",
+    "reason": {
+      "object_location": [
+        2.97,
+        0.44,
+        0.24
+      ],
+      "object_id": 1898,
+      "object_class": "table"
+    }
+  },
+  {
+    "scene_id": "56_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        1.15,
+        -0.18,
+        0.02
+      ],
+      "rot": {
+        "yaw": -147.02,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (0.81, -0.93, 0.29).</grounding> <reasoning>Given the agent position at (1.15, -0.18, 0.02), the closest object is \"couch\", which is located at (0.81, -0.93, 0.29).</reasoning> <answer>couch</answer>",
+    "reason": {
+      "object_location": [
+        0.81,
+        -0.93,
+        0.29
+      ],
+      "object_id": 1886,
+      "object_class": "couch"
+    }
+  },
+  {
+    "scene_id": "56_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        2.15,
+        -0.38,
+        0.02
+      ],
+      "rot": {
+        "yaw": -47.08,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (2.97, 0.44, 0.24).</grounding> <reasoning>Given the agent position at (2.15, -0.38, 0.02), the closest object is \"table\", which is located at (2.97, 0.44, 0.24).</reasoning> <answer>table</answer>",
+    "reason": {
+      "object_location": [
+        2.97,
+        0.44,
+        0.24
+      ],
+      "object_id": 1898,
+      "object_class": "table"
+    }
+  }
+]

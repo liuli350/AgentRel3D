@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "22_scene",
+    "question": "What is the relative position of candle to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.17,
+        1.01,
+        -0.03
+      ],
+      "rot": {
+        "yaw": 161.57,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"candle\", with bbox center (2.44, 1.37, 0.8).</grounding> <reasoning>The closest reachable point is at (2.37, 1.29). The horizontal offset from the agent is (dx, dy) = (1.2, 0.28), so the Euclidean distance from the agent center to the target center is 1.23 m.</reasoning> <answer>1.23 m</answer>",
+    "reason": {
+      "distance": 1.23,
+      "target_xy": [
+        2.37,
+        1.29
+      ],
+      "object_id": 823,
+      "object_class": "candle"
+    }
+  }
+]

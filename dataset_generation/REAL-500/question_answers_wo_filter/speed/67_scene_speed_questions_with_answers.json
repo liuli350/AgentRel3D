@@ -1,0 +1,167 @@
+[
+  {
+    "scene_id": "67_scene",
+    "question": "Can I currently reach the pillow in front of me within 1.19 seconds?",
+    "situation": {
+      "pos": [
+        2.2,
+        -1.27,
+        0.02
+      ],
+      "rot": {
+        "yaw": 47.57,
+        "pitch": -0.1
+      }
+    },
+    "agent_profile": {
+      "velocity": 1.09,
+      "diameter": 0.41,
+      "height": 1.09
+    },
+    "answer": "<grounding>The target is \"pillow\", with bbox center (3.4, 0.04, 0.56).</grounding> <reasoning>The closest reachable point is at (2.92, -0.14). The horizontal offset from the agent is (dx, dy) = (0.72, 1.13), so the Euclidean distance from the agent center to the target is 1.34 m. At a speed of 1.09 m/s, the required travel time is 1.23 s, compared with the limit of 1.19 s. so the agent can't reach the pillow within the time limit, and the distance is 1.34 m. </reasoning> <answer>No, and the required travel time is 1.23 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.34,
+      "target_xy": [
+        2.92,
+        -0.14
+      ],
+      "time_limit": 1.19,
+      "required_time": 1.23,
+      "object_id": 2242,
+      "object_class": "pillow"
+    }
+  },
+  {
+    "scene_id": "67_scene",
+    "question": "Can I currently reach the bed in front of me within 1.49 seconds?",
+    "situation": {
+      "pos": [
+        2.0,
+        -1.07,
+        0.02
+      ],
+      "rot": {
+        "yaw": 18.06,
+        "pitch": -5.3
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.74,
+      "diameter": 0.36,
+      "height": 0.79
+    },
+    "answer": "<grounding>The target is \"bed\", with bbox center (3.49, -0.58, 0.27).</grounding> <reasoning>The closest reachable point is at (2.99, -0.93). The horizontal offset from the agent is (dx, dy) = (0.99, 0.14), so the Euclidean distance from the agent center to the target is 1.0 m. At a speed of 0.74 m/s, the required travel time is 1.35 s, compared with the limit of 1.49 s. so the agent can reach the bed within the time limit, and the distance is 1.0 m. </reasoning> <answer>Yes, and the required travel time is 1.35 s.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 1.0,
+      "target_xy": [
+        2.99,
+        -0.93
+      ],
+      "time_limit": 1.49,
+      "required_time": 1.35,
+      "object_id": 2243,
+      "object_class": "bed"
+    }
+  },
+  {
+    "scene_id": "67_scene",
+    "question": "Can I currently reach the closet in front of me within 2.11 seconds?",
+    "situation": {
+      "pos": [
+        1.0,
+        -1.67,
+        0.02
+      ],
+      "rot": {
+        "yaw": 49.56,
+        "pitch": 4.31
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.67,
+      "diameter": 0.37,
+      "height": 1.73
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (2.47, 0.05, 1.05).</grounding> <reasoning>The closest reachable point is at (2.03, -0.16). The horizontal offset from the agent is (dx, dy) = (1.03, 1.51), so the Euclidean distance from the agent center to the target is 1.83 m. At a speed of 0.67 m/s, the required travel time is 2.73 s, compared with the limit of 2.11 s. so the agent can't reach the closet within the time limit, and the distance is 1.83 m. </reasoning> <answer>No, and the required travel time is 2.73 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.83,
+      "target_xy": [
+        2.03,
+        -0.16
+      ],
+      "time_limit": 2.11,
+      "required_time": 2.73,
+      "object_id": 2244,
+      "object_class": "closet"
+    }
+  },
+  {
+    "scene_id": "67_scene",
+    "question": "Can I currently reach the window in front of me within 1.39 seconds?",
+    "situation": {
+      "pos": [
+        4.6,
+        -2.47,
+        0.02
+      ],
+      "rot": {
+        "yaw": 110.79,
+        "pitch": 17.68
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.79,
+      "diameter": 0.46,
+      "height": 1.7
+    },
+    "answer": "<grounding>The target is \"window\", with bbox center (3.98, -0.82, 1.43).</grounding> <reasoning>The closest reachable point is at (4.09, -1.24). The horizontal offset from the agent is (dx, dy) = (-0.51, 1.23), so the Euclidean distance from the agent center to the target is 1.33 m. At a speed of 0.79 m/s, the required travel time is 1.68 s, compared with the limit of 1.39 s. so the agent can't reach the window within the time limit, and the distance is 1.33 m. </reasoning> <answer>No, and the required travel time is 1.68 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.33,
+      "target_xy": [
+        4.09,
+        -1.24
+      ],
+      "time_limit": 1.39,
+      "required_time": 1.68,
+      "object_id": 2248,
+      "object_class": "window"
+    }
+  },
+  {
+    "scene_id": "67_scene",
+    "question": "Can I currently reach the door in front of me within 1.89 seconds?",
+    "situation": {
+      "pos": [
+        2.6,
+        -0.67,
+        0.02
+      ],
+      "rot": {
+        "yaw": 156.07,
+        "pitch": 15.19
+      }
+    },
+    "agent_profile": {
+      "velocity": 1.15,
+      "diameter": 0.63,
+      "height": 0.65
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (0.53, 0.25, 0.96).</grounding> <reasoning>The closest reachable point is at (0.97, 0.21). The horizontal offset from the agent is (dx, dy) = (-1.63, 0.88), so the Euclidean distance from the agent center to the target is 1.85 m. At a speed of 1.15 m/s, the required travel time is 1.61 s, compared with the limit of 1.89 s. so the agent can reach the door within the time limit, and the distance is 1.85 m. </reasoning> <answer>Yes, and the required travel time is 1.61 s.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 1.85,
+      "target_xy": [
+        0.97,
+        0.21
+      ],
+      "time_limit": 1.89,
+      "required_time": 1.61,
+      "object_id": 2247,
+      "object_class": "door"
+    }
+  }
+]

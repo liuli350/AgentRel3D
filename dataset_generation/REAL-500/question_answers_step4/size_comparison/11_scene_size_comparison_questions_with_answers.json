@@ -1,0 +1,50 @@
+[
+  {
+    "scene_id": "11_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        2.16,
+        -1.1,
+        0.01
+      ],
+      "rot": {
+        "yaw": 208.62,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"cabinet\", with bbox center (2.89, -0.82, 0.39).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the cabinet at (2.89, -0.82, 0.39), with dimensions 0.81 × 0.54 and base area of 0.44 square meters.</reasoning> <answer>The cabinet, with dimensions 0.81 × 0.54 meters and a base area of 0.44 square meters.</answer>",
+    "reason": {
+      "length": 0.81,
+      "width": 0.54,
+      "base_area": 0.44,
+      "question_type": "largest_base_area",
+      "object_id": 324,
+      "object_class": "cabinet",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "11_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.56,
+        0.1,
+        0.01
+      ],
+      "rot": {
+        "yaw": 274.32,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"cabinet\", with bbox center (-0.01, -0.45, 0.43).</grounding> <reasoning>Within 1 meter, there are 3 objects. The tallest object is the cabinet at (-0.01, -0.45, 0.43), with a height of 1.81 m.</reasoning> <answer>The cabinet, with a height of 1.81 m.</answer>",
+    "reason": {
+      "height": 1.81,
+      "question_type": "highest",
+      "object_id": 354,
+      "object_class": "cabinet",
+      "objects_count": 3
+    }
+  }
+]

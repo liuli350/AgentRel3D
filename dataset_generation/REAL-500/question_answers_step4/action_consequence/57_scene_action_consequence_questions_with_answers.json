@@ -1,0 +1,134 @@
+[
+  {
+    "scene_id": "57_scene",
+    "question": "If I currently move 1.65m forward in my view direction, will a collision occur? Please provide the nearest object that would collide.",
+    "situation": {
+      "pos": [
+        2.95,
+        -0.78,
+        0
+      ],
+      "rot": {
+        "yaw": -169.06,
+        "pitch": 0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.41,
+      "height": 1.52
+    },
+    "answer": "<grounding> The agent will collide with \"couch\", with bbox center (0.81, -0.93, 0.29). </grounding> <reasoning> Based on the agent position (2.95, -0.78, 0.0), rotation yaw = -169.06 degrees, forward movement of 1.65 m, and the agent diameter 0.41 m, the swept rectangle area has corners at [(2.91, -0.58), (2.99, -0.98), (1.37, -1.29), (1.29, -0.89)]. This swept volume intersects the target after about 1.55 m of forward travel. </reasoning> <answer> The nearest collision object is the couch, collision occurs at approximately 1.55 m forward. </answer>",
+    "reason": {
+      "collision_distance": 1.55,
+      "object_id": 1915,
+      "object_class": "couch",
+      "swept_rectangle": [
+        [
+          2.91,
+          -0.58
+        ],
+        [
+          2.99,
+          -0.98
+        ],
+        [
+          1.37,
+          -1.29
+        ],
+        [
+          1.29,
+          -0.89
+        ]
+      ],
+      "move_distance": 1.65
+    }
+  },
+  {
+    "scene_id": "57_scene",
+    "question": "If I currently move 1.42m forward in my view direction, will a collision occur? Please provide the nearest object that would collide.",
+    "situation": {
+      "pos": [
+        2.75,
+        -0.38,
+        0
+      ],
+      "rot": {
+        "yaw": -95.14,
+        "pitch": 0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.71,
+      "height": 1.44
+    },
+    "answer": "<grounding> The agent will collide with \"cabinet\", with bbox center (2.63, -1.73, 0.22). </grounding> <reasoning> Based on the agent position (2.75, -0.38, 0.0), rotation yaw = -95.14 degrees, forward movement of 1.42 m, and the agent diameter 0.71 m, the swept rectangle area has corners at [(2.4, -0.35), (3.1, -0.41), (2.98, -1.83), (2.27, -1.76)]. This swept volume intersects the target after about 1.08 m of forward travel. </reasoning> <answer> The nearest collision object is the cabinet, collision occurs at approximately 1.08 m forward. </answer>",
+    "reason": {
+      "collision_distance": 1.08,
+      "object_id": 1919,
+      "object_class": "cabinet",
+      "swept_rectangle": [
+        [
+          2.4,
+          -0.35
+        ],
+        [
+          3.1,
+          -0.41
+        ],
+        [
+          2.98,
+          -1.83
+        ],
+        [
+          2.27,
+          -1.76
+        ]
+      ],
+      "move_distance": 1.42
+    }
+  },
+  {
+    "scene_id": "57_scene",
+    "question": "If I currently move 1.87m forward in my view direction, will a collision occur? Please provide the nearest object that would collide.",
+    "situation": {
+      "pos": [
+        2.15,
+        -0.98,
+        0
+      ],
+      "rot": {
+        "yaw": 60.6,
+        "pitch": 0
+      }
+    },
+    "agent_profile": {
+      "diameter": 0.6,
+      "height": 1.23
+    },
+    "answer": "<grounding> The agent will collide with \"table\", with bbox center (3.04, 0.39, 0.24). </grounding> <reasoning> Based on the agent position (2.15, -0.98, 0.0), rotation yaw = 60.6 degrees, forward movement of 1.87 m, and the agent diameter 0.6 m, the swept rectangle area has corners at [(2.41, -1.13), (1.89, -0.83), (2.81, 0.8), (3.33, 0.5)]. This swept volume intersects the target after about 1.03 m of forward travel. </reasoning> <answer> The nearest collision object is the table, collision occurs at approximately 1.03 m forward. </answer>",
+    "reason": {
+      "collision_distance": 1.03,
+      "object_id": 1927,
+      "object_class": "table",
+      "swept_rectangle": [
+        [
+          2.41,
+          -1.13
+        ],
+        [
+          1.89,
+          -0.83
+        ],
+        [
+          2.81,
+          0.8
+        ],
+        [
+          3.33,
+          0.5
+        ]
+      ],
+      "move_distance": 1.87
+    }
+  }
+]

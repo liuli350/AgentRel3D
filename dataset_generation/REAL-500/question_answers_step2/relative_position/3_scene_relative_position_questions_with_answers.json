@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "3_scene",
+    "question": "What is the relative position of tv to my forward view direction?",
+    "situation": {
+      "pos": [
+        3.8,
+        -0.65,
+        -0.01
+      ],
+      "rot": {
+        "yaw": -119.7,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"tv\", with bbox center (5.11, -0.75, 1.03).</grounding> <reasoning>The closest reachable point is at (4.88, -0.97). The horizontal offset from the agent is (dx, dy) = (1.08, -0.32), so the Euclidean distance from the agent center to the target center is 1.13 m.</reasoning> <answer>1.13 m</answer>",
+    "reason": {
+      "distance": 1.13,
+      "target_xy": [
+        4.88,
+        -0.97
+      ],
+      "object_id": 100,
+      "object_class": "tv"
+    }
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "scene_id": "16_scene",
+    "question": "What are the length and width of the table?",
+    "situation": {
+      "pos": [
+        0.35,
+        0.13,
+        0.02
+      ],
+      "rot": {
+        "yaw": -12.1,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (1.79, -0.18, 0.67).</grounding> <reasoning>The table is located at (1.79, -0.18, 0.67), with a length and width of 1.69 and 0.6.</reasoning> <answer>1.69 m × 0.6 m</answer>",
+    "reason": {
+      "length": 1.69,
+      "width": 0.6,
+      "question_type": "length_width",
+      "object_id": 554,
+      "object_class": "table"
+    }
+  },
+  {
+    "scene_id": "16_scene",
+    "question": "What are the length and width of the pc?",
+    "situation": {
+      "pos": [
+        2.35,
+        0.73,
+        0.02
+      ],
+      "rot": {
+        "yaw": -55.37,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"pc\", with bbox center (2.94, -0.13, 0.24).</grounding> <reasoning>The pc is located at (2.94, -0.13, 0.24), with a length and width of 0.24 and 0.45.</reasoning> <answer>0.24 m × 0.45 m</answer>",
+    "reason": {
+      "length": 0.24,
+      "width": 0.45,
+      "question_type": "length_width",
+      "object_id": 558,
+      "object_class": "pc"
+    }
+  }
+]

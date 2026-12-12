@@ -1,0 +1,224 @@
+[
+  {
+    "scene_id": "27_scene",
+    "question": "What is the height of the shelves?",
+    "situation": {
+      "pos": [
+        2.05,
+        -0.54,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -61.64,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (2.6, -1.56, 0.05).</grounding> <reasoning>The shelves is located at (2.6, -1.56, 0.05), with a height of 1.87.</reasoning> <answer>1.87 m</answer>",
+    "reason": {
+      "height": 1.87,
+      "question_type": "height",
+      "object_id": 1019,
+      "object_class": "shelves"
+    }
+  },
+  {
+    "scene_id": "27_scene",
+    "question": "What is the height of the window?",
+    "situation": {
+      "pos": [
+        2.25,
+        -0.14,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 18.5,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"window\", with bbox center (3.66, 0.33, 0.92).</grounding> <reasoning>The window is located at (3.66, 0.33, 0.92), with a height of 1.31.</reasoning> <answer>1.31 m</answer>",
+    "reason": {
+      "height": 1.31,
+      "question_type": "height",
+      "object_id": 1004,
+      "object_class": "window"
+    }
+  },
+  {
+    "scene_id": "27_scene",
+    "question": "What are the length and width of the computer_screen?",
+    "situation": {
+      "pos": [
+        2.45,
+        0.26,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -54.64,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"computer_screen\", with bbox center (3.31, -0.96, 0.81).</grounding> <reasoning>The computer_screen is located at (3.31, -0.96, 0.81), with a length and width of 0.51 and 0.56.</reasoning> <answer>0.51 m × 0.56 m</answer>",
+    "reason": {
+      "length": 0.51,
+      "width": 0.56,
+      "question_type": "length_width",
+      "object_id": 1016,
+      "object_class": "computer_screen"
+    }
+  },
+  {
+    "scene_id": "27_scene",
+    "question": "What is the height of the lamp?",
+    "situation": {
+      "pos": [
+        2.05,
+        -0.14,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 1.04,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"lamp\", with bbox center (3.4, -0.12, 0.75).</grounding> <reasoning>The lamp is located at (3.4, -0.12, 0.75), with a height of 0.43.</reasoning> <answer>0.43 m</answer>",
+    "reason": {
+      "height": 0.43,
+      "question_type": "height",
+      "object_id": 1008,
+      "object_class": "lamp"
+    }
+  },
+  {
+    "scene_id": "27_scene",
+    "question": "What is the height of the picture?",
+    "situation": {
+      "pos": [
+        2.05,
+        -0.54,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -108.98,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"picture\", with bbox center (1.64, -1.74, 1.4).</grounding> <reasoning>The picture is located at (1.64, -1.74, 1.4), with a height of 0.39.</reasoning> <answer>0.39 m</answer>",
+    "reason": {
+      "height": 0.39,
+      "question_type": "height",
+      "object_id": 1025,
+      "object_class": "picture"
+    }
+  },
+  {
+    "scene_id": "27_scene",
+    "question": "What is the height of the teddy_heart?",
+    "situation": {
+      "pos": [
+        2.05,
+        -0.54,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -102.23,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"teddy_heart\", with bbox center (1.82, -1.61, 1.1).</grounding> <reasoning>The teddy_heart is located at (1.82, -1.61, 1.1), with a height of 0.32.</reasoning> <answer>0.32 m</answer>",
+    "reason": {
+      "height": 0.32,
+      "question_type": "height",
+      "object_id": 1034,
+      "object_class": "teddy_heart"
+    }
+  },
+  {
+    "scene_id": "27_scene",
+    "question": "What is the height of the couch?",
+    "situation": {
+      "pos": [
+        0.45,
+        -0.54,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -36.19,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (1.31, -1.17, -0.01).</grounding> <reasoning>The couch is located at (1.31, -1.17, -0.01), with a height of 1.0.</reasoning> <answer>1.0 m</answer>",
+    "reason": {
+      "height": 1.0,
+      "question_type": "height",
+      "object_id": 1028,
+      "object_class": "couch"
+    }
+  },
+  {
+    "scene_id": "27_scene",
+    "question": "What is the height of the plant?",
+    "situation": {
+      "pos": [
+        0.45,
+        -0.14,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 57.01,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"plant\", with bbox center (1.26, 1.11, 0.64).</grounding> <reasoning>The plant is located at (1.26, 1.11, 0.64), with a height of 0.21.</reasoning> <answer>0.21 m</answer>",
+    "reason": {
+      "height": 0.21,
+      "question_type": "height",
+      "object_id": 993,
+      "object_class": "plant"
+    }
+  },
+  {
+    "scene_id": "27_scene",
+    "question": "What are the length and width of the teddy_cow?",
+    "situation": {
+      "pos": [
+        -0.55,
+        -0.94,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -26.97,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"teddy_cow\", with bbox center (0.77, -1.61, 1.06).</grounding> <reasoning>The teddy_cow is located at (0.77, -1.61, 1.06), with a length and width of 0.4 and 0.22.</reasoning> <answer>0.4 m × 0.22 m</answer>",
+    "reason": {
+      "length": 0.4,
+      "width": 0.22,
+      "question_type": "length_width",
+      "object_id": 1027,
+      "object_class": "teddy_cow"
+    }
+  },
+  {
+    "scene_id": "27_scene",
+    "question": "What is the height of the remote_control?",
+    "situation": {
+      "pos": [
+        0.25,
+        0.46,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -32.38,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"remote_control\", with bbox center (1.49, -0.33, 0.37).</grounding> <reasoning>The remote_control is located at (1.49, -0.33, 0.37), with a height of 0.05.</reasoning> <answer>0.05 m</answer>",
+    "reason": {
+      "height": 0.05,
+      "question_type": "height",
+      "object_id": 1030,
+      "object_class": "remote_control"
+    }
+  }
+]

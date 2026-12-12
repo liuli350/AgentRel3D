@@ -1,0 +1,242 @@
+[
+  {
+    "scene_id": "25_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        0.45,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 208.62,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the closet at (0.57, 1.36, 0.13), with dimensions 0.8 × 1.33 and base area of 1.06 square meters.</reasoning> <answer>The closet, with dimensions 0.8 × 1.33 meters and a base area of 1.06 square meters.</answer>",
+    "reason": {
+      "length": 0.8,
+      "width": 1.33,
+      "base_area": 1.06,
+      "question_type": "largest_base_area",
+      "object_id": 946,
+      "object_class": "closet",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.85,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 88.3,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the closet at (0.57, 1.36, 0.13), with a height of 2.12 m.</reasoning> <answer>The closet, with a height of 2.12 m.</answer>",
+    "reason": {
+      "height": 2.12,
+      "question_type": "highest",
+      "object_id": 946,
+      "object_class": "closet",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.65,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 46.21,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the closet at (0.57, 1.36, 0.13), with a height of 2.12 m.</reasoning> <answer>The closet, with a height of 2.12 m.</answer>",
+    "reason": {
+      "height": 2.12,
+      "question_type": "highest",
+      "object_id": 946,
+      "object_class": "closet",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        0.45,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 99.76,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the closet at (0.57, 1.36, 0.13), with dimensions 0.8 × 1.33 and base area of 1.06 square meters.</reasoning> <answer>The closet, with dimensions 0.8 × 1.33 meters and a base area of 1.06 square meters.</answer>",
+    "reason": {
+      "length": 0.8,
+      "width": 1.33,
+      "base_area": 1.06,
+      "question_type": "largest_base_area",
+      "object_id": 946,
+      "object_class": "closet",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        0.45,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 294.79,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the closet at (0.57, 1.36, 0.13), with dimensions 0.8 × 1.33 and base area of 1.06 square meters.</reasoning> <answer>The closet, with dimensions 0.8 × 1.33 meters and a base area of 1.06 square meters.</answer>",
+    "reason": {
+      "length": 0.8,
+      "width": 1.33,
+      "base_area": 1.06,
+      "question_type": "largest_base_area",
+      "object_id": 946,
+      "object_class": "closet",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.85,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 21.35,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the closet at (0.57, 1.36, 0.13), with a height of 2.12 m.</reasoning> <answer>The closet, with a height of 2.12 m.</answer>",
+    "reason": {
+      "height": 2.12,
+      "question_type": "highest",
+      "object_id": 946,
+      "object_class": "closet",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.45,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 223.05,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the closet at (0.57, 1.36, 0.13), with a height of 2.12 m.</reasoning> <answer>The closet, with a height of 2.12 m.</answer>",
+    "reason": {
+      "height": 2.12,
+      "question_type": "highest",
+      "object_id": 946,
+      "object_class": "closet",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        0.85,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 305.96,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the closet at (0.57, 1.36, 0.13), with dimensions 0.8 × 1.33 and base area of 1.06 square meters.</reasoning> <answer>The closet, with dimensions 0.8 × 1.33 meters and a base area of 1.06 square meters.</answer>",
+    "reason": {
+      "length": 0.8,
+      "width": 1.33,
+      "base_area": 1.06,
+      "question_type": "largest_base_area",
+      "object_id": 946,
+      "object_class": "closet",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.85,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 63.56,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the closet at (0.57, 1.36, 0.13), with a height of 2.12 m.</reasoning> <answer>The closet, with a height of 2.12 m.</answer>",
+    "reason": {
+      "height": 2.12,
+      "question_type": "highest",
+      "object_id": 946,
+      "object_class": "closet",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        0.85,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 40.9,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the closet at (0.57, 1.36, 0.13), with dimensions 0.8 × 1.33 and base area of 1.06 square meters.</reasoning> <answer>The closet, with dimensions 0.8 × 1.33 meters and a base area of 1.06 square meters.</answer>",
+    "reason": {
+      "length": 0.8,
+      "width": 1.33,
+      "base_area": 1.06,
+      "question_type": "largest_base_area",
+      "object_id": 946,
+      "object_class": "closet",
+      "objects_count": 2
+    }
+  }
+]

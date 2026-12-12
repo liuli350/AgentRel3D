@@ -1,0 +1,77 @@
+[
+  {
+    "scene_id": "47_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        1.64,
+        1.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 120.44,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"bed\", with bbox center (1.13, 2.46, 0.28).</grounding> <reasoning>Given the agent position at (1.64, 1.39, -0.05), the closest object is \"bed\", which is located at (1.13, 2.46, 0.28).</reasoning> <answer>bed</answer>",
+    "reason": {
+      "object_location": [
+        1.13,
+        2.46,
+        0.28
+      ],
+      "object_id": 1623,
+      "object_class": "bed"
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        0.64,
+        0.99,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 65.52,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"clothes_box\", with bbox center (0.07, 0.81, -0.03).</grounding> <reasoning>Given the agent position at (0.64, 0.99, -0.05), the closest object is \"clothes_box\", which is located at (0.07, 0.81, -0.03).</reasoning> <answer>clothes_box</answer>",
+    "reason": {
+      "object_location": [
+        0.07,
+        0.81,
+        -0.03
+      ],
+      "object_id": 1638,
+      "object_class": "clothes_box"
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        1.84,
+        1.59,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -141.17,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"bed\", with bbox center (1.13, 2.46, 0.28).</grounding> <reasoning>Given the agent position at (1.84, 1.59, -0.05), the closest object is \"bed\", which is located at (1.13, 2.46, 0.28).</reasoning> <answer>bed</answer>",
+    "reason": {
+      "object_location": [
+        1.13,
+        2.46,
+        0.28
+      ],
+      "object_id": 1623,
+      "object_class": "bed"
+    }
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "scene_id": "21_scene",
+    "question": "Can I currently reach the cabinet in front of me within 1.0 seconds?",
+    "situation": {
+      "pos": [
+        1.21,
+        0.86,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 1.66,
+        "pitch": -4.46
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.86,
+      "diameter": 0.64,
+      "height": 1.42
+    },
+    "answer": "<grounding>The target is \"cabinet\", with bbox center (3.5, 0.92, 0.45).</grounding> <reasoning>The closest reachable point is at (1.97, 0.73). The horizontal offset from the agent is (dx, dy) = (0.76, -0.13), so the Euclidean distance from the agent center to the target is 0.77 m. At a speed of 0.86 m/s, the required travel time is 0.9 s, compared with the limit of 1.0 s. so the agent can reach the cabinet within the time limit, and the distance is 0.77 m. </reasoning> <answer>Yes, and the required travel time is 0.9 s.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 0.77,
+      "target_xy": [
+        1.97,
+        0.73
+      ],
+      "time_limit": 1,
+      "required_time": 0.9,
+      "object_id": 768,
+      "object_class": "cabinet"
+    }
+  }
+]

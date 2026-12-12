@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "71_scene",
+    "question": "What is the relative angle of telephone to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.75,
+        -1.38,
+        0
+      ],
+      "rot": {
+        "yaw": -168.56,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"telephone\", with bbox center (1.22, -1.91, 0.83).</grounding> <reasoning>The closest reachable point is at (1.28, -1.91). The horizontal offset from the agent is (dx, dy) = (-0.47, -0.53). The world-frame bearing computed by atan2(dy, dx) is -131.6 degrees. Subtracting the agent yaw of -168.56 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is 36.96 degrees.</reasoning> <answer>36.96 degrees</answer>",
+    "reason": {
+      "angle": 36.96,
+      "target_xy": [
+        1.28,
+        -1.91
+      ],
+      "object_id": 2366,
+      "object_class": "telephone"
+    }
+  }
+]

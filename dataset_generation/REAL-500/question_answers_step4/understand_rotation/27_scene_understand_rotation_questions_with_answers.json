@@ -1,0 +1,80 @@
+[
+  {
+    "scene_id": "27_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        0.45,
+        -0.34,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 3.67,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (1.3, -0.29, 0.23).</grounding> <reasoning>The agent orientation is yaw 3.67 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"table\", located at (1.3, -0.29, 0.23).</reasoning> <answer>table</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.3,
+        -0.29,
+        0.23
+      ],
+      "object_id": 1029,
+      "object_class": "table",
+      "nearby_objects_count": 2
+    }
+  },
+  {
+    "scene_id": "27_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        0.45,
+        -0.34,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -63.29,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"cushion\", with bbox center (0.86, -1.15, 0.47).</grounding> <reasoning>The agent orientation is yaw -63.29 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"cushion\", located at (0.86, -1.15, 0.47).</reasoning> <answer>cushion</answer>",
+    "reason": {
+      "target_bbox_center": [
+        0.86,
+        -1.15,
+        0.47
+      ],
+      "object_id": 1024,
+      "object_class": "cushion",
+      "nearby_objects_count": 2
+    }
+  },
+  {
+    "scene_id": "27_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        0.45,
+        -0.54,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 16.71,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (1.3, -0.29, 0.23).</grounding> <reasoning>The agent orientation is yaw 16.71 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"table\", located at (1.3, -0.29, 0.23).</reasoning> <answer>table</answer>",
+    "reason": {
+      "target_bbox_center": [
+        1.3,
+        -0.29,
+        0.23
+      ],
+      "object_id": 1029,
+      "object_class": "table",
+      "nearby_objects_count": 2
+    }
+  }
+]

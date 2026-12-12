@@ -1,0 +1,59 @@
+[
+  {
+    "scene_id": "27_scene",
+    "question": "Would I be able to place an object with a diameter of 0.2 meters on the nearest shelf?",
+    "situation": {
+      "pos": [
+        1.05,
+        0.26,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 53.8,
+        "pitch": 3.75
+      }
+    },
+    "answer": "<grounding>The target is \"shelf\", with bbox center (1.75, 1.22, 1.34).</grounding> <reasoning>The object requires a diameter of 0.2 m for placement. Analyzing the top surface of the shelf, the optimal placement point is at (1.75, 1.22, 1.55), the largest available free space has a diameter of 0.32 m, which is sufficient for the required diameter of 0.2 m. </reasoning> <answer>Yes, the placement point closest to the object's center is (1.75, 1.22, 1.55), and the maximum allowable diameter for placement is 0.32 m.</answer>",
+    "reason": {
+      "can_place": true,
+      "required_diameter": 0.2,
+      "max_diameter": 0.3248329999999999,
+      "placement_point": [
+        1.753681,
+        1.2171055,
+        1.5494782881599192
+      ],
+      "target_bbox": {
+        "object_id": 1000,
+        "class": "shelf",
+        "bbox_center": [
+          1.7536812689400771,
+          1.2171054411395978,
+          1.344562467614691
+        ],
+        "bbox_length": [
+          1.123332244433159,
+          0.324833868347421,
+          0.4098316410904561
+        ],
+        "rotation_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  }
+]

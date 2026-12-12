@@ -1,0 +1,127 @@
+[
+  {
+    "scene_id": "25_scene",
+    "question": "What is the relative angle of door to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.45,
+        0.28,
+        0.01
+      ],
+      "rot": {
+        "yaw": 63.61,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (0.8, -0.14, 0.31).</grounding> <reasoning>The closest reachable point is at (0.63, -0.14). The horizontal offset from the agent is (dx, dy) = (0.18, -0.42). The world-frame bearing computed by atan2(dy, dx) is -66.92 degrees. Subtracting the agent yaw of 63.61 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is -130.53 degrees.</reasoning> <answer>-130.53 degrees</answer>",
+    "reason": {
+      "angle": -130.53,
+      "target_xy": [
+        0.63,
+        -0.14
+      ],
+      "object_id": 951,
+      "object_class": "door"
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the relative angle of cushion to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.05,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": -168.56,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"cushion\", with bbox center (1.7, 1.76, 0.67).</grounding> <reasoning>The closest reachable point is at (1.37, 1.4). The horizontal offset from the agent is (dx, dy) = (0.32, 0.92). The world-frame bearing computed by atan2(dy, dx) is 70.64 degrees. Subtracting the agent yaw of -168.56 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is -120.8 degrees.</reasoning> <answer>-120.8 degrees</answer>",
+    "reason": {
+      "angle": -120.8,
+      "target_xy": [
+        1.37,
+        1.4
+      ],
+      "object_id": 943,
+      "object_class": "cushion"
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the relative angle of shoes to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.85,
+        0.08,
+        0.01
+      ],
+      "rot": {
+        "yaw": -101.29,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"shoes\", with bbox center (3.34, 0.06, 0.07).</grounding> <reasoning>The closest reachable point is at (3.22, 0.07). The horizontal offset from the agent is (dx, dy) = (1.37, -0.01). The world-frame bearing computed by atan2(dy, dx) is -0.32 degrees. Subtracting the agent yaw of -101.29 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is 100.97 degrees.</reasoning> <answer>100.97 degrees</answer>",
+    "reason": {
+      "angle": 100.97,
+      "target_xy": [
+        3.22,
+        0.07
+      ],
+      "object_id": 935,
+      "object_class": "shoes"
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the relative angle of closet to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.65,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 22.05,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>The closest reachable point is at (0.65, 0.77). The horizontal offset from the agent is (dx, dy) = (0.0, 0.29). The world-frame bearing computed by atan2(dy, dx) is 88.42 degrees. Subtracting the agent yaw of 22.05 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is 66.37 degrees.</reasoning> <answer>66.37 degrees</answer>",
+    "reason": {
+      "angle": 66.37,
+      "target_xy": [
+        0.65,
+        0.77
+      ],
+      "object_id": 946,
+      "object_class": "closet"
+    }
+  },
+  {
+    "scene_id": "25_scene",
+    "question": "What is the relative angle of door to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.45,
+        0.28,
+        0.01
+      ],
+      "rot": {
+        "yaw": 32.14,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (0.8, -0.14, 0.31).</grounding> <reasoning>The closest reachable point is at (0.63, -0.14). The horizontal offset from the agent is (dx, dy) = (0.18, -0.42). The world-frame bearing computed by atan2(dy, dx) is -66.91 degrees. Subtracting the agent yaw of 32.14 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is -99.05 degrees.</reasoning> <answer>-99.05 degrees</answer>",
+    "reason": {
+      "angle": -99.05,
+      "target_xy": [
+        0.63,
+        -0.14
+      ],
+      "object_id": 951,
+      "object_class": "door"
+    }
+  }
+]

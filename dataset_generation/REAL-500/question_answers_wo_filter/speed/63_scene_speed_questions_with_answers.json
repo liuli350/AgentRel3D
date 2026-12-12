@@ -1,0 +1,167 @@
+[
+  {
+    "scene_id": "63_scene",
+    "question": "Can I currently reach the door in front of me within 1.86 seconds?",
+    "situation": {
+      "pos": [
+        0.64,
+        0.99,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -125.54,
+        "pitch": -17.81
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.51,
+      "diameter": 0.54,
+      "height": 1.76
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (-0.25, -0.26, 0.34).</grounding> <reasoning>The closest reachable point is at (0.37, 0.04). The horizontal offset from the agent is (dx, dy) = (-0.27, -0.95), so the Euclidean distance from the agent center to the target is 0.99 m. At a speed of 0.51 m/s, the required travel time is 1.94 s, compared with the limit of 1.86 s. so the agent can't reach the door within the time limit, and the distance is 0.99 m. </reasoning> <answer>No, and the required travel time is 1.94 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 0.99,
+      "target_xy": [
+        0.37,
+        0.04
+      ],
+      "time_limit": 1.86,
+      "required_time": 1.94,
+      "object_id": 2163,
+      "object_class": "door"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "Can I currently reach the wastebasket in front of me within 2.57 seconds?",
+    "situation": {
+      "pos": [
+        1.84,
+        1.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -116.78,
+        "pitch": -10.44
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.66,
+      "diameter": 0.34,
+      "height": 0.66
+    },
+    "answer": "<grounding>The target is \"wastebasket\", with bbox center (1.16, 0.05, 0.0).</grounding> <reasoning>The closest reachable point is at (1.18, 0.11). The horizontal offset from the agent is (dx, dy) = (-0.66, -1.28), so the Euclidean distance from the agent center to the target is 1.44 m. At a speed of 0.66 m/s, the required travel time is 2.18 s, compared with the limit of 2.57 s. so the agent can reach the wastebasket within the time limit, and the distance is 1.44 m. </reasoning> <answer>Yes, and the required travel time is 2.18 s.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 1.44,
+      "target_xy": [
+        1.18,
+        0.11
+      ],
+      "time_limit": 2.57,
+      "required_time": 2.18,
+      "object_id": 2169,
+      "object_class": "wastebasket"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "Can I currently reach the computer_screen in front of me within 1.29 seconds?",
+    "situation": {
+      "pos": [
+        1.64,
+        1.19,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -92.65,
+        "pitch": 3.06
+      }
+    },
+    "agent_profile": {
+      "velocity": 1.14,
+      "diameter": 0.58,
+      "height": 1.61
+    },
+    "answer": "<grounding>The target is \"computer_screen\", with bbox center (1.57, -0.31, 0.83).</grounding> <reasoning>The closest reachable point is at (1.68, -0.32). The horizontal offset from the agent is (dx, dy) = (0.04, -1.51), so the Euclidean distance from the agent center to the target is 1.51 m. At a speed of 1.14 m/s, the required travel time is 1.32 s, compared with the limit of 1.29 s. so the agent can't reach the computer_screen within the time limit, and the distance is 1.51 m. </reasoning> <answer>No, and the required travel time is 1.32 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.51,
+      "target_xy": [
+        1.68,
+        -0.32
+      ],
+      "time_limit": 1.29,
+      "required_time": 1.32,
+      "object_id": 2159,
+      "object_class": "computer_screen"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "Can I currently reach the shoes in front of me within 1.55 seconds?",
+    "situation": {
+      "pos": [
+        0.84,
+        1.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 9.17,
+        "pitch": -21.53
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.87,
+      "diameter": 0.45,
+      "height": 1.56
+    },
+    "answer": "<grounding>The target is \"shoes\", with bbox center (2.63, 1.68, 0.01).</grounding> <reasoning>The closest reachable point is at (2.36, 1.38). The horizontal offset from the agent is (dx, dy) = (1.52, -0.01), so the Euclidean distance from the agent center to the target is 1.52 m. At a speed of 0.87 m/s, the required travel time is 1.75 s, compared with the limit of 1.55 s. so the agent can't reach the shoes within the time limit, and the distance is 1.52 m. </reasoning> <answer>No, and the required travel time is 1.75 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.52,
+      "target_xy": [
+        2.36,
+        1.38
+      ],
+      "time_limit": 1.55,
+      "required_time": 1.75,
+      "object_id": 2135,
+      "object_class": "shoes"
+    }
+  },
+  {
+    "scene_id": "63_scene",
+    "question": "Can I currently reach the clothes_box in front of me within 3.36 seconds?",
+    "situation": {
+      "pos": [
+        2.84,
+        0.79,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 179.85,
+        "pitch": -13.66
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.86,
+      "diameter": 0.64,
+      "height": 1.42
+    },
+    "answer": "<grounding>The target is \"clothes_box\", with bbox center (-0.0, 0.8, -0.03).</grounding> <reasoning>The closest reachable point is at (0.26, 0.86). The horizontal offset from the agent is (dx, dy) = (-2.58, 0.07), so the Euclidean distance from the agent center to the target is 2.58 m. At a speed of 0.86 m/s, the required travel time is 3.0 s, compared with the limit of 3.36 s. so the agent can reach the clothes_box within the time limit, and the distance is 2.58 m. </reasoning> <answer>Yes, and the required travel time is 3.0 s.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 2.58,
+      "target_xy": [
+        0.26,
+        0.86
+      ],
+      "time_limit": 3.36,
+      "required_time": 3.0,
+      "object_id": 2160,
+      "object_class": "clothes_box"
+    }
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "scene_id": "3_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        1.8,
+        0.95,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 65.52,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (2.14, 1.38, 0.27).</grounding> <reasoning>Given the agent position at (1.8, 0.95, -0.01), the closest object is \"chair\", which is located at (2.14, 1.38, 0.27).</reasoning> <answer>chair</answer>",
+    "reason": {
+      "object_location": [
+        2.14,
+        1.38,
+        0.27
+      ],
+      "object_id": 76,
+      "object_class": "chair"
+    }
+  },
+  {
+    "scene_id": "3_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        0.2,
+        0.15,
+        -0.01
+      ],
+      "rot": {
+        "yaw": -47.08,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (1.06, 0.1, 0.3).</grounding> <reasoning>Given the agent position at (0.2, 0.15, -0.01), the closest object is \"chair\", which is located at (1.06, 0.1, 0.3).</reasoning> <answer>chair</answer>",
+    "reason": {
+      "object_location": [
+        1.06,
+        0.1,
+        0.3
+      ],
+      "object_id": 88,
+      "object_class": "chair"
+    }
+  },
+  {
+    "scene_id": "3_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        1.8,
+        0.95,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 10.09,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (2.14, 1.38, 0.27).</grounding> <reasoning>Given the agent position at (1.8, 0.95, -0.01), the closest object is \"chair\", which is located at (2.14, 1.38, 0.27).</reasoning> <answer>chair</answer>",
+    "reason": {
+      "object_location": [
+        2.14,
+        1.38,
+        0.27
+      ],
+      "object_id": 76,
+      "object_class": "chair"
+    }
+  }
+]

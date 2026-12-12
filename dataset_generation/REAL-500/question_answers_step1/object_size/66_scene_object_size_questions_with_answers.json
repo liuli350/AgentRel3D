@@ -1,0 +1,70 @@
+[
+  {
+    "scene_id": "66_scene",
+    "question": "What are the length and width of the pillow?",
+    "situation": {
+      "pos": [
+        2.2,
+        -0.67,
+        0.02
+      ],
+      "rot": {
+        "yaw": 30.67,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"pillow\", with bbox center (3.4, 0.04, 0.56).</grounding> <reasoning>The pillow is located at (3.4, 0.04, 0.56), with a length and width of 0.97 and 0.52.</reasoning> <answer>0.97 m × 0.52 m</answer>",
+    "reason": {
+      "length": 0.97,
+      "width": 0.52,
+      "question_type": "length_width",
+      "object_id": 2218,
+      "object_class": "pillow"
+    }
+  },
+  {
+    "scene_id": "66_scene",
+    "question": "What are the length and width of the table?",
+    "situation": {
+      "pos": [
+        2,
+        -1.07,
+        0.02
+      ],
+      "rot": {
+        "yaw": -53.96,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (2.79, -2.15, 0.6).</grounding> <reasoning>The table is located at (2.79, -2.15, 0.6), with a length and width of 2.06 and 0.72.</reasoning> <answer>2.06 m × 0.72 m</answer>",
+    "reason": {
+      "length": 2.06,
+      "width": 0.72,
+      "question_type": "length_width",
+      "object_id": 2216,
+      "object_class": "table"
+    }
+  },
+  {
+    "scene_id": "66_scene",
+    "question": "What is the height of the chair?",
+    "situation": {
+      "pos": [
+        2,
+        -1.07,
+        0.02
+      ],
+      "rot": {
+        "yaw": -30.89,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (2.8, -1.55, 0.46).</grounding> <reasoning>The chair is located at (2.8, -1.55, 0.46), with a height of 0.99.</reasoning> <answer>0.99 m</answer>",
+    "reason": {
+      "height": 0.99,
+      "question_type": "height",
+      "object_id": 2217,
+      "object_class": "chair"
+    }
+  }
+]

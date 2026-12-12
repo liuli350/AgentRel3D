@@ -1,0 +1,52 @@
+[
+  {
+    "scene_id": "11_scene",
+    "question": "What is the relative angle of picture to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.56,
+        -0.7,
+        0.01
+      ],
+      "rot": {
+        "yaw": 111.39,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"picture\", with bbox center (1.33, 0.57, 1.66).</grounding> <reasoning>The closest reachable point is at (1.04, 0.51). The horizontal offset from the agent is (dx, dy) = (0.48, 1.21). The world-frame bearing computed by atan2(dy, dx) is 68.05 degrees. Subtracting the agent yaw of 111.39 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is -43.34 degrees.</reasoning> <answer>-43.34 degrees</answer>",
+    "reason": {
+      "angle": -43.34,
+      "target_xy": [
+        1.04,
+        0.51
+      ],
+      "object_id": 362,
+      "object_class": "picture"
+    }
+  },
+  {
+    "scene_id": "11_scene",
+    "question": "What is the relative angle of microwave to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.76,
+        -1.5,
+        0.01
+      ],
+      "rot": {
+        "yaw": 93.17,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"microwave\", with bbox center (0.25, -1.5, 1.08).</grounding> <reasoning>The closest reachable point is at (0.39, -1.35). The horizontal offset from the agent is (dx, dy) = (-0.37, 0.15). The world-frame bearing computed by atan2(dy, dx) is 158.68 degrees. Subtracting the agent yaw of 93.17 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is 65.51 degrees.</reasoning> <answer>65.51 degrees</answer>",
+    "reason": {
+      "angle": 65.51,
+      "target_xy": [
+        0.39,
+        -1.35
+      ],
+      "object_id": 351,
+      "object_class": "microwave"
+    }
+  }
+]

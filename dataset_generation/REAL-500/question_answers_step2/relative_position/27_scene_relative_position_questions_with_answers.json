@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "27_scene",
+    "question": "What is the relative position of shelves to my forward view direction?",
+    "situation": {
+      "pos": [
+        2.05,
+        -0.54,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 83.64,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (2.6, -1.56, 0.05).</grounding> <reasoning>The closest reachable point is at (2.24, -1.45). The horizontal offset from the agent is (dx, dy) = (0.19, -0.91), so the Euclidean distance from the agent center to the target center is 0.93 m.</reasoning> <answer>0.93 m</answer>",
+    "reason": {
+      "distance": 0.93,
+      "target_xy": [
+        2.24,
+        -1.45
+      ],
+      "object_id": 1019,
+      "object_class": "shelves"
+    }
+  }
+]

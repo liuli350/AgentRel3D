@@ -1,0 +1,28 @@
+[
+  {
+    "scene_id": "71_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.15,
+        0.02,
+        0
+      ],
+      "rot": {
+        "yaw": 24.87,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"remote_control\", with bbox center (3.0, 0.41, 0.55).</grounding> <reasoning>The agent orientation is yaw 24.87 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"remote_control\", located at (3.0, 0.41, 0.55).</reasoning> <answer>remote_control</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3,
+        0.41,
+        0.55
+      ],
+      "object_id": 2377,
+      "object_class": "remote_control",
+      "nearby_objects_count": 1
+    }
+  }
+]

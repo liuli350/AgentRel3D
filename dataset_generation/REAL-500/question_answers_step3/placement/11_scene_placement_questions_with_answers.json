@@ -1,0 +1,59 @@
+[
+  {
+    "scene_id": "11_scene",
+    "question": "Would I be able to place an object with a diameter of 0.35 meters on the nearest stool?",
+    "situation": {
+      "pos": [
+        1.76,
+        -1.1,
+        0.01
+      ],
+      "rot": {
+        "yaw": 78.75,
+        "pitch": -0.58
+      }
+    },
+    "answer": "<grounding>The target is \"stool\", with bbox center (2.05, 0.36, 0.18).</grounding> <reasoning>The object requires a diameter of 0.35 m for placement. Analyzing the top surface of the stool, the optimal placement point is at (2.05, 0.36, 0.42), the largest available free space has a diameter of 0.47 m, which is sufficient for the required diameter of 0.35 m. </reasoning> <answer>Yes, the placement point closest to the object's center is (2.05, 0.36, 0.42), and the maximum allowable diameter for placement is 0.47 m.</answer>",
+    "reason": {
+      "can_place": true,
+      "required_diameter": 0.35,
+      "max_diameter": 0.47218799999999994,
+      "placement_point": [
+        2.0468254999999997,
+        0.362625,
+        0.4249999789451175
+      ],
+      "target_bbox": {
+        "object_id": 315,
+        "class": "stool",
+        "bbox_center": [
+          2.0468255205027055,
+          0.36262477884614197,
+          0.1787500206590631
+        ],
+        "bbox_length": [
+          0.4876748847687331,
+          0.47218756433998166,
+          0.4924999165721088
+        ],
+        "rotation_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  }
+]

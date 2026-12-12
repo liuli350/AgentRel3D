@@ -1,0 +1,25 @@
+[
+  {
+    "scene_id": "50_scene",
+    "question": "What are the length and width of the bed?",
+    "situation": {
+      "pos": [
+        2.2,
+        -0.87,
+        0.05
+      ],
+      "rot": {
+        "yaw": 16.14,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"bed\", with bbox center (3.53, -0.48, 0.37).</grounding> <reasoning>The bed is located at (3.53, -0.48, 0.37), with a length and width of 1.09 and 1.91.</reasoning> <answer>1.09 m × 1.91 m</answer>",
+    "reason": {
+      "length": 1.09,
+      "width": 1.91,
+      "question_type": "length_width",
+      "object_id": 1734,
+      "object_class": "bed"
+    }
+  }
+]

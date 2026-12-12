@@ -1,0 +1,68 @@
+[
+  {
+    "scene_id": "41_scene",
+    "question": "Can I currently reach the cabinet in front of me within 3.2 seconds?",
+    "situation": {
+      "pos": [
+        1.55,
+        0.02,
+        0.05
+      ],
+      "rot": {
+        "yaw": -56.13,
+        "pitch": -11.31
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.44,
+      "diameter": 0.41,
+      "height": 1.17
+    },
+    "answer": "<grounding>The target is \"cabinet\", with bbox center (2.7, -1.69, 0.22).</grounding> <reasoning>The closest reachable point is at (2.32, -1.42). The horizontal offset from the agent is (dx, dy) = (0.77, -1.44), so the Euclidean distance from the agent center to the target is 1.63 m. At a speed of 0.44 m/s, the required travel time is 3.7 s, compared with the limit of 3.2 s. so the agent can't reach the cabinet within the time limit, and the distance is 1.63 m. </reasoning> <answer>No, and the required travel time is 3.7 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.63,
+      "target_xy": [
+        2.32,
+        -1.42
+      ],
+      "time_limit": 3.2,
+      "required_time": 3.7,
+      "object_id": 1440,
+      "object_class": "cabinet"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "Can I currently reach the tv in front of me within 3.78 seconds?",
+    "situation": {
+      "pos": [
+        1.95,
+        0.22,
+        0.05
+      ],
+      "rot": {
+        "yaw": -47.79,
+        "pitch": 6.68
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.66,
+      "diameter": 0.34,
+      "height": 0.66
+    },
+    "answer": "<grounding>The target is \"tv\", with bbox center (3.62, -1.62, 0.67).</grounding> <reasoning>The closest reachable point is at (3.25, -1.45). The horizontal offset from the agent is (dx, dy) = (1.3, -1.67), so the Euclidean distance from the agent center to the target is 2.12 m. At a speed of 0.66 m/s, the required travel time is 3.21 s, compared with the limit of 3.78 s. so the agent can reach the tv within the time limit, and the distance is 2.12 m. </reasoning> <answer>Yes, and the required travel time is 3.21 s.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 2.12,
+      "target_xy": [
+        3.25,
+        -1.45
+      ],
+      "time_limit": 3.78,
+      "required_time": 3.21,
+      "object_id": 1442,
+      "object_class": "tv"
+    }
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "scene_id": "20_scene",
+    "question": "Can I currently reach the refrigerator in front of me within 3.82 seconds?",
+    "situation": {
+      "pos": [
+        0.68,
+        0.13,
+        0.03
+      ],
+      "rot": {
+        "yaw": -91.48,
+        "pitch": 0.81
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.62,
+      "diameter": 0.21,
+      "height": 1.5
+    },
+    "answer": "<grounding>The target is \"refrigerator\", with bbox center (0.62, -1.93, 0.81).</grounding> <reasoning>The closest reachable point is at (0.51, -1.62). The horizontal offset from the agent is (dx, dy) = (-0.17, -1.75), so the Euclidean distance from the agent center to the target is 1.76 m. At a speed of 0.62 m/s, the required travel time is 2.84 s, compared with the limit of 3.82 s. so the agent can reach the refrigerator within the time limit, and the distance is 1.76 m. </reasoning> <answer>Yes, and the required travel time is 2.84 s.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 1.76,
+      "target_xy": [
+        0.51,
+        -1.62
+      ],
+      "time_limit": 3.82,
+      "required_time": 2.84,
+      "object_id": 719,
+      "object_class": "refrigerator"
+    }
+  },
+  {
+    "scene_id": "20_scene",
+    "question": "Can I currently reach the stool in front of me within 1.16 seconds?",
+    "situation": {
+      "pos": [
+        0.68,
+        -1.07,
+        0.03
+      ],
+      "rot": {
+        "yaw": 91.78,
+        "pitch": -21.07
+      }
+    },
+    "agent_profile": {
+      "velocity": 1.02,
+      "diameter": 0.74,
+      "height": 1.49
+    },
+    "answer": "<grounding>The target is \"stool\", with bbox center (0.63, 0.47, 0.19).</grounding> <reasoning>The closest reachable point is at (0.54, 0.32). The horizontal offset from the agent is (dx, dy) = (-0.14, 1.39), so the Euclidean distance from the agent center to the target is 1.4 m. At a speed of 1.02 m/s, the required travel time is 1.37 s, compared with the limit of 1.16 s. so the agent can't reach the stool within the time limit, and the distance is 1.4 m. </reasoning> <answer>No, and the required travel time is 1.37 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.4,
+      "target_xy": [
+        0.54,
+        0.32
+      ],
+      "time_limit": 1.16,
+      "required_time": 1.37,
+      "object_id": 684,
+      "object_class": "stool"
+    }
+  }
+]

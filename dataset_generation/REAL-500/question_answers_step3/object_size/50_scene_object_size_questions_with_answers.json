@@ -1,0 +1,115 @@
+[
+  {
+    "scene_id": "50_scene",
+    "question": "What are the length and width of the wastebasket?",
+    "situation": {
+      "pos": [
+        2.2,
+        -1.47,
+        0.05
+      ],
+      "rot": {
+        "yaw": -99.3,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"wastebasket\", with bbox center (2.1, -2.09, 0.23).</grounding> <reasoning>The wastebasket is located at (2.1, -2.09, 0.23), with a length and width of 0.37 and 0.4.</reasoning> <answer>0.37 m × 0.4 m</answer>",
+    "reason": {
+      "length": 0.37,
+      "width": 0.4,
+      "question_type": "length_width",
+      "object_id": 1747,
+      "object_class": "wastebasket"
+    }
+  },
+  {
+    "scene_id": "50_scene",
+    "question": "What is the height of the bottle?",
+    "situation": {
+      "pos": [
+        2,
+        -1.07,
+        0.05
+      ],
+      "rot": {
+        "yaw": -89.07,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"bottle\", with bbox center (2.02, -2.09, 0.83).</grounding> <reasoning>The bottle is located at (2.02, -2.09, 0.83), with a height of 0.34.</reasoning> <answer>0.34 m</answer>",
+    "reason": {
+      "height": 0.34,
+      "question_type": "height",
+      "object_id": 1724,
+      "object_class": "bottle"
+    }
+  },
+  {
+    "scene_id": "50_scene",
+    "question": "What are the length and width of the table?",
+    "situation": {
+      "pos": [
+        2,
+        -1.07,
+        0.05
+      ],
+      "rot": {
+        "yaw": -54.63,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (2.8, -2.2, 0.69).</grounding> <reasoning>The table is located at (2.8, -2.2, 0.69), with a length and width of 2.06 and 0.72.</reasoning> <answer>2.06 m × 0.72 m</answer>",
+    "reason": {
+      "length": 2.06,
+      "width": 0.72,
+      "question_type": "length_width",
+      "object_id": 1731,
+      "object_class": "table"
+    }
+  },
+  {
+    "scene_id": "50_scene",
+    "question": "What is the height of the book?",
+    "situation": {
+      "pos": [
+        2,
+        -1.07,
+        0.05
+      ],
+      "rot": {
+        "yaw": -61.05,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"book\", with bbox center (2.55, -2.06, 0.71).</grounding> <reasoning>The book is located at (2.55, -2.06, 0.71), with a height of 0.11.</reasoning> <answer>0.11 m</answer>",
+    "reason": {
+      "height": 0.11,
+      "question_type": "height",
+      "object_id": 1726,
+      "object_class": "book"
+    }
+  },
+  {
+    "scene_id": "50_scene",
+    "question": "What are the length and width of the bed?",
+    "situation": {
+      "pos": [
+        2.2,
+        -0.87,
+        0.05
+      ],
+      "rot": {
+        "yaw": 16.14,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"bed\", with bbox center (3.53, -0.48, 0.37).</grounding> <reasoning>The bed is located at (3.53, -0.48, 0.37), with a length and width of 1.09 and 1.91.</reasoning> <answer>1.09 m × 1.91 m</answer>",
+    "reason": {
+      "length": 1.09,
+      "width": 1.91,
+      "question_type": "length_width",
+      "object_id": 1734,
+      "object_class": "bed"
+    }
+  }
+]

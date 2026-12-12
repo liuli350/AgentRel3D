@@ -1,0 +1,34 @@
+[
+  {
+    "scene_id": "27_scene",
+    "question": [
+      "Can I currently reach the tv in front of me?"
+    ],
+    "situation": {
+      "pos": [
+        1.25,
+        0.26,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 65.26,
+        "pitch": 4.4
+      }
+    },
+    "agent_profile": {
+      "height": 1.32,
+      "reach": 0.88
+    },
+    "answer": "<grounding>The target is \"tv\", with bbox center (1.73, 1.3, 0.67).</grounding> <reasoning>The closest reachable point is at (1.42, 1.19). The horizontal offset from the agent is (dx, dy) = (0.17, 0.93), so the Euclidean distance from the agent center to the target is 0.95 m. The agent reach distance is 0.88 m, so the agent can't reach the tv. </reasoning> <answer>No, and the distance is 0.95 m.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 0.95,
+      "target_xy": [
+        1.42,
+        1.19
+      ],
+      "object_id": 997,
+      "object_class": "tv"
+    }
+  }
+]

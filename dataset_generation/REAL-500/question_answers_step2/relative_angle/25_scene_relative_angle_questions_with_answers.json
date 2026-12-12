@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "25_scene",
+    "question": "What is the relative angle of shoes to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.85,
+        0.08,
+        0.01
+      ],
+      "rot": {
+        "yaw": -101.29,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"shoes\", with bbox center (3.34, 0.06, 0.07).</grounding> <reasoning>The closest reachable point is at (3.22, 0.07). The horizontal offset from the agent is (dx, dy) = (1.37, -0.01). The world-frame bearing computed by atan2(dy, dx) is -0.32 degrees. Subtracting the agent yaw of -101.29 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is 100.97 degrees.</reasoning> <answer>100.97 degrees</answer>",
+    "reason": {
+      "angle": 100.97,
+      "target_xy": [
+        3.22,
+        0.07
+      ],
+      "object_id": 935,
+      "object_class": "shoes"
+    }
+  }
+]

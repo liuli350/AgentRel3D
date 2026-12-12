@@ -1,0 +1,80 @@
+[
+  {
+    "scene_id": "40_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.35,
+        -0.38,
+        0.05
+      ],
+      "rot": {
+        "yaw": 73.7,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"remote_control\", with bbox center (2.59, 0.46, 0.57).</grounding> <reasoning>The agent orientation is yaw 73.7 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"remote_control\", located at (2.59, 0.46, 0.57).</reasoning> <answer>remote_control</answer>",
+    "reason": {
+      "target_bbox_center": [
+        2.59,
+        0.46,
+        0.57
+      ],
+      "object_id": 1418,
+      "object_class": "remote_control",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "40_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.55,
+        -0.38,
+        0.05
+      ],
+      "rot": {
+        "yaw": 86.94,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"remote_control\", with bbox center (2.59, 0.46, 0.57).</grounding> <reasoning>The agent orientation is yaw 86.94 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"remote_control\", located at (2.59, 0.46, 0.57).</reasoning> <answer>remote_control</answer>",
+    "reason": {
+      "target_bbox_center": [
+        2.59,
+        0.46,
+        0.57
+      ],
+      "object_id": 1418,
+      "object_class": "remote_control",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "40_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        2.95,
+        -0.78,
+        0.05
+      ],
+      "rot": {
+        "yaw": -108.23,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"cabinet\", with bbox center (2.65, -1.69, 0.22).</grounding> <reasoning>The agent orientation is yaw -108.23 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"cabinet\", located at (2.65, -1.69, 0.22).</reasoning> <answer>cabinet</answer>",
+    "reason": {
+      "target_bbox_center": [
+        2.65,
+        -1.69,
+        0.22
+      ],
+      "object_id": 1408,
+      "object_class": "cabinet",
+      "nearby_objects_count": 1
+    }
+  }
+]

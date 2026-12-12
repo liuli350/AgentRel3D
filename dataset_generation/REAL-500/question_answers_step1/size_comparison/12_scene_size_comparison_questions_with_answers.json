@@ -1,0 +1,94 @@
+[
+  {
+    "scene_id": "12_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        2.42,
+        -0.01,
+        0.01
+      ],
+      "rot": {
+        "yaw": 21.35,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (3.12, 0.49, 0.51).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the couch at (3.12, 0.49, 0.51), with a height of 0.9 m.</reasoning> <answer>The couch, with a height of 0.9 m.</answer>",
+    "reason": {
+      "height": 0.9,
+      "question_type": "highest",
+      "object_id": 375,
+      "object_class": "couch",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        1.42,
+        -1.81,
+        0.01
+      ],
+      "rot": {
+        "yaw": 223.05,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (1.24, -2.24, 0.75).</grounding> <reasoning>Within 1 meter, there are 3 objects. The tallest object is the chair at (1.24, -2.24, 0.75), with a height of 0.66 m.</reasoning> <answer>The chair, with a height of 0.66 m.</answer>",
+    "reason": {
+      "height": 0.66,
+      "question_type": "highest",
+      "object_id": 395,
+      "object_class": "chair",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        2.42,
+        0.39,
+        0.01
+      ],
+      "rot": {
+        "yaw": 63.56,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"cabinet\", with bbox center (2.21, 1.05, 0.54).</grounding> <reasoning>Within 1 meter, there are 5 objects. The tallest object is the cabinet at (2.21, 1.05, 0.54), with a height of 2.04 m.</reasoning> <answer>The cabinet, with a height of 2.04 m.</answer>",
+    "reason": {
+      "height": 2.04,
+      "question_type": "highest",
+      "object_id": 425,
+      "object_class": "cabinet",
+      "objects_count": 5
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        -0.38,
+        -1.81,
+        0.01
+      ],
+      "rot": {
+        "yaw": 90.17,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"lamp\", with bbox center (-0.47, -1.08, 0.55).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the lamp at (-0.47, -1.08, 0.55), with a height of 0.69 m.</reasoning> <answer>The lamp, with a height of 0.69 m.</answer>",
+    "reason": {
+      "height": 0.69,
+      "question_type": "highest",
+      "object_id": 413,
+      "object_class": "lamp",
+      "objects_count": 2
+    }
+  }
+]

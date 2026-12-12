@@ -1,0 +1,240 @@
+[
+  {
+    "scene_id": "23_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        0.29,
+        1.23,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 208.62,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"mirror\", with bbox center (-0.09, 1.38, 0.46).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the mirror at (-0.09, 1.38, 0.46), with dimensions 0.2 × 1.09 and base area of 0.22 square meters.</reasoning> <answer>The mirror, with dimensions 0.2 × 1.09 meters and a base area of 0.22 square meters.</answer>",
+    "reason": {
+      "length": 0.2,
+      "width": 1.09,
+      "base_area": 0.22,
+      "question_type": "largest_base_area",
+      "object_id": 885,
+      "object_class": "mirror",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "23_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.29,
+        1.23,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 88.3,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"mirror\", with bbox center (-0.09, 1.38, 0.46).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the mirror at (-0.09, 1.38, 0.46), with a height of 1.97 m.</reasoning> <answer>The mirror, with a height of 1.97 m.</answer>",
+    "reason": {
+      "height": 1.97,
+      "question_type": "highest",
+      "object_id": 885,
+      "object_class": "mirror",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "23_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        -0.51,
+        1.63,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 46.21,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"mirror\", with bbox center (-0.09, 1.38, 0.46).</grounding> <reasoning>Within 1 meter, there are 3 objects. The tallest object is the mirror at (-0.09, 1.38, 0.46), with a height of 1.97 m.</reasoning> <answer>The mirror, with a height of 1.97 m.</answer>",
+    "reason": {
+      "height": 1.97,
+      "question_type": "highest",
+      "object_id": 885,
+      "object_class": "mirror",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "23_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        0.29,
+        0.43,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 99.76,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"night_table\", with bbox center (0.61, -0.2, 0.28).</grounding> <reasoning>Within 1 meter, there are 3 objects. The object with the largest base area is the night_table at (0.61, -0.2, 0.28), with dimensions 0.54 × 0.36 and base area of 0.19 square meters.</reasoning> <answer>The night_table, with dimensions 0.54 × 0.36 meters and a base area of 0.19 square meters.</answer>",
+    "reason": {
+      "length": 0.54,
+      "width": 0.36,
+      "base_area": 0.19,
+      "question_type": "largest_base_area",
+      "object_id": 882,
+      "object_class": "night_table",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "23_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.69,
+        1.43,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 189.9,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"mirror\", with bbox center (-0.09, 1.38, 0.46).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the mirror at (-0.09, 1.38, 0.46), with a height of 1.97 m.</reasoning> <answer>The mirror, with a height of 1.97 m.</answer>",
+    "reason": {
+      "height": 1.97,
+      "question_type": "highest",
+      "object_id": 885,
+      "object_class": "mirror",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "23_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.09,
+        0.03,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 21.35,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"clothes\", with bbox center (-0.55, -0.06, 0.55).</grounding> <reasoning>Within 1 meter, there are 5 objects. The tallest object is the clothes at (-0.55, -0.06, 0.55), with a height of 1.21 m.</reasoning> <answer>The clothes, with a height of 1.21 m.</answer>",
+    "reason": {
+      "height": 1.21,
+      "question_type": "highest",
+      "object_id": 884,
+      "object_class": "clothes",
+      "objects_count": 5
+    }
+  },
+  {
+    "scene_id": "23_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        3.69,
+        2.03,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 223.05,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (2.83, 1.92, 0.48).</grounding> <reasoning>Within 1 meter, there are 3 objects. The tallest object is the couch at (2.83, 1.92, 0.48), with a height of 0.96 m.</reasoning> <answer>The couch, with a height of 0.96 m.</answer>",
+    "reason": {
+      "height": 0.96,
+      "question_type": "highest",
+      "object_id": 870,
+      "object_class": "couch",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "23_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        0.49,
+        1.43,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 305.96,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"mirror\", with bbox center (-0.09, 1.38, 0.46).</grounding> <reasoning>Within 1 meter, there are 3 objects. The object with the largest base area is the mirror at (-0.09, 1.38, 0.46), with dimensions 0.2 × 1.09 and base area of 0.22 square meters.</reasoning> <answer>The mirror, with dimensions 0.2 × 1.09 meters and a base area of 0.22 square meters.</answer>",
+    "reason": {
+      "length": 0.2,
+      "width": 1.09,
+      "base_area": 0.22,
+      "question_type": "largest_base_area",
+      "object_id": 885,
+      "object_class": "mirror",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "23_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.49,
+        0.23,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 63.56,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"night_table\", with bbox center (0.61, -0.2, 0.28).</grounding> <reasoning>Within 1 meter, there are 4 objects. The tallest object is the night_table at (0.61, -0.2, 0.28), with a height of 0.55 m.</reasoning> <answer>The night_table, with a height of 0.55 m.</answer>",
+    "reason": {
+      "height": 0.55,
+      "question_type": "highest",
+      "object_id": 882,
+      "object_class": "night_table",
+      "objects_count": 4
+    }
+  },
+  {
+    "scene_id": "23_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        0.69,
+        0.43,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 40.9,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"night_table\", with bbox center (0.61, -0.2, 0.28).</grounding> <reasoning>Within 1 meter, there are 3 objects. The object with the largest base area is the night_table at (0.61, -0.2, 0.28), with dimensions 0.54 × 0.36 and base area of 0.19 square meters.</reasoning> <answer>The night_table, with dimensions 0.54 × 0.36 meters and a base area of 0.19 square meters.</answer>",
+    "reason": {
+      "length": 0.54,
+      "width": 0.36,
+      "base_area": 0.19,
+      "question_type": "largest_base_area",
+      "object_id": 882,
+      "object_class": "night_table",
+      "objects_count": 3
+    }
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "scene_id": "62_scene",
+    "question": "What is the relative position of pillow to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.84,
+        1.59,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -24.26,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"pillow\", with bbox center (-0.0, 2.3, 0.42).</grounding> <reasoning>The closest reachable point is at (0.18, 1.87). The horizontal offset from the agent is (dx, dy) = (-0.66, 0.28), so the Euclidean distance from the agent center to the target center is 0.72 m.</reasoning> <answer>0.72 m</answer>",
+    "reason": {
+      "distance": 0.72,
+      "target_xy": [
+        0.18,
+        1.87
+      ],
+      "object_id": 2106,
+      "object_class": "pillow"
+    }
+  },
+  {
+    "scene_id": "62_scene",
+    "question": "What is the relative position of computer_screen to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.24,
+        0.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -135,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"computer_screen\", with bbox center (1.58, -0.28, 0.83).</grounding> <reasoning>The closest reachable point is at (1.25, -0.27). The horizontal offset from the agent is (dx, dy) = (1.01, -0.66), so the Euclidean distance from the agent center to the target center is 1.21 m.</reasoning> <answer>1.21 m</answer>",
+    "reason": {
+      "distance": 1.21,
+      "target_xy": [
+        1.25,
+        -0.27
+      ],
+      "object_id": 2118,
+      "object_class": "computer_screen"
+    }
+  }
+]

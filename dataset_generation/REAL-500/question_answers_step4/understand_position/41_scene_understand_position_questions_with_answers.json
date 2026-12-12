@@ -1,0 +1,77 @@
+[
+  {
+    "scene_id": "41_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        1.15,
+        -0.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": 42.41,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (0.81, -0.93, 0.29).</grounding> <reasoning>Given the agent position at (1.15, -0.18, 0.05), the closest object is \"couch\", which is located at (0.81, -0.93, 0.29).</reasoning> <answer>couch</answer>",
+    "reason": {
+      "object_location": [
+        0.81,
+        -0.93,
+        0.29
+      ],
+      "object_id": 1436,
+      "object_class": "couch"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        1.95,
+        -0.38,
+        0.05
+      ],
+      "rot": {
+        "yaw": 10.09,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (0.81, -0.93, 0.29).</grounding> <reasoning>Given the agent position at (1.95, -0.38, 0.05), the closest object is \"couch\", which is located at (0.81, -0.93, 0.29).</reasoning> <answer>couch</answer>",
+    "reason": {
+      "object_location": [
+        0.81,
+        -0.93,
+        0.29
+      ],
+      "object_id": 1436,
+      "object_class": "couch"
+    }
+  },
+  {
+    "scene_id": "41_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        1.35,
+        -0.18,
+        0.05
+      ],
+      "rot": {
+        "yaw": 5.41,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (0.81, -0.93, 0.29).</grounding> <reasoning>Given the agent position at (1.35, -0.18, 0.05), the closest object is \"couch\", which is located at (0.81, -0.93, 0.29).</reasoning> <answer>couch</answer>",
+    "reason": {
+      "object_location": [
+        0.81,
+        -0.93,
+        0.29
+      ],
+      "object_id": 1436,
+      "object_class": "couch"
+    }
+  }
+]

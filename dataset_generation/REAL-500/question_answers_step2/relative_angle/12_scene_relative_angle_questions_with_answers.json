@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "12_scene",
+    "question": "What is the relative angle of lamp to my forward view direction?",
+    "situation": {
+      "pos": [
+        -0.38,
+        -2.21,
+        0.01
+      ],
+      "rot": {
+        "yaw": 71.33,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"lamp\", with bbox center (-0.47, -1.08, 0.55).</grounding> <reasoning>The closest reachable point is at (-0.48, -1.31). The horizontal offset from the agent is (dx, dy) = (-0.1, 0.9). The world-frame bearing computed by atan2(dy, dx) is 96.82 degrees. Subtracting the agent yaw of 71.33 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is 25.49 degrees.</reasoning> <answer>25.49 degrees</answer>",
+    "reason": {
+      "angle": 25.49,
+      "target_xy": [
+        -0.48,
+        -1.31
+      ],
+      "object_id": 413,
+      "object_class": "lamp"
+    }
+  }
+]

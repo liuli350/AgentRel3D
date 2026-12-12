@@ -1,0 +1,27 @@
+[
+  {
+    "scene_id": "12_scene",
+    "question": "What is the relative position of lamp to my forward view direction?",
+    "situation": {
+      "pos": [
+        -0.38,
+        -2.21,
+        0.01
+      ],
+      "rot": {
+        "yaw": -136.87,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"lamp\", with bbox center (-0.47, -1.08, 0.55).</grounding> <reasoning>The closest reachable point is at (-0.48, -1.31). The horizontal offset from the agent is (dx, dy) = (-0.1, 0.9), so the Euclidean distance from the agent center to the target center is 0.91 m.</reasoning> <answer>0.91 m</answer>",
+    "reason": {
+      "distance": 0.91,
+      "target_xy": [
+        -0.48,
+        -1.31
+      ],
+      "object_id": 413,
+      "object_class": "lamp"
+    }
+  }
+]

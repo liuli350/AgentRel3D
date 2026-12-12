@@ -1,0 +1,248 @@
+[
+  {
+    "scene_id": "57_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        1.15,
+        0.02,
+        0.0
+      ],
+      "rot": {
+        "yaw": 208.62,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (1.17, 0.6, 0.19).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the chair at (1.17, 0.6, 0.19), with dimensions 0.73 × 0.74 and base area of 0.54 square meters.</reasoning> <answer>The chair, with dimensions 0.73 × 0.74 meters and a base area of 0.54 square meters.</answer>",
+    "reason": {
+      "length": 0.73,
+      "width": 0.74,
+      "base_area": 0.54,
+      "question_type": "largest_base_area",
+      "object_id": 1931,
+      "object_class": "chair",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "57_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.75,
+        -0.18,
+        0.0
+      ],
+      "rot": {
+        "yaw": 88.3,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"doorframe\", with bbox center (0.13, 0.02, 0.28).</grounding> <reasoning>Within 1 meter, there are 3 objects. The tallest object is the doorframe at (0.13, 0.02, 0.28), with a height of 1.92 m.</reasoning> <answer>The doorframe, with a height of 1.92 m.</answer>",
+    "reason": {
+      "height": 1.92,
+      "question_type": "highest",
+      "object_id": 1934,
+      "object_class": "doorframe",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "57_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        1.55,
+        0.02,
+        0.0
+      ],
+      "rot": {
+        "yaw": 99.76,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (1.17, 0.6, 0.19).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the chair at (1.17, 0.6, 0.19), with dimensions 0.73 × 0.74 and base area of 0.54 square meters.</reasoning> <answer>The chair, with dimensions 0.73 × 0.74 meters and a base area of 0.54 square meters.</answer>",
+    "reason": {
+      "length": 0.73,
+      "width": 0.74,
+      "base_area": 0.54,
+      "question_type": "largest_base_area",
+      "object_id": 1931,
+      "object_class": "chair",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "57_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        3.15,
+        -0.98,
+        0.0
+      ],
+      "rot": {
+        "yaw": 294.79,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"tv_set\", with bbox center (3.58, -1.72, 0.23).</grounding> <reasoning>Within 1 meter, there are 4 objects. The object with the largest base area is the tv_set at (3.58, -1.72, 0.23), with dimensions 1.04 × 0.79 and base area of 0.82 square meters.</reasoning> <answer>The tv_set, with dimensions 1.04 × 0.79 meters and a base area of 0.82 square meters.</answer>",
+    "reason": {
+      "length": 1.04,
+      "width": 0.79,
+      "base_area": 0.82,
+      "question_type": "largest_base_area",
+      "object_id": 1920,
+      "object_class": "tv_set",
+      "objects_count": 4
+    }
+  },
+  {
+    "scene_id": "57_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        0.95,
+        0.02,
+        0.0
+      ],
+      "rot": {
+        "yaw": 305.96,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (1.17, 0.6, 0.19).</grounding> <reasoning>Within 1 meter, there are 3 objects. The object with the largest base area is the chair at (1.17, 0.6, 0.19), with dimensions 0.73 × 0.74 and base area of 0.54 square meters.</reasoning> <answer>The chair, with dimensions 0.73 × 0.74 meters and a base area of 0.54 square meters.</answer>",
+    "reason": {
+      "length": 0.73,
+      "width": 0.74,
+      "base_area": 0.54,
+      "question_type": "largest_base_area",
+      "object_id": 1931,
+      "object_class": "chair",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "57_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        0.95,
+        0.02,
+        0.0
+      ],
+      "rot": {
+        "yaw": 40.9,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (1.17, 0.6, 0.19).</grounding> <reasoning>Within 1 meter, there are 3 objects. The object with the largest base area is the chair at (1.17, 0.6, 0.19), with dimensions 0.73 × 0.74 and base area of 0.54 square meters.</reasoning> <answer>The chair, with dimensions 0.73 × 0.74 meters and a base area of 0.54 square meters.</answer>",
+    "reason": {
+      "length": 0.73,
+      "width": 0.74,
+      "base_area": 0.54,
+      "question_type": "largest_base_area",
+      "object_id": 1931,
+      "object_class": "chair",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "57_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        1.95,
+        0.42,
+        0.0
+      ],
+      "rot": {
+        "yaw": 52.13,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (1.17, 0.6, 0.19).</grounding> <reasoning>Within 1 meter, there are 3 objects. The object with the largest base area is the chair at (1.17, 0.6, 0.19), with dimensions 0.73 × 0.74 and base area of 0.54 square meters.</reasoning> <answer>The chair, with dimensions 0.73 × 0.74 meters and a base area of 0.54 square meters.</answer>",
+    "reason": {
+      "length": 0.73,
+      "width": 0.74,
+      "base_area": 0.54,
+      "question_type": "largest_base_area",
+      "object_id": 1931,
+      "object_class": "chair",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "57_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        0.55,
+        -0.18,
+        0.0
+      ],
+      "rot": {
+        "yaw": 146.66,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"doorframe\", with bbox center (0.13, 0.02, 0.28).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the doorframe at (0.13, 0.02, 0.28), with a height of 1.92 m.</reasoning> <answer>The doorframe, with a height of 1.92 m.</answer>",
+    "reason": {
+      "height": 1.92,
+      "question_type": "highest",
+      "object_id": 1934,
+      "object_class": "doorframe",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "57_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        1.35,
+        -0.18,
+        0.0
+      ],
+      "rot": {
+        "yaw": 263.14,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (0.81, -0.93, 0.29).</grounding> <reasoning>Within 1 meter, there are 3 objects. The object with the largest base area is the couch at (0.81, -0.93, 0.29), with dimensions 1.16 × 1.04 and base area of 1.21 square meters.</reasoning> <answer>The couch, with dimensions 1.16 × 1.04 meters and a base area of 1.21 square meters.</answer>",
+    "reason": {
+      "length": 1.16,
+      "width": 1.04,
+      "base_area": 1.21,
+      "question_type": "largest_base_area",
+      "object_id": 1915,
+      "object_class": "couch",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "57_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        1.75,
+        -1.58,
+        0.0
+      ],
+      "rot": {
+        "yaw": 58.54,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (0.86, -1.85, 0.15).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the table at (0.86, -1.85, 0.15), with dimensions 1.45 × 0.73 and base area of 1.06 square meters.</reasoning> <answer>The table, with dimensions 1.45 × 0.73 meters and a base area of 1.06 square meters.</answer>",
+    "reason": {
+      "length": 1.45,
+      "width": 0.73,
+      "base_area": 1.06,
+      "question_type": "largest_base_area",
+      "object_id": 1917,
+      "object_class": "table",
+      "objects_count": 2
+    }
+  }
+]

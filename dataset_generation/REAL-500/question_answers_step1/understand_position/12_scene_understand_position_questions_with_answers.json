@@ -1,0 +1,52 @@
+[
+  {
+    "scene_id": "12_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        2.42,
+        -0.21,
+        0.01
+      ],
+      "rot": {
+        "yaw": 42.41,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (3.12, 0.49, 0.51).</grounding> <reasoning>Given the agent position at (2.42, -0.21, 0.01), the closest object is \"couch\", which is located at (3.12, 0.49, 0.51).</reasoning> <answer>couch</answer>",
+    "reason": {
+      "object_location": [
+        3.12,
+        0.49,
+        0.51
+      ],
+      "object_id": 375,
+      "object_class": "couch"
+    }
+  },
+  {
+    "scene_id": "12_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        -0.18,
+        -1.81,
+        0.01
+      ],
+      "rot": {
+        "yaw": 47.17,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (0.8, -0.86, 0.49).</grounding> <reasoning>Given the agent position at (-0.18, -1.81, 0.01), the closest object is \"couch\", which is located at (0.8, -0.86, 0.49).</reasoning> <answer>couch</answer>",
+    "reason": {
+      "object_location": [
+        0.8,
+        -0.86,
+        0.49
+      ],
+      "object_id": 371,
+      "object_class": "couch"
+    }
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "scene_id": "11_scene",
+    "question": "What is the height of the fruit_shelves?",
+    "situation": {
+      "pos": [
+        1.56,
+        -0.9,
+        0.01
+      ],
+      "rot": {
+        "yaw": 25.88,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"fruit_shelves\", with bbox center (2.86, -0.26, 0.1).</grounding> <reasoning>The fruit_shelves is located at (2.86, -0.26, 0.1), with a height of 0.78.</reasoning> <answer>0.78 m</answer>",
+    "reason": {
+      "height": 0.78,
+      "question_type": "height",
+      "object_id": 314,
+      "object_class": "fruit_shelves"
+    }
+  },
+  {
+    "scene_id": "11_scene",
+    "question": "What is the height of the curtain?",
+    "situation": {
+      "pos": [
+        1.96,
+        -0.7,
+        0.01
+      ],
+      "rot": {
+        "yaw": 29.49,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"curtain\", with bbox center (3.2, 0.01, 1.09).</grounding> <reasoning>The curtain is located at (3.2, 0.01, 1.09), with a height of 2.62.</reasoning> <answer>2.62 m</answer>",
+    "reason": {
+      "height": 2.62,
+      "question_type": "height",
+      "object_id": 312,
+      "object_class": "curtain"
+    }
+  },
+  {
+    "scene_id": "11_scene",
+    "question": "What is the height of the pot?",
+    "situation": {
+      "pos": [
+        0.76,
+        -1.5,
+        0.01
+      ],
+      "rot": {
+        "yaw": -40.98,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"pot\", with bbox center (1.58, -2.21, 0.91).</grounding> <reasoning>The pot is located at (1.58, -2.21, 0.91), with a height of 0.16.</reasoning> <answer>0.16 m</answer>",
+    "reason": {
+      "height": 0.16,
+      "question_type": "height",
+      "object_id": 337,
+      "object_class": "pot"
+    }
+  }
+]

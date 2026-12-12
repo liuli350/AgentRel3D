@@ -1,0 +1,92 @@
+[
+  {
+    "scene_id": "47_scene",
+    "question": "What is the height of the pc?",
+    "situation": {
+      "pos": [
+        0.64,
+        0.59,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -58.98,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"pc\", with bbox center (1.1, -0.17, 0.76).</grounding> <reasoning>The pc is located at (1.1, -0.17, 0.76), with a height of 0.27.</reasoning> <answer>0.27 m</answer>",
+    "reason": {
+      "height": 0.27,
+      "question_type": "height",
+      "object_id": 1631,
+      "object_class": "pc"
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "What is the height of the pillow?",
+    "situation": {
+      "pos": [
+        0.44,
+        1.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 106.17,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"pillow\", with bbox center (0.17, 2.33, 0.44).</grounding> <reasoning>The pillow is located at (0.17, 2.33, 0.44), with a height of 0.2.</reasoning> <answer>0.2 m</answer>",
+    "reason": {
+      "height": 0.2,
+      "question_type": "height",
+      "object_id": 1624,
+      "object_class": "pillow"
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "What are the length and width of the clock_alarm?",
+    "situation": {
+      "pos": [
+        0.64,
+        0.79,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 136.5,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"clock_alarm\", with bbox center (-0.02, 1.43, 0.58).</grounding> <reasoning>The clock_alarm is located at (-0.02, 1.43, 0.58), with a length and width of 0.18 and 0.2.</reasoning> <answer>0.18 m × 0.2 m</answer>",
+    "reason": {
+      "length": 0.18,
+      "width": 0.2,
+      "question_type": "length_width",
+      "object_id": 1622,
+      "object_class": "clock_alarm"
+    }
+  },
+  {
+    "scene_id": "47_scene",
+    "question": "What are the length and width of the closet?",
+    "situation": {
+      "pos": [
+        1.84,
+        1.59,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 61.36,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (2.53, 2.85, 0.1).</grounding> <reasoning>The closet is located at (2.53, 2.85, 0.1), with a length and width of 1.14 and 0.61.</reasoning> <answer>1.14 m × 0.61 m</answer>",
+    "reason": {
+      "length": 1.14,
+      "width": 0.61,
+      "question_type": "length_width",
+      "object_id": 1614,
+      "object_class": "closet"
+    }
+  }
+]

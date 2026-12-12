@@ -1,0 +1,69 @@
+[
+  {
+    "scene_id": "23_scene",
+    "question": "What are the length and width of the headboard?",
+    "situation": {
+      "pos": [
+        0.49,
+        0.23,
+        -0.02
+      ],
+      "rot": {
+        "yaw": -25.11,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"headboard\", with bbox center (1.72, -0.34, 0.66).</grounding> <reasoning>The headboard is located at (1.72, -0.34, 0.66), with a length and width of 1.64 and 0.1.</reasoning> <answer>1.64 m × 0.1 m</answer>",
+    "reason": {
+      "length": 1.64,
+      "width": 0.1,
+      "question_type": "length_width",
+      "object_id": 867,
+      "object_class": "headboard"
+    }
+  },
+  {
+    "scene_id": "23_scene",
+    "question": "What is the height of the curtain?",
+    "situation": {
+      "pos": [
+        0.29,
+        1.23,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 43.92,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"curtain\", with bbox center (1.35, 2.25, 0.98).</grounding> <reasoning>The curtain is located at (1.35, 2.25, 0.98), with a height of 2.17.</reasoning> <answer>2.17 m</answer>",
+    "reason": {
+      "height": 2.17,
+      "question_type": "height",
+      "object_id": 871,
+      "object_class": "curtain"
+    }
+  },
+  {
+    "scene_id": "23_scene",
+    "question": "What is the height of the plant?",
+    "situation": {
+      "pos": [
+        0.29,
+        0.63,
+        -0.02
+      ],
+      "rot": {
+        "yaw": 93.76,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"plant\", with bbox center (0.2, 2.09, 1.15).</grounding> <reasoning>The plant is located at (0.2, 2.09, 1.15), with a height of 0.59.</reasoning> <answer>0.59 m</answer>",
+    "reason": {
+      "height": 0.59,
+      "question_type": "height",
+      "object_id": 859,
+      "object_class": "plant"
+    }
+  }
+]

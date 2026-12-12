@@ -1,0 +1,46 @@
+[
+  {
+    "scene_id": "4_scene",
+    "question": "What is the height of the shelves?",
+    "situation": {
+      "pos": [
+        1.12,
+        -0.31,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 39.32,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (2.23, 0.6, 1.31).</grounding> <reasoning>The shelves is located at (2.23, 0.6, 1.31), with a height of 1.22.</reasoning> <answer>1.22 m</answer>",
+    "reason": {
+      "height": 1.22,
+      "question_type": "height",
+      "object_id": 124,
+      "object_class": "shelves"
+    }
+  },
+  {
+    "scene_id": "4_scene",
+    "question": "What is the height of the pillow?",
+    "situation": {
+      "pos": [
+        1.52,
+        -0.31,
+        -0.01
+      ],
+      "rot": {
+        "yaw": -40.74,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"pillow\", with bbox center (2.58, -1.22, 0.61).</grounding> <reasoning>The pillow is located at (2.58, -1.22, 0.61), with a height of 0.16.</reasoning> <answer>0.16 m</answer>",
+    "reason": {
+      "height": 0.16,
+      "question_type": "height",
+      "object_id": 111,
+      "object_class": "pillow"
+    }
+  }
+]

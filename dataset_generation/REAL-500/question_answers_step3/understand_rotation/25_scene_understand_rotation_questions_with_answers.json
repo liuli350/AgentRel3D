@@ -1,0 +1,28 @@
+[
+  {
+    "scene_id": "25_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        0.85,
+        0.48,
+        0.01
+      ],
+      "rot": {
+        "yaw": 107.59,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>The agent orientation is yaw 107.59 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"closet\", located at (0.57, 1.36, 0.13).</reasoning> <answer>closet</answer>",
+    "reason": {
+      "target_bbox_center": [
+        0.57,
+        1.36,
+        0.13
+      ],
+      "object_id": 946,
+      "object_class": "closet",
+      "nearby_objects_count": 2
+    }
+  }
+]

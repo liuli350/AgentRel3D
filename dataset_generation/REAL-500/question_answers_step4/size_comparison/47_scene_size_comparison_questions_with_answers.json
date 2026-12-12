@@ -1,0 +1,25 @@
+[
+  {
+    "scene_id": "47_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        2.84,
+        0.59,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 46.21,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"shelves\", with bbox center (3.45, 0.16, 0.05).</grounding> <reasoning>Within 1 meter, there are 4 objects. The tallest object is the shelves at (3.45, 0.16, 0.05), with a height of 2.09 m.</reasoning> <answer>The shelves, with a height of 2.09 m.</answer>",
+    "reason": {
+      "height": 2.09,
+      "question_type": "highest",
+      "object_id": 1629,
+      "object_class": "shelves",
+      "objects_count": 4
+    }
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "scene_id": "3_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        3.4,
+        -0.65,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 274.32,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (2.61, -0.63, 0.49).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the couch at (2.61, -0.63, 0.49), with a height of 0.97 m.</reasoning> <answer>The couch, with a height of 0.97 m.</answer>",
+    "reason": {
+      "height": 0.97,
+      "question_type": "highest",
+      "object_id": 92,
+      "object_class": "couch",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "3_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        0.6,
+        0.75,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 294.79,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (0.24, 1.38, 0.24).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the chair at (0.24, 1.38, 0.24), with dimensions 0.5 × 0.5 and base area of 0.25 square meters.</reasoning> <answer>The chair, with dimensions 0.5 × 0.5 meters and a base area of 0.25 square meters.</answer>",
+    "reason": {
+      "length": 0.5,
+      "width": 0.5,
+      "base_area": 0.25,
+      "question_type": "largest_base_area",
+      "object_id": 75,
+      "object_class": "chair",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "3_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        3.4,
+        -0.65,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 21.35,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"couch\", with bbox center (2.61, -0.63, 0.49).</grounding> <reasoning>Within 1 meter, there are 2 objects. The tallest object is the couch at (2.61, -0.63, 0.49), with a height of 0.97 m.</reasoning> <answer>The couch, with a height of 0.97 m.</answer>",
+    "reason": {
+      "height": 0.97,
+      "question_type": "highest",
+      "object_id": 92,
+      "object_class": "couch",
+      "objects_count": 2
+    }
+  },
+  {
+    "scene_id": "3_scene",
+    "question": "What is the tallest object within 1-meter XY-plane distance?",
+    "situation": {
+      "pos": [
+        4.8,
+        -0.05,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 223.05,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"chair\", with bbox center (4.51, -0.92, 0.32).</grounding> <reasoning>Within 1 meter, there are 3 objects. The tallest object is the chair at (4.51, -0.92, 0.32), with a height of 0.97 m.</reasoning> <answer>The chair, with a height of 0.97 m.</answer>",
+    "reason": {
+      "height": 0.97,
+      "question_type": "highest",
+      "object_id": 98,
+      "object_class": "chair",
+      "objects_count": 3
+    }
+  },
+  {
+    "scene_id": "3_scene",
+    "question": "What is the object with the largest base area within 1 meter?",
+    "situation": {
+      "pos": [
+        4.6,
+        -0.45,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 305.96,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"tv_set\", with bbox center (5.26, -0.76, 0.3).</grounding> <reasoning>Within 1 meter, there are 2 objects. The object with the largest base area is the tv_set at (5.26, -0.76, 0.3), with dimensions 0.82 × 0.93 and base area of 0.76 square meters.</reasoning> <answer>The tv_set, with dimensions 0.82 × 0.93 meters and a base area of 0.76 square meters.</answer>",
+    "reason": {
+      "length": 0.82,
+      "width": 0.93,
+      "base_area": 0.76,
+      "question_type": "largest_base_area",
+      "object_id": 99,
+      "object_class": "tv_set",
+      "objects_count": 2
+    }
+  }
+]

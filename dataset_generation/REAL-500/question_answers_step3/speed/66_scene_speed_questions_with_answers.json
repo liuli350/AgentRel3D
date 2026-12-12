@@ -1,0 +1,35 @@
+[
+  {
+    "scene_id": "66_scene",
+    "question": "Can I currently reach the pillow in front of me within 1.37 seconds?",
+    "situation": {
+      "pos": [
+        2.2,
+        -1.47,
+        0.02
+      ],
+      "rot": {
+        "yaw": 51.59,
+        "pitch": -0.09
+      }
+    },
+    "agent_profile": {
+      "velocity": 1.09,
+      "diameter": 0.41,
+      "height": 1.09
+    },
+    "answer": "<grounding>The target is \"pillow\", with bbox center (3.4, 0.04, 0.56).</grounding> <reasoning>The closest reachable point is at (3.05, -0.17). The horizontal offset from the agent is (dx, dy) = (0.85, 1.3), so the Euclidean distance from the agent center to the target is 1.55 m. At a speed of 1.09 m/s, the required travel time is 1.42 s, compared with the limit of 1.37 s. so the agent can't reach the pillow within the time limit, and the distance is 1.55 m. </reasoning> <answer>No, and the required travel time is 1.42 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.55,
+      "target_xy": [
+        3.05,
+        -0.17
+      ],
+      "time_limit": 1.37,
+      "required_time": 1.42,
+      "object_id": 2218,
+      "object_class": "pillow"
+    }
+  }
+]

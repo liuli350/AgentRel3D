@@ -1,0 +1,252 @@
+[
+  {
+    "scene_id": "16_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        2.55,
+        0.93,
+        0.02
+      ],
+      "rot": {
+        "yaw": 65.52,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"bed\", with bbox center (1.3, 1.62, 0.26).</grounding> <reasoning>Given the agent position at (2.55, 0.93, 0.02), the closest object is \"bed\", which is located at (1.3, 1.62, 0.26).</reasoning> <answer>bed</answer>",
+    "reason": {
+      "object_location": [
+        1.3,
+        1.62,
+        0.26
+      ],
+      "object_id": 571,
+      "object_class": "bed"
+    }
+  },
+  {
+    "scene_id": "16_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        3.95,
+        -0.27,
+        0.02
+      ],
+      "rot": {
+        "yaw": -147.02,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"curtain\", with bbox center (3.21, 0.48, 1.98).</grounding> <reasoning>Given the agent position at (3.95, -0.27, 0.02), the closest object is \"curtain\", which is located at (3.21, 0.48, 1.98).</reasoning> <answer>curtain</answer>",
+    "reason": {
+      "object_location": [
+        3.21,
+        0.48,
+        1.98
+      ],
+      "object_id": 564,
+      "object_class": "curtain"
+    }
+  },
+  {
+    "scene_id": "16_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        -0.05,
+        -0.07,
+        0.02
+      ],
+      "rot": {
+        "yaw": 42.41,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (0.61, -0.21, 0.94).</grounding> <reasoning>Given the agent position at (-0.05, -0.07, 0.02), the closest object is \"door\", which is located at (0.61, -0.21, 0.94).</reasoning> <answer>door</answer>",
+    "reason": {
+      "object_location": [
+        0.61,
+        -0.21,
+        0.94
+      ],
+      "object_id": 576,
+      "object_class": "door"
+    }
+  },
+  {
+    "scene_id": "16_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        3.95,
+        1.13,
+        0.02
+      ],
+      "rot": {
+        "yaw": 123.09,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (2.86, 1.74, 1.06).</grounding> <reasoning>Given the agent position at (3.95, 1.13, 0.02), the closest object is \"closet\", which is located at (2.86, 1.74, 1.06).</reasoning> <answer>closet</answer>",
+    "reason": {
+      "object_location": [
+        2.86,
+        1.74,
+        1.06
+      ],
+      "object_id": 583,
+      "object_class": "closet"
+    }
+  },
+  {
+    "scene_id": "16_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        1.35,
+        0.33,
+        0.02
+      ],
+      "rot": {
+        "yaw": 120.44,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (1.79, -0.18, 0.67).</grounding> <reasoning>Given the agent position at (1.35, 0.33, 0.02), the closest object is \"table\", which is located at (1.79, -0.18, 0.67).</reasoning> <answer>table</answer>",
+    "reason": {
+      "object_location": [
+        1.79,
+        -0.18,
+        0.67
+      ],
+      "object_id": 554,
+      "object_class": "table"
+    }
+  },
+  {
+    "scene_id": "16_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        1.35,
+        0.33,
+        0.02
+      ],
+      "rot": {
+        "yaw": 5.41,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (1.79, -0.18, 0.67).</grounding> <reasoning>Given the agent position at (1.35, 0.33, 0.02), the closest object is \"table\", which is located at (1.79, -0.18, 0.67).</reasoning> <answer>table</answer>",
+    "reason": {
+      "object_location": [
+        1.79,
+        -0.18,
+        0.67
+      ],
+      "object_id": 554,
+      "object_class": "table"
+    }
+  },
+  {
+    "scene_id": "16_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        0.35,
+        0.13,
+        0.02
+      ],
+      "rot": {
+        "yaw": 47.17,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"night_table\", with bbox center (0.54, 0.74, 0.28).</grounding> <reasoning>Given the agent position at (0.35, 0.13, 0.02), the closest object is \"night_table\", which is located at (0.54, 0.74, 0.28).</reasoning> <answer>night_table</answer>",
+    "reason": {
+      "object_location": [
+        0.54,
+        0.74,
+        0.28
+      ],
+      "object_id": 575,
+      "object_class": "night_table"
+    }
+  },
+  {
+    "scene_id": "16_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        3.95,
+        0.93,
+        0.02
+      ],
+      "rot": {
+        "yaw": -47.08,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"bag\", with bbox center (3.26, 0.93, 0.3).</grounding> <reasoning>Given the agent position at (3.95, 0.93, 0.02), the closest object is \"bag\", which is located at (3.26, 0.93, 0.3).</reasoning> <answer>bag</answer>",
+    "reason": {
+      "object_location": [
+        3.26,
+        0.93,
+        0.3
+      ],
+      "object_id": 562,
+      "object_class": "bag"
+    }
+  },
+  {
+    "scene_id": "16_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        2.55,
+        0.93,
+        0.02
+      ],
+      "rot": {
+        "yaw": 10.09,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"bed\", with bbox center (1.3, 1.62, 0.26).</grounding> <reasoning>Given the agent position at (2.55, 0.93, 0.02), the closest object is \"bed\", which is located at (1.3, 1.62, 0.26).</reasoning> <answer>bed</answer>",
+    "reason": {
+      "object_location": [
+        1.3,
+        1.62,
+        0.26
+      ],
+      "object_id": 571,
+      "object_class": "bed"
+    }
+  },
+  {
+    "scene_id": "16_scene",
+    "question": "What is the closest object from my position?",
+    "situation": {
+      "pos": [
+        0.15,
+        0.13,
+        0.02
+      ],
+      "rot": {
+        "yaw": -141.17,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"night_table\", with bbox center (0.54, 0.74, 0.28).</grounding> <reasoning>Given the agent position at (0.15, 0.13, 0.02), the closest object is \"night_table\", which is located at (0.54, 0.74, 0.28).</reasoning> <answer>night_table</answer>",
+    "reason": {
+      "object_location": [
+        0.54,
+        0.74,
+        0.28
+      ],
+      "object_id": 575,
+      "object_class": "night_table"
+    }
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "scene_id": "8_scene",
+    "question": "What are the length and width of the toy?",
+    "situation": {
+      "pos": [
+        1.02,
+        -1.51,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 3.44,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"toy\", with bbox center (2.44, -1.42, 0.81).</grounding> <reasoning>The toy is located at (2.44, -1.42, 0.81), with a length and width of 0.15 and 0.13.</reasoning> <answer>0.15 m × 0.13 m</answer>",
+    "reason": {
+      "length": 0.15,
+      "width": 0.13,
+      "question_type": "length_width",
+      "object_id": 254,
+      "object_class": "toy"
+    }
+  }
+]

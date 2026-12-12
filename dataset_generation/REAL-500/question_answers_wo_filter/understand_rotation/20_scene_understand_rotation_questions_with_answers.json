@@ -1,0 +1,158 @@
+[
+  {
+    "scene_id": "20_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        4.28,
+        0.13,
+        0.03
+      ],
+      "rot": {
+        "yaw": -118.96,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"picture\", with bbox center (3.93, -0.5, 1.59).</grounding> <reasoning>The agent orientation is yaw -118.96 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"picture\", located at (3.93, -0.5, 1.59).</reasoning> <answer>picture</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3.93,
+        -0.5,
+        1.59
+      ],
+      "object_id": 674,
+      "object_class": "picture",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "20_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        4.48,
+        0.33,
+        0.03
+      ],
+      "rot": {
+        "yaw": -123.46,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"picture\", with bbox center (3.93, -0.5, 1.59).</grounding> <reasoning>The agent orientation is yaw -123.46 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"picture\", located at (3.93, -0.5, 1.59).</reasoning> <answer>picture</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3.93,
+        -0.5,
+        1.59
+      ],
+      "object_id": 674,
+      "object_class": "picture",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "20_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        4.28,
+        0.13,
+        0.03
+      ],
+      "rot": {
+        "yaw": -118.96,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"picture\", with bbox center (3.93, -0.5, 1.59).</grounding> <reasoning>The agent orientation is yaw -118.96 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"picture\", located at (3.93, -0.5, 1.59).</reasoning> <answer>picture</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3.93,
+        -0.5,
+        1.59
+      ],
+      "object_id": 674,
+      "object_class": "picture",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "20_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        4.28,
+        0.13,
+        0.03
+      ],
+      "rot": {
+        "yaw": -118.96,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"picture\", with bbox center (3.93, -0.5, 1.59).</grounding> <reasoning>The agent orientation is yaw -118.96 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"picture\", located at (3.93, -0.5, 1.59).</reasoning> <answer>picture</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3.93,
+        -0.5,
+        1.59
+      ],
+      "object_id": 674,
+      "object_class": "picture",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "20_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        4.28,
+        0.13,
+        0.03
+      ],
+      "rot": {
+        "yaw": -118.96,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"picture\", with bbox center (3.93, -0.5, 1.59).</grounding> <reasoning>The agent orientation is yaw -118.96 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"picture\", located at (3.93, -0.5, 1.59).</reasoning> <answer>picture</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3.93,
+        -0.5,
+        1.59
+      ],
+      "object_id": 674,
+      "object_class": "picture",
+      "nearby_objects_count": 1
+    }
+  },
+  {
+    "scene_id": "20_scene",
+    "question": "Which object am I currently facing?",
+    "situation": {
+      "pos": [
+        4.48,
+        0.33,
+        0.03
+      ],
+      "rot": {
+        "yaw": -123.46,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"picture\", with bbox center (3.93, -0.5, 1.59).</grounding> <reasoning>The agent orientation is yaw -123.46 degrees. Considering the agent's viewing direction, the object aligned with the view is identified as \"picture\", located at (3.93, -0.5, 1.59).</reasoning> <answer>picture</answer>",
+    "reason": {
+      "target_bbox_center": [
+        3.93,
+        -0.5,
+        1.59
+      ],
+      "object_id": 674,
+      "object_class": "picture",
+      "nearby_objects_count": 1
+    }
+  }
+]

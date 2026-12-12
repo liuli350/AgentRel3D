@@ -1,0 +1,30 @@
+{
+  "a2o_checkpoint": {
+    "bytes": 181610,
+    "sha256": "230cd0a6d4385547eb0b086e0ac8077dced52d13d4dca58fad1cada7fd59d483"
+  },
+  "a2o_whitening": {
+    "bytes": 3828,
+    "sha256": "861bd0f937e399a90a68087b766b3c0898e5791822e8a9b4eef5ac54d2a050cd"
+  },
+  "scene_features_2d": {
+    "bytes": 2435378948,
+    "sha256": "c4d55fd0f0caa8cb0c13e5deafb2d4107f990990bfaf45b1e2f1594095a5f481"
+  },
+  "scene_features_3d": {
+    "bytes": 676952873,
+    "sha256": "149451cb13efac0165c5b8830375bcdcca4f5dcef9552af03cebec6b59cccce4"
+  },
+  "stage1_checkpoint": {
+    "bytes": 1302173229,
+    "sha256": "3a4c258aec39dd3375dcce897b55ae4c851c6c4ff02703c79686edcf728747ab"
+  },
+  "vicuna_shard_1": {
+    "bytes": 9976634558,
+    "sha256": "4133d2fcc5f31286881ea50806d95b721d016b533036a99dedce3f8fe88520e6"
+  },
+  "vicuna_shard_2": {
+    "bytes": 3500315539,
+    "sha256": "d261d3c35e92d3070d1e61ed821ebfca812a847d2a880757d82728acf005c5ac"
+  }
+}

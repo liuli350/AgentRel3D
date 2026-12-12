@@ -1,0 +1,228 @@
+[
+  {
+    "scene_id": "71_scene",
+    "question": "What are the length and width of the tv_set?",
+    "situation": {
+      "pos": [
+        2.55,
+        -0.78,
+        0.0
+      ],
+      "rot": {
+        "yaw": -45.07,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"tv_set\", with bbox center (3.57, -1.8, 0.23).</grounding> <reasoning>The tv_set is located at (3.57, -1.8, 0.23), with a length and width of 1.04 and 0.79.</reasoning> <answer>1.04 m × 0.79 m</answer>",
+    "reason": {
+      "length": 1.04,
+      "width": 0.79,
+      "question_type": "length_width",
+      "object_id": 2368,
+      "object_class": "tv_set"
+    }
+  },
+  {
+    "scene_id": "71_scene",
+    "question": "What are the length and width of the door?",
+    "situation": {
+      "pos": [
+        0.75,
+        0.02,
+        0.0
+      ],
+      "rot": {
+        "yaw": 114.0,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"door\", with bbox center (0.33, 0.96, 0.17).</grounding> <reasoning>The door is located at (0.33, 0.96, 0.17), with a length and width of 0.4 and 0.74.</reasoning> <answer>0.4 m × 0.74 m</answer>",
+    "reason": {
+      "length": 0.4,
+      "width": 0.74,
+      "question_type": "length_width",
+      "object_id": 2383,
+      "object_class": "door"
+    }
+  },
+  {
+    "scene_id": "71_scene",
+    "question": "What are the length and width of the telephone?",
+    "situation": {
+      "pos": [
+        1.75,
+        -1.38,
+        0.0
+      ],
+      "rot": {
+        "yaw": -135.01,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"telephone\", with bbox center (1.22, -1.91, 0.83).</grounding> <reasoning>The telephone is located at (1.22, -1.91, 0.83), with a length and width of 0.25 and 0.18.</reasoning> <answer>0.25 m × 0.18 m</answer>",
+    "reason": {
+      "length": 0.25,
+      "width": 0.18,
+      "question_type": "length_width",
+      "object_id": 2366,
+      "object_class": "telephone"
+    }
+  },
+  {
+    "scene_id": "71_scene",
+    "question": "What is the height of the tv?",
+    "situation": {
+      "pos": [
+        2.15,
+        -1.18,
+        0.0
+      ],
+      "rot": {
+        "yaw": -21.25,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"tv\", with bbox center (3.5, -1.71, 0.67).</grounding> <reasoning>The tv is located at (3.5, -1.71, 0.67), with a height of 0.47.</reasoning> <answer>0.47 m</answer>",
+    "reason": {
+      "height": 0.47,
+      "question_type": "height",
+      "object_id": 2369,
+      "object_class": "tv"
+    }
+  },
+  {
+    "scene_id": "71_scene",
+    "question": "What are the length and width of the can?",
+    "situation": {
+      "pos": [
+        0.95,
+        0.02,
+        0.0
+      ],
+      "rot": {
+        "yaw": 61.39,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"can\", with bbox center (1.63, 1.27, 0.76).</grounding> <reasoning>The can is located at (1.63, 1.27, 0.76), with a length and width of 0.16 and 0.21.</reasoning> <answer>0.16 m × 0.21 m</answer>",
+    "reason": {
+      "length": 0.16,
+      "width": 0.21,
+      "question_type": "length_width",
+      "object_id": 2386,
+      "object_class": "can"
+    }
+  },
+  {
+    "scene_id": "71_scene",
+    "question": "What is the height of the cabinet?",
+    "situation": {
+      "pos": [
+        1.75,
+        -1.38,
+        0.0
+      ],
+      "rot": {
+        "yaw": -26.06,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"cabinet\", with bbox center (2.62, -1.81, 0.22).</grounding> <reasoning>The cabinet is located at (2.62, -1.81, 0.22), with a height of 1.0.</reasoning> <answer>1.0 m</answer>",
+    "reason": {
+      "height": 1.0,
+      "question_type": "height",
+      "object_id": 2367,
+      "object_class": "cabinet"
+    }
+  },
+  {
+    "scene_id": "71_scene",
+    "question": "What are the length and width of the remote_control?",
+    "situation": {
+      "pos": [
+        3.15,
+        -0.98,
+        0.0
+      ],
+      "rot": {
+        "yaw": 96.28,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"remote_control\", with bbox center (3.0, 0.41, 0.55).</grounding> <reasoning>The remote_control is located at (3.0, 0.41, 0.55), with a length and width of 0.13 and 0.39.</reasoning> <answer>0.13 m × 0.39 m</answer>",
+    "reason": {
+      "length": 0.13,
+      "width": 0.39,
+      "question_type": "length_width",
+      "object_id": 2377,
+      "object_class": "remote_control"
+    }
+  },
+  {
+    "scene_id": "71_scene",
+    "question": "What is the height of the mug?",
+    "situation": {
+      "pos": [
+        3.35,
+        -0.98,
+        0.0
+      ],
+      "rot": {
+        "yaw": 85.47,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"mug\", with bbox center (3.46, 0.42, 0.59).</grounding> <reasoning>The mug is located at (3.46, 0.42, 0.59), with a height of 0.13.</reasoning> <answer>0.13 m</answer>",
+    "reason": {
+      "height": 0.13,
+      "question_type": "height",
+      "object_id": 2376,
+      "object_class": "mug"
+    }
+  },
+  {
+    "scene_id": "71_scene",
+    "question": "What is the height of the doorframe?",
+    "situation": {
+      "pos": [
+        0.75,
+        0.02,
+        0.0
+      ],
+      "rot": {
+        "yaw": 152.79,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"doorframe\", with bbox center (0.29, 0.26, 0.28).</grounding> <reasoning>The doorframe is located at (0.29, 0.26, 0.28), with a height of 1.92.</reasoning> <answer>1.92 m</answer>",
+    "reason": {
+      "height": 1.92,
+      "question_type": "height",
+      "object_id": 2382,
+      "object_class": "doorframe"
+    }
+  },
+  {
+    "scene_id": "71_scene",
+    "question": "What are the length and width of the tv_set?",
+    "situation": {
+      "pos": [
+        2.55,
+        -0.78,
+        0.0
+      ],
+      "rot": {
+        "yaw": -45.07,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"tv_set\", with bbox center (3.57, -1.8, 0.23).</grounding> <reasoning>The tv_set is located at (3.57, -1.8, 0.23), with a length and width of 1.04 and 0.79.</reasoning> <answer>1.04 m × 0.79 m</answer>",
+    "reason": {
+      "length": 1.04,
+      "width": 0.79,
+      "question_type": "length_width",
+      "object_id": 2368,
+      "object_class": "tv_set"
+    }
+  }
+]

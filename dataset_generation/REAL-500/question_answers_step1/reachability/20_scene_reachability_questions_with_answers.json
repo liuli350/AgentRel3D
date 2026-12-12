@@ -1,0 +1,98 @@
+[
+  {
+    "scene_id": "20_scene",
+    "question": [
+      "Can I currently reach the trash_bin in front of me?"
+    ],
+    "situation": {
+      "pos": [
+        1.88,
+        -1.47,
+        0.03
+      ],
+      "rot": {
+        "yaw": 33.57,
+        "pitch": -22.07
+      }
+    },
+    "agent_profile": {
+      "height": 1.53,
+      "reach": 0.98
+    },
+    "answer": "<grounding>The target is \"trash_bin\", with bbox center (3.06, -0.68, 0.22).</grounding> <reasoning>The closest reachable point is at (2.95, -0.88). The horizontal offset from the agent is (dx, dy) = (1.07, 0.59), so the Euclidean distance from the agent center to the target is 1.22 m. The agent reach distance is 0.98 m, so the agent can't reach the trash_bin. </reasoning> <answer>No, and the distance is 1.22 m.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.22,
+      "target_xy": [
+        2.95,
+        -0.88
+      ],
+      "object_id": 673,
+      "object_class": "trash_bin"
+    }
+  },
+  {
+    "scene_id": "20_scene",
+    "question": [
+      "Can I currently reach the table in front of me?"
+    ],
+    "situation": {
+      "pos": [
+        0.68,
+        -1.27,
+        0.03
+      ],
+      "rot": {
+        "yaw": 46.9,
+        "pitch": -10.11
+      }
+    },
+    "agent_profile": {
+      "height": 1.29,
+      "reach": 0.75
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (1.52, -0.36, 0.46).</grounding> <reasoning>The closest reachable point is at (0.95, -0.73). The horizontal offset from the agent is (dx, dy) = (0.27, 0.54), so the Euclidean distance from the agent center to the target is 0.6 m. The agent reach distance is 0.75 m, so the agent can reach the table. </reasoning> <answer>Yes, and the distance is 0.6 m.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 0.6,
+      "target_xy": [
+        0.95,
+        -0.73
+      ],
+      "object_id": 696,
+      "object_class": "table"
+    }
+  },
+  {
+    "scene_id": "20_scene",
+    "question": [
+      "Can I currently reach the microwave in front of me?"
+    ],
+    "situation": {
+      "pos": [
+        0.88,
+        -1.27,
+        0.03
+      ],
+      "rot": {
+        "yaw": -46.42,
+        "pitch": 24.85
+      }
+    },
+    "agent_profile": {
+      "height": 0.71,
+      "reach": 1
+    },
+    "answer": "<grounding>The target is \"microwave\", with bbox center (1.74, -2.18, 0.97).</grounding> <reasoning>The closest reachable point is at (1.47, -2.03). The horizontal offset from the agent is (dx, dy) = (0.59, -0.76), so the Euclidean distance from the agent center to the target is 0.96 m. The agent reach distance is 1.0 m, so the agent can reach the microwave. </reasoning> <answer>Yes, and the distance is 0.96 m.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 0.96,
+      "target_xy": [
+        1.47,
+        -2.03
+      ],
+      "object_id": 709,
+      "object_class": "microwave"
+    }
+  }
+]

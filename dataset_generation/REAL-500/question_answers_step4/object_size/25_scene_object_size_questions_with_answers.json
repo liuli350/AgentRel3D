@@ -1,0 +1,25 @@
+[
+  {
+    "scene_id": "25_scene",
+    "question": "What are the length and width of the closet?",
+    "situation": {
+      "pos": [
+        0.65,
+        0.28,
+        0.01
+      ],
+      "rot": {
+        "yaw": 94.16,
+        "pitch": 0
+      }
+    },
+    "answer": "<grounding>The target is \"closet\", with bbox center (0.57, 1.36, 0.13).</grounding> <reasoning>The closet is located at (0.57, 1.36, 0.13), with a length and width of 0.8 and 1.33.</reasoning> <answer>0.8 m × 1.33 m</answer>",
+    "reason": {
+      "length": 0.8,
+      "width": 1.33,
+      "question_type": "length_width",
+      "object_id": 946,
+      "object_class": "closet"
+    }
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "scene_id": "16_scene",
+    "question": "Can I currently reach the wastebasket in front of me within 1.88 seconds?",
+    "situation": {
+      "pos": [
+        1.35,
+        0.73,
+        0.02
+      ],
+      "rot": {
+        "yaw": -8.08,
+        "pitch": -20.98
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.79,
+      "diameter": 0.46,
+      "height": 1.7
+    },
+    "answer": "<grounding>The target is \"wastebasket\", with bbox center (3.24, 0.46, 0.14).</grounding> <reasoning>The closest reachable point is at (3.13, 0.51). The horizontal offset from the agent is (dx, dy) = (1.78, -0.22), so the Euclidean distance from the agent center to the target is 1.79 m. At a speed of 0.79 m/s, the required travel time is 2.27 s, compared with the limit of 1.88 s. so the agent can't reach the wastebasket within the time limit, and the distance is 1.79 m. </reasoning> <answer>No, and the required travel time is 2.27 s.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.79,
+      "target_xy": [
+        3.13,
+        0.51
+      ],
+      "time_limit": 1.88,
+      "required_time": 2.27,
+      "object_id": 561,
+      "object_class": "wastebasket"
+    }
+  }
+]

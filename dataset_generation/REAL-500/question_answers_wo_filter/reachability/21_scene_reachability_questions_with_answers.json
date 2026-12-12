@@ -1,0 +1,162 @@
+[
+  {
+    "scene_id": "21_scene",
+    "question": [
+      "Can I currently reach the lamp in front of me?"
+    ],
+    "situation": {
+      "pos": [
+        -0.39,
+        -0.14,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -97.27,
+        "pitch": -1.26
+      }
+    },
+    "agent_profile": {
+      "height": 1.29,
+      "reach": 1.01
+    },
+    "answer": "<grounding>The target is \"lamp\", with bbox center (-0.58, -1.58, 0.53).</grounding> <reasoning>The closest reachable point is at (-0.45, -1.42). The horizontal offset from the agent is (dx, dy) = (-0.06, -1.28), so the Euclidean distance from the agent center to the target is 1.28 m. The agent reach distance is 1.01 m, so the agent can't reach the lamp. </reasoning> <answer>No, and the distance is 1.28 m.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.28,
+      "target_xy": [
+        -0.45,
+        -1.42
+      ],
+      "object_id": 738,
+      "object_class": "lamp"
+    }
+  },
+  {
+    "scene_id": "21_scene",
+    "question": [
+      "Can I currently reach the mirror in front of me?"
+    ],
+    "situation": {
+      "pos": [
+        -0.19,
+        -0.94,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -54.86,
+        "pitch": 35.66
+      }
+    },
+    "agent_profile": {
+      "height": 1.07,
+      "reach": 0.41
+    },
+    "answer": "<grounding>The target is \"mirror\", with bbox center (0.6, -2.07, 1.44).</grounding> <reasoning>The closest reachable point is at (-0.12, -2.02). The horizontal offset from the agent is (dx, dy) = (0.07, -1.08), so the Euclidean distance from the agent center to the target is 1.08 m. The agent reach distance is 0.41 m, so the agent can't reach the mirror. </reasoning> <answer>No, and the distance is 1.08 m.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.08,
+      "target_xy": [
+        -0.12,
+        -2.02
+      ],
+      "object_id": 781,
+      "object_class": "mirror"
+    }
+  },
+  {
+    "scene_id": "21_scene",
+    "question": [
+      "Can I currently reach the numeric_pattern_8 in front of me?"
+    ],
+    "situation": {
+      "pos": [
+        3.01,
+        0.26,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -85.66,
+        "pitch": -3.72
+      }
+    },
+    "agent_profile": {
+      "height": 1.58,
+      "reach": 0.74
+    },
+    "answer": "<grounding>The target is \"numeric_pattern_8\", with bbox center (3.09, -0.9, 0.63).</grounding> <reasoning>The closest reachable point is at (3.01, -0.69). The horizontal offset from the agent is (dx, dy) = (0.0, -0.95), so the Euclidean distance from the agent center to the target is 0.95 m. The agent reach distance is 0.74 m, so the agent can't reach the numeric_pattern_8. </reasoning> <answer>No, and the distance is 0.95 m.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 0.95,
+      "target_xy": [
+        3.01,
+        -0.69
+      ],
+      "object_id": 764,
+      "object_class": "numeric_pattern_8"
+    }
+  },
+  {
+    "scene_id": "21_scene",
+    "question": [
+      "Can I currently reach the tv_set in front of me?"
+    ],
+    "situation": {
+      "pos": [
+        -0.39,
+        -0.14,
+        -0.08
+      ],
+      "rot": {
+        "yaw": 85.3,
+        "pitch": -7.41
+      }
+    },
+    "agent_profile": {
+      "height": 0.79,
+      "reach": 1.23
+    },
+    "answer": "<grounding>The target is \"tv_set\", with bbox center (-0.32, 0.76, 0.19).</grounding> <reasoning>The closest reachable point is at (-0.52, 0.37). The horizontal offset from the agent is (dx, dy) = (-0.13, 0.51), so the Euclidean distance from the agent center to the target is 0.53 m. The agent reach distance is 1.23 m, so the agent can reach the tv_set. </reasoning> <answer>Yes, and the distance is 0.53 m.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 0.53,
+      "target_xy": [
+        -0.52,
+        0.37
+      ],
+      "object_id": 744,
+      "object_class": "tv_set"
+    }
+  },
+  {
+    "scene_id": "21_scene",
+    "question": [
+      "Can I currently reach the fax in front of me?"
+    ],
+    "situation": {
+      "pos": [
+        1.01,
+        -0.94,
+        -0.08
+      ],
+      "rot": {
+        "yaw": -50.3,
+        "pitch": -0.33
+      }
+    },
+    "agent_profile": {
+      "height": 1.53,
+      "reach": 0.98
+    },
+    "answer": "<grounding>The target is \"fax\", with bbox center (1.94, -2.07, 0.67).</grounding> <reasoning>The closest reachable point is at (1.75, -1.97). The horizontal offset from the agent is (dx, dy) = (0.74, -1.03), so the Euclidean distance from the agent center to the target is 1.27 m. The agent reach distance is 0.98 m, so the agent can't reach the fax. </reasoning> <answer>No, and the distance is 1.27 m.</answer>",
+    "reason": {
+      "can_reach": "no",
+      "distance": 1.27,
+      "target_xy": [
+        1.75,
+        -1.97
+      ],
+      "object_id": 780,
+      "object_class": "fax"
+    }
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "scene_id": "47_scene",
+    "question": "Can I currently reach the clothes_box in front of me within 3.01 seconds?",
+    "situation": {
+      "pos": [
+        2.64,
+        0.99,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -175.82,
+        "pitch": -15.04
+      }
+    },
+    "agent_profile": {
+      "velocity": 0.86,
+      "diameter": 0.64,
+      "height": 1.42
+    },
+    "answer": "<grounding>The target is \"clothes_box\", with bbox center (0.07, 0.81, -0.03).</grounding> <reasoning>The closest reachable point is at (0.33, 1.03). The horizontal offset from the agent is (dx, dy) = (-2.31, 0.04), so the Euclidean distance from the agent center to the target is 2.31 m. At a speed of 0.86 m/s, the required travel time is 2.69 s, compared with the limit of 3.01 s. so the agent can reach the clothes_box within the time limit, and the distance is 2.31 m. </reasoning> <answer>Yes, and the required travel time is 2.69 s.</answer>",
+    "reason": {
+      "can_reach": "yes",
+      "distance": 2.31,
+      "target_xy": [
+        0.33,
+        1.03
+      ],
+      "time_limit": 3.01,
+      "required_time": 2.69,
+      "object_id": 1638,
+      "object_class": "clothes_box"
+    }
+  }
+]

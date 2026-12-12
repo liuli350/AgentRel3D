@@ -1,0 +1,225 @@
+[
+  {
+    "scene_id": "8_scene",
+    "question": "What is the height of the table?",
+    "situation": {
+      "pos": [
+        0.82,
+        -1.31,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 12.72,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"table\", with bbox center (2.27, -0.98, 0.72).</grounding> <reasoning>The table is located at (2.27, -0.98, 0.72), with a height of 0.05.</reasoning> <answer>0.05 m</answer>",
+    "reason": {
+      "height": 0.05,
+      "question_type": "height",
+      "object_id": 255,
+      "object_class": "table"
+    }
+  },
+  {
+    "scene_id": "8_scene",
+    "question": "What is the height of the bed?",
+    "situation": {
+      "pos": [
+        0.22,
+        -2.71,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 9.04,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"bed\", with bbox center (1.52, -2.5, 0.26).</grounding> <reasoning>The bed is located at (1.52, -2.5, 0.26), with a height of 0.51.</reasoning> <answer>0.51 m</answer>",
+    "reason": {
+      "height": 0.51,
+      "question_type": "height",
+      "object_id": 271,
+      "object_class": "bed"
+    }
+  },
+  {
+    "scene_id": "8_scene",
+    "question": "What are the length and width of the toy?",
+    "situation": {
+      "pos": [
+        1.02,
+        -1.51,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 3.44,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"toy\", with bbox center (2.44, -1.42, 0.81).</grounding> <reasoning>The toy is located at (2.44, -1.42, 0.81), with a length and width of 0.15 and 0.13.</reasoning> <answer>0.15 m × 0.13 m</answer>",
+    "reason": {
+      "length": 0.15,
+      "width": 0.13,
+      "question_type": "length_width",
+      "object_id": 254,
+      "object_class": "toy"
+    }
+  },
+  {
+    "scene_id": "8_scene",
+    "question": "What is the height of the curtain?",
+    "situation": {
+      "pos": [
+        0.22,
+        -2.71,
+        -0.01
+      ],
+      "rot": {
+        "yaw": -15.01,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"curtain\", with bbox center (1.15, -2.96, 1.73).</grounding> <reasoning>The curtain is located at (1.15, -2.96, 1.73), with a height of 2.19.</reasoning> <answer>2.19 m</answer>",
+    "reason": {
+      "height": 2.19,
+      "question_type": "height",
+      "object_id": 273,
+      "object_class": "curtain"
+    }
+  },
+  {
+    "scene_id": "8_scene",
+    "question": "What is the height of the window?",
+    "situation": {
+      "pos": [
+        0.22,
+        -2.71,
+        -0.01
+      ],
+      "rot": {
+        "yaw": -60.09,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"window\", with bbox center (0.48, -3.15, 1.36).</grounding> <reasoning>The window is located at (0.48, -3.15, 1.36), with a height of 1.24.</reasoning> <answer>1.24 m</answer>",
+    "reason": {
+      "height": 1.24,
+      "question_type": "height",
+      "object_id": 274,
+      "object_class": "window"
+    }
+  },
+  {
+    "scene_id": "8_scene",
+    "question": "What are the length and width of the medals?",
+    "situation": {
+      "pos": [
+        0.42,
+        -1.11,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 59.37,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"medals\", with bbox center (1.18, 0.17, 0.9).</grounding> <reasoning>The medals is located at (1.18, 0.17, 0.9), with a length and width of 0.39 and 0.13.</reasoning> <answer>0.39 m × 0.13 m</answer>",
+    "reason": {
+      "length": 0.39,
+      "width": 0.13,
+      "question_type": "length_width",
+      "object_id": 283,
+      "object_class": "medals"
+    }
+  },
+  {
+    "scene_id": "8_scene",
+    "question": "What is the height of the pen_holder?",
+    "situation": {
+      "pos": [
+        1.02,
+        -1.11,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 8.21,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"pen_holder\", with bbox center (2.49, -0.9, 0.8).</grounding> <reasoning>The pen_holder is located at (2.49, -0.9, 0.8), with a height of 0.16.</reasoning> <answer>0.16 m</answer>",
+    "reason": {
+      "height": 0.16,
+      "question_type": "height",
+      "object_id": 251,
+      "object_class": "pen_holder"
+    }
+  },
+  {
+    "scene_id": "8_scene",
+    "question": "What is the height of the books?",
+    "situation": {
+      "pos": [
+        0.82,
+        -0.91,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 12.05,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"books\", with bbox center (2.25, -0.6, 0.81).</grounding> <reasoning>The books is located at (2.25, -0.6, 0.81), with a height of 0.15.</reasoning> <answer>0.15 m</answer>",
+    "reason": {
+      "height": 0.15,
+      "question_type": "height",
+      "object_id": 249,
+      "object_class": "books"
+    }
+  },
+  {
+    "scene_id": "8_scene",
+    "question": "What is the height of the clock?",
+    "situation": {
+      "pos": [
+        1.02,
+        -1.31,
+        -0.01
+      ],
+      "rot": {
+        "yaw": 11.9,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"clock\", with bbox center (2.48, -1.0, 0.81).</grounding> <reasoning>The clock is located at (2.48, -1.0, 0.81), with a height of 0.1.</reasoning> <answer>0.1 m</answer>",
+    "reason": {
+      "height": 0.1,
+      "question_type": "height",
+      "object_id": 252,
+      "object_class": "clock"
+    }
+  },
+  {
+    "scene_id": "8_scene",
+    "question": "What are the length and width of the night_table?",
+    "situation": {
+      "pos": [
+        1.02,
+        -1.71,
+        -0.01
+      ],
+      "rot": {
+        "yaw": -1.56,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"night_table\", with bbox center (2.36, -1.74, 0.27).</grounding> <reasoning>The night_table is located at (2.36, -1.74, 0.27), with a length and width of 0.46 and 0.5.</reasoning> <answer>0.46 m × 0.5 m</answer>",
+    "reason": {
+      "length": 0.46,
+      "width": 0.5,
+      "question_type": "length_width",
+      "object_id": 261,
+      "object_class": "night_table"
+    }
+  }
+]

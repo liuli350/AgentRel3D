@@ -1,0 +1,127 @@
+[
+  {
+    "scene_id": "62_scene",
+    "question": "What is the relative angle of pillow to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.44,
+        1.59,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -100.64,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"pillow\", with bbox center (-0.0, 2.3, 0.42).</grounding> <reasoning>The closest reachable point is at (0.19, 1.86). The horizontal offset from the agent is (dx, dy) = (-0.25, 0.27). The world-frame bearing computed by atan2(dy, dx) is 133.51 degrees. Subtracting the agent yaw of -100.64 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is -125.85 degrees.</reasoning> <answer>-125.85 degrees</answer>",
+    "reason": {
+      "angle": -125.85,
+      "target_xy": [
+        0.19,
+        1.86
+      ],
+      "object_id": 2106,
+      "object_class": "pillow"
+    }
+  },
+  {
+    "scene_id": "62_scene",
+    "question": "What is the relative angle of pen_holder to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.04,
+        0.59,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 111.39,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"pen_holder\", with bbox center (2.19, -0.21, 0.65).</grounding> <reasoning>The closest reachable point is at (2.16, -0.17). The horizontal offset from the agent is (dx, dy) = (1.12, -0.76). The world-frame bearing computed by atan2(dy, dx) is -34.24 degrees. Subtracting the agent yaw of 111.39 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is -145.63 degrees.</reasoning> <answer>-145.63 degrees</answer>",
+    "reason": {
+      "angle": -145.63,
+      "target_xy": [
+        2.16,
+        -0.17
+      ],
+      "object_id": 2124,
+      "object_class": "pen_holder"
+    }
+  },
+  {
+    "scene_id": "62_scene",
+    "question": "What is the relative angle of pen_case to my forward view direction?",
+    "situation": {
+      "pos": [
+        2.64,
+        0.59,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 71.33,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"pen_case\", with bbox center (2.36, -0.01, 0.53).</grounding> <reasoning>The closest reachable point is at (2.44, 0.13). The horizontal offset from the agent is (dx, dy) = (-0.2, -0.46). The world-frame bearing computed by atan2(dy, dx) is -113.36 degrees. Subtracting the agent yaw of 71.33 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is 175.31 degrees.</reasoning> <answer>175.31 degrees</answer>",
+    "reason": {
+      "angle": 175.31,
+      "target_xy": [
+        2.44,
+        0.13
+      ],
+      "object_id": 2123,
+      "object_class": "pen_case"
+    }
+  },
+  {
+    "scene_id": "62_scene",
+    "question": "What is the relative angle of clutter to my forward view direction?",
+    "situation": {
+      "pos": [
+        1.64,
+        1.59,
+        -0.05
+      ],
+      "rot": {
+        "yaw": -79.97,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"clutter\", with bbox center (2.53, 2.67, 1.51).</grounding> <reasoning>The closest reachable point is at (2.13, 2.34). The horizontal offset from the agent is (dx, dy) = (0.49, 0.75). The world-frame bearing computed by atan2(dy, dx) is 56.91 degrees. Subtracting the agent yaw of -79.97 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is 136.88 degrees.</reasoning> <answer>136.88 degrees</answer>",
+    "reason": {
+      "angle": 136.88,
+      "target_xy": [
+        2.13,
+        2.34
+      ],
+      "object_id": 2117,
+      "object_class": "clutter"
+    }
+  },
+  {
+    "scene_id": "62_scene",
+    "question": "What is the relative angle of pc to my forward view direction?",
+    "situation": {
+      "pos": [
+        0.24,
+        0.39,
+        -0.05
+      ],
+      "rot": {
+        "yaw": 164.6,
+        "pitch": 0.0
+      }
+    },
+    "answer": "<grounding>The target is \"pc\", with bbox center (1.01, -0.22, 0.77).</grounding> <reasoning>The closest reachable point is at (0.84, -0.03). The horizontal offset from the agent is (dx, dy) = (0.6, -0.42). The world-frame bearing computed by atan2(dy, dx) is -35.14 degrees. Subtracting the agent yaw of 164.6 degrees and normalizing the angle to [-180.00, 180.00], the target direction relative to the agent is 160.26 degrees.</reasoning> <answer>160.26 degrees</answer>",
+    "reason": {
+      "angle": 160.26,
+      "target_xy": [
+        0.84,
+        -0.03
+      ],
+      "object_id": 2113,
+      "object_class": "pc"
+    }
+  }
+]
